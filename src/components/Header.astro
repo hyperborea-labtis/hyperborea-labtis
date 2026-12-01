@@ -121,6 +121,14 @@ const isActive = (item: (typeof nav)[number]) =>
 </div>
 
 <script>
+  import { markSearchIntent } from "../lib/search-focus";
+
+  // A plain click (or Enter) on the magnifier asks the search page to focus its box; a click that
+  // opens another tab or window does not.
+  document.querySelector<HTMLAnchorElement>(".hb-search-link")?.addEventListener("click", (ev) => {
+    if (ev.button === 0 && !ev.metaKey && !ev.ctrlKey && !ev.shiftKey && !ev.altKey) markSearchIntent();
+  });
+
   // Submenus follow the "disclosure" pattern: the caret is a button (aria-expanded / aria-controls);
   // the menu also opens on hover with the mouse. Escape closes it (hover included, WCAG 1.4.13) and
   // returns the focus to the button; so do a click outside and tabbing out of the item.
