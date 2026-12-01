@@ -5,6 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex" />
     <title>Hyperborea — Content Manager</title>
+    <style>
+      /* Sveltia CMS 5.1.0 bug: on the Editorial Workflow page, .columns is a flex item without
+         min-height: 0, so it grows to the height of its longest column and .board (overflow:
+         hidden) cuts off the cards below the window: the column's own scrollbar never appears.
+         On a phone the same happens to each stacked .column. Remove once fixed upstream. */
+      .board > .columns,
+      .board > .columns > .column {
+        min-height: 0;
+      }
+    </style>
   </head>
   <body>
     <!-- Sveltia CMS (successor to Netlify/Decap CMS). Version pinned + SRI hash:
