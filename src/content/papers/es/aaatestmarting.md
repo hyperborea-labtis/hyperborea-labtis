@@ -15,12 +15,12 @@ keywords: []
 receivedDate: ''
 evaluatedDate: ''
 publishedDate: ''
-heroImage: ''
-heroAlt: ''
+heroImage: /sites/default/files/christmas_stalin.webp
+heroAlt: Stalin festejando Navidad con niños
 pdf: /sites/default/files/marting.pdf
 aliases: []
 sourceUrl: ''
-draft: true
+draft: false
 ---
 
 aaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test marting
