@@ -231,6 +231,11 @@ const strings = {
 
     const params = new URLSearchParams(location.search);
     input.value = params.get("q") ?? "";
+    // Arriving from the header's magnifier (no query yet): put the caret in the box so the
+    // reader can type right away. Not done when a query is already shown (the results come
+    // first) nor when the reader has already moved the focus somewhere else.
+    const nothingFocused = document.activeElement === null || document.activeElement === document.body;
+    if (!input.value && nothingFocused) input.focus();
     void (async () => {
       const api = await load();
       if (api) await setupFilters(api, params);
