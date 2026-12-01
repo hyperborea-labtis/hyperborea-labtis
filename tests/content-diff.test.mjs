@@ -86,6 +86,17 @@ test("a new file is not compared, but one that arrives full of escapes is still 
   assert.match(contentChanges(null, md(FM, "Ver \\_x\\_.\n")).errors.join(), /escaped/i);
 });
 
+test("a run of escaped marks (\\_\\_\\_\\_, the bibliography's «same author» line) is not lost italics", () => {
+  const after = md(FM, "Damasio, Antonio. _El error de Descartes_.\n\n\\_\\_\\_\\_ ; _The Feeling of What Happens_.\n\n\\*\\*\\* \n");
+  assert.deepEqual(contentChanges(null, after).errors, []);
+  assert.deepEqual(contentChanges(md(FM), after).errors, []);
+});
+
+test("an isolated escaped mark next to a run is still reported", () => {
+  const after = md(FM, "\\_\\_\\_\\_ ; \\_The Feeling of What Happens\\_.\n");
+  assert.match(contentChanges(md(FM), after).errors.join(), /2 escaped emphasis/);
+});
+
 test("plain underscores and asterisks (italics, URLs, lists) raise nothing", () => {
   const after = md(FM, "Ver _El beso_, *Otro* y http://x.org/art_revistas/pr_1.\n\n* uno\n* dos\n");
   assert.deepEqual(contentChanges(md(FM), after).errors, []);

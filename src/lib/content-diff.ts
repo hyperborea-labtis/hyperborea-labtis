@@ -38,7 +38,10 @@ const empty = (v: unknown) => v === undefined || v === null || v === "" || (Arra
 const count = (text: string, re: RegExp) => (text.match(re) ?? []).length;
 const DATA_IMAGE = /data:image\/[a-z+.-]+;base64,/gi;
 const ANGLE_LINK = /\]\(<\s/g;
-const ESCAPED_EMPHASIS = /\\[_*]/g;
+// An escaped mark on its own (\_texto\_, \*texto\*) is italics the CMS turned into literal symbols. A run
+// of them (\_\_\_\_ is the bibliography's «same author» line, \*\*\* a separator) is meant to show the
+// symbols, so it is not counted.
+const ESCAPED_EMPHASIS = /(?<!\\[_*])\\[_*](?!\\[_*])/g;
 
 export function contentChanges(before: string | null, after: string): Changes {
   const errors: string[] = [];
