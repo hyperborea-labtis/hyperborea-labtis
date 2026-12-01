@@ -43,6 +43,14 @@ i18n:
   # Without this the title is required in all three languages. The site falls back to Spanish where a
   # translation does not exist.
   initial_locales: default
+  # Sveltia links the files of an entry, and a draft (pull request) to its published version, by this
+  # key whenever a file holds it as text. The default is `translationKey`, our Drupal ID field, which
+  # every new entry saves as '': all the drafts then pointed at the one published entry with an empty
+  # Drupal ID, so opening or deleting any draft hit another one. With a key no file uses, entries are
+  # linked by their file name, which every locale shares. Sveltia never writes it: our slugs are not
+  # localized. Do not rename it to an existing field (tests/cms-config.test.mjs checks it).
+  canonical_slug:
+    key: sveltiaCanonicalSlug
 
 collections:
   - name: papers

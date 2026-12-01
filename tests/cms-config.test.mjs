@@ -52,6 +52,21 @@ test("the body pattern accepts every published paper and page", () => {
   }
 });
 
+// Sveltia links the files of an entry, and an unpublished entry (pull request) to its published version,
+// by the i18n canonical slug key (`translationKey` by default) whenever a file holds it as a string, even
+// an empty one. Every new entry saves the field as `''`, so they all collapsed into the one published entry
+// with an empty key: every draft opened and deleted that entry. The key must be one no file or field uses,
+// so entries are linked by their file name, which every locale shares.
+test("the CMS canonical slug key is not a field and no content file holds it", () => {
+  const key = config.i18n?.canonical_slug?.key ?? "translationKey";
+  for (const col of config.collections) {
+    assert.ok(!(col.fields ?? []).some((f) => f.name === key), `${col.name}: field "${key}" is the CMS canonical slug key`);
+  }
+  for (const dir of ["src/content/papers", "src/content/articles", "src/content/pages"]) {
+    for (const file of walk(dir)) assert.ok(!(key in read(file).data), `${file}: holds the CMS canonical slug key "${key}"`);
+  }
+});
+
 test("the slug pattern accepts every published slug", () => {
   for (const [col, dir] of [["papers", "src/content/papers"], ["articles", "src/content/articles"], ["pages", "src/content/pages"]]) {
     const re = new RegExp(field(col, "slug").pattern[0]);
