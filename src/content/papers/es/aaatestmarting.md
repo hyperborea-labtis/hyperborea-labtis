@@ -24,3 +24,5 @@ draft: true
 ---
 
 aaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test marting
+
+![](/sites/default/files/Fig.%2011.webp)
