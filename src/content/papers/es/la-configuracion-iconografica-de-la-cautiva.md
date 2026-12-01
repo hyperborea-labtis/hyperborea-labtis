@@ -110,9 +110,7 @@ Blanes produjo dos iconografías vinculadas con este tópico, ambas tituladas _L
 
 ![Blanes_Cautiva_1880](/sites/default/files/inline-images/perez-sotelo-4-blanes.figura-4.jpg "Juan Manuel Blanes. _La Cautiva_. 1880. Colección privada de Amalia Lacroze de Fortabat, Museo Fortabat, Ciudad de Buenos Aires")
 
-> viejo – Juan Manuel Blanes. _La Cautiva._ 1880. Colección privada de Amalia Lacroze de Fortabat, Museo Fortabat, Ciudad de Buenos Aires
-
-La otra tela muestra a una mujer en primer plano, con las vestiduras desgarradas. Aquí, el rostro se oculta, la mujer mira hacia abajo, avergonzada, sugiriendo deshonra. Al fondo de la imagen se vislumbra una toldería.[\[9\]](#09)
+> La otra tela muestra a una mujer en primer plano, con las vestiduras desgarradas. Aquí, el rostro se oculta, la mujer mira hacia abajo, avergonzada, sugiriendo deshonra. Al fondo de la imagen se vislumbra una toldería.[\[9\]](#09)
 
 ![Blanes_2_1880](/sites/default/files/inline-images/perez-sotelo-5-blanes.-figura-5.jpg "Juan Manuel Blanes. _La Cautiva_. 1880. Colección privada de Amalia Lacroze de Fortabat, Museo Fortabat, Ciudad de Buenos Aires")
 
