@@ -56,5 +56,5 @@ Editora responsable: Ana Lía Gabrieloni
 Laboratorio Texto, imagen y sociedad (LabTIS)  
 hyperborea@hyperborea-labtis.org  
 Sede Andina / UNRN  
-(8400) San C. de Bariloche  
+(8400) San Carlos de Bariloche  
 Argentina

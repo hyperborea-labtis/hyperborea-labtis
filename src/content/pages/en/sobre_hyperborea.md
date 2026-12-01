@@ -53,7 +53,7 @@ Martin Gersbach, [Microagencia](https://microagencia.com)
 ISSN 2618-4397  
 Editor in Chief: Ana Lía Gabrieloni  
 Laboratorio Texto, imagen y sociedad (LabTIS)  
-Mitre 630 1º B  
+hyperborea@hyperborea-labtis.org  
 Sede Andina / UNRN  
-(8400) San C. de Bariloche  
+(8400) San Carlos de Bariloche  
 Argentina
