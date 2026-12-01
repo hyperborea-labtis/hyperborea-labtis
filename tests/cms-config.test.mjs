@@ -55,7 +55,7 @@ test("the body pattern accepts every published paper and page", () => {
 test("the slug pattern accepts every published slug", () => {
   for (const [col, dir] of [["papers", "src/content/papers"], ["articles", "src/content/articles"], ["pages", "src/content/pages"]]) {
     const re = new RegExp(field(col, "slug").pattern[0]);
-    for (const file of walk(dir)) assert.ok(re.test(String(read(file).data.slug)), `${file}: slug`);
+    for (const file of walk(dir)) assert.ok(re.test(String(read(file).data.slug || path.basename(file, ".md"))), `${file}: slug`);
   }
 });
 
