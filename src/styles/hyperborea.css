@@ -765,22 +765,32 @@
   text-align: center;
 }
 
+/* A figure is as wide as its image, centered; its caption sits under the image, aligned with its left edge
+   (academic journal style), smaller and in the secondary text color so it reads apart from the body. */
 .hb-article figure {
+  width: fit-content;
+  max-width: 100%;
   margin: 1.5em auto;
-  text-align: center;
 }
 
-.hb-article figure img,
 .hb-article .field--name-body img {
   display: block;
   margin: 1.2em auto;
 }
 
+.hb-article figure img {
+  display: block;
+  margin: 0 auto;
+}
+
 .hb-article figcaption {
-  font-size: 0.85em;
-  color: #666;
+  /* The caption wraps at the image's width instead of widening the figure. */
+  contain: inline-size;
   margin-top: 8px;
-  text-align: center;
+  font-size: 0.85em;
+  line-height: 1.45;
+  color: var(--hb-muted);
+  text-align: left;
 }
 
 .hb-article a {
