@@ -116,8 +116,6 @@ La otra tela muestra a una mujer en primer plano, con las vestiduras desgarradas
 
 ![Blanes_2_1880](/sites/default/files/inline-images/perez-sotelo-5-blanes.-figura-5.jpg "Juan Manuel Blanes. _La Cautiva_. 1880. Colección privada de Amalia Lacroze de Fortabat, Museo Fortabat, Ciudad de Buenos Aires")
 
-Juan Manuel Blanes. _La Cautiva_. 1880. Museo Nacional de Artes Juan Manuel de Blanes, Montevideo
-
 En ambas imágenes, el cuerpo de la cautiva funciona como un soporte de inscripción de su infortunio. Desde una perspectiva crítica, algunas lecturas han señalado la congruencia alegórica entre el rapto de la cautiva y la usurpación territorial experimentada por las poblaciones indígenas a manos de los blancos, sugiriendo un paralelismo entre la apropiación del cuerpo y la del espacio geográfico: «El cuerpo de la mujer robada ocupó el lugar simbólico del centro del despojo, invirtiendo los términos del mismo: no era el hombre blanco quien despojaba al indio de sus tierras, su libertad y hasta su vida, sino el indio quien robaba al blanco su más preciada pertenencia.» (Malosetti, _Rapto de cautivas blancas_ 9).
 
 Las dos representaciones de Blanes tituladas _La Cautiva_, presumiblemente realizadas entre 1870–1880, leídas en el contexto de la Conquista del Desierto, parecen funcionar como una estrategia visual de instrumentalización del cuerpo femenino para justificar moral y filosóficamente el Estado-Nación moderno. Con todo, la vitalidad de esta temática de las cautivas no se agotó en las producciones iconográficas de Rugendas y Blanes. En las últimas décadas del siglo XIX, dentro del mismo registro, el canon iconográfico exhibe la figura de _la_ cautiva a través de la obra de Ángel Della Valle.
