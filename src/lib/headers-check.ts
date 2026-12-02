@@ -33,6 +33,7 @@ export function liveHeaderProblems(kind: HeaderKind, h: Headers): string[] {
     if (!/\bno-store\b/.test(need("cache-control"))) p.push("cache-control must be no-store on /admin");
     if (!/\bnoindex\b/i.test(need("x-robots-tag"))) p.push("x-robots-tag must say noindex on /admin");
     if (!/unpkg\.com/.test(csp)) p.push("the CMS policy must allow its script from unpkg.com");
+    if (!/(^|;\s*)frame-src [^;]*\bblob:/.test(csp)) p.push("the CMS policy must allow frame-src blob: (the entry preview is a blob: iframe)");
     if (/'wasm-unsafe-eval'|'sha(256|384|512)-/.test(csp)) p.push("the page policy (hashes, wasm-unsafe-eval) leaked into /admin: it is meant for /es /en /fr only");
     for (const policy of list.filter(restricts)) for (const m of cspProblems(policy, { allowInlineStyle: true })) p.push(`/admin policy: ${m}`);
     return p;

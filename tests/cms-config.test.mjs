@@ -119,3 +119,12 @@ test("the «Espacio» toolbar button saves a standalone <br> line and reads one 
   for (const md of ["texto<br>", "<br>texto", "<hr>"]) assert.ok(!space.pattern.test(md), md);
   for (const col of ["papers", "articles", "pages"]) assert.ok(field(col, "body").editor_components.includes("space"), `${col}.body: missing the space button`);
 });
+
+test("the /admin CSP lets the entry preview run: Sveltia renders it in a blob: iframe once a preview style is registered", () => {
+  const headers = fs.readFileSync("public/_headers", "utf8");
+  for (const route of ["/admin", "/admin/*"]) {
+    const block = new RegExp(`^${route.replace(/[*/]/g, "\\$&")}\\n((?:  .*\\n?)*)`, "m").exec(headers)?.[1] ?? "";
+    const csp = /Content-Security-Policy: (.*)/.exec(block)?.[1] ?? "";
+    assert.match(csp, /(^|;\s*)frame-src [^;]*\bblob:/, `${route}: frame-src must allow blob: (the preview iframe)`);
+  }
+});
