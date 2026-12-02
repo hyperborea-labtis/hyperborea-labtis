@@ -55,7 +55,7 @@ test("page: permissions-policy keeps the sensors off and opts out of topics", ()
 });
 
 const ADMIN_CSP =
-  "default-src 'self'; script-src 'self' https://unpkg.com; style-src 'self' 'unsafe-inline' https://unpkg.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'";
+  "default-src 'self'; script-src 'self' https://unpkg.com; style-src 'self' 'unsafe-inline' https://unpkg.com; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'";
 const admin = () => ({ "cache-control": "no-store", "x-robots-tag": "noindex, nofollow", "content-security-policy": `frame-ancestors 'none', ${ADMIN_CSP}` });
 
 test("admin: no-store, noindex and the CMS's own policy", () => {
@@ -74,4 +74,9 @@ test("admin: the strict page policy must not leak into /admin (it would break th
 test("hashed assets are cached for a year, immutable", () => {
   assert.deepEqual(liveHeaderProblems("immutable", { "cache-control": "public, max-age=31536000, immutable" }), []);
   assert.match(liveHeaderProblems("immutable", { "cache-control": "public, max-age=3600" }).join(), /immutable/);
+});
+
+test("admin: the CMS policy must allow blob: frames, or the entry preview is blocked", () => {
+  const noFrames = { ...admin(), "content-security-policy": admin()["content-security-policy"].replace("frame-src 'self' blob:; ", "") };
+  assert.match(liveHeaderProblems("admin", noFrames).join(), /frame-src/);
 });
