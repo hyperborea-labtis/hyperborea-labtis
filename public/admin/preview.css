@@ -1,0 +1,66 @@
+/* Reading styles for the Sveltia CMS entry preview (registered in admin/cms.js). The preview renders
+   in an iframe with plain tags, so these are the `.hb-article` rules of src/styles/hyperborea.css
+   ("Node / article" and "Markdown-rendered article") without the wrapper: keep them in step. */
+
+body {
+  font-family: "Lato", "Helvetica Neue", Arial, sans-serif;
+  color: #2e3436; /* --hb-ink */
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+h2,
+h3 {
+  font-size: 1.2em;
+  font-weight: 700;
+  color: #595959; /* --hb-muted */
+  margin: 1.6em 0 0.5em;
+}
+
+a {
+  color: #7a6200; /* --hb-yellow-text */
+  text-decoration: underline;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.4em auto;
+}
+
+figure {
+  width: fit-content;
+  max-width: 100%;
+  margin: 1.5em auto;
+}
+
+figure img {
+  margin: 0 auto;
+}
+
+figcaption {
+  contain: inline-size;
+  margin-top: 8px;
+  font-size: 0.85em;
+  line-height: 1.45;
+  color: #595959; /* --hb-muted */
+  text-align: left;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #e3e3e3;
+  margin: 2em 0;
+}
+
+blockquote {
+  margin: 1.2em 0;
+  padding-left: 1em;
+  border-left: 3px solid #d8b200; /* --hb-yellow */
+  color: #555;
+}

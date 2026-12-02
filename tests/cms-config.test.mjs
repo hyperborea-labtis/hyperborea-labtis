@@ -77,3 +77,45 @@ test("the slug pattern accepts every published slug", () => {
 test("a paper must name its issue: the site cannot place it otherwise", () => {
   assert.equal(field("papers", "issue").required, true);
 });
+
+test("every body field offers the horizontal rule and keeps the image and code-block components", () => {
+  for (const col of ["papers", "articles", "pages"]) {
+    const components = field(col, "body").editor_components ?? [];
+    for (const c of ["image", "code-block", "hr"]) assert.ok(components.includes(c), `${col}.body: missing editor component ${c}`);
+    assert.match(field(col, "body").hint, /Mayús\+Enter/, `${col}.body: the hint must explain the line break`);
+  }
+});
+
+test("the CMS preview loads the site's reading styles from /admin (the /admin CSP forbids inline scripts)", () => {
+  const html = fs.readFileSync("public/admin/index.html", "utf8");
+  const cms = html.indexOf("@sveltia/cms@");
+  const own = html.indexOf('src="/admin/cms.js"');
+  assert.ok(cms > 0 && own > cms, "cms.js must load after the Sveltia script");
+  const js = fs.readFileSync("public/admin/cms.js", "utf8");
+  assert.match(js, /CMS\.registerPreviewStyle\(["']\/admin\/preview\.css["']\)/);
+  const css = fs.readFileSync("public/admin/preview.css", "utf8");
+  for (const sel of ["hr", "figcaption", "blockquote"]) assert.match(css, new RegExp(`(^|[\\s,])${sel}\\b[^{]*\\{`, "m"), `preview.css: no rule for ${sel}`);
+});
+
+// Loads admin/cms.js against a fake CMS and returns what it registers.
+const loadCmsJs = async () => {
+  const vm = await import("node:vm");
+  const registered = { components: [], styles: [] };
+  const CMS = {
+    registerPreviewStyle: (s) => registered.styles.push(s),
+    registerEditorComponent: (c) => registered.components.push(c),
+  };
+  vm.runInNewContext(fs.readFileSync("public/admin/cms.js", "utf8"), { CMS });
+  return registered;
+};
+
+test("the «Espacio» toolbar button saves a standalone <br> line and reads one back (Markdown drops empty paragraphs)", async () => {
+  const { components } = await loadCmsJs();
+  const space = components.find((c) => c.id === "space");
+  assert.ok(space, "cms.js must register the space component");
+  assert.equal(space.trigger, "button");
+  assert.equal(space.toBlock({}), "<br>");
+  for (const md of ["<br>", "<br/>", "<br />", "<BR>"]) assert.ok(space.pattern.test(md), md);
+  for (const md of ["texto<br>", "<br>texto", "<hr>"]) assert.ok(!space.pattern.test(md), md);
+  for (const col of ["papers", "articles", "pages"]) assert.ok(field(col, "body").editor_components.includes("space"), `${col}.body: missing the space button`);
+});

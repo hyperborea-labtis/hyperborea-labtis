@@ -110,3 +110,14 @@ test("pipeline: normal Markdown and footnote anchors still work", async () => {
   assert.ok(out.includes('<a href="https://a.example/x">enlace</a>'), out);
   assert.ok(out.includes('<p id="01">'), out);
 });
+
+test("pipeline: editors' separators and line breaks survive (*** from the CMS, <hr>/<br> typed in Markdown mode, Shift+Enter)", async () => {
+  const out = await render("Uno\n\n***\n\nDos<br>tres\n\n<hr>\n\nCuatro\\\ncinco\n");
+  assert.equal((out.match(/<hr\s*\/?>/g) ?? []).length, 2, out);
+  assert.equal((out.match(/<br\s*\/?>/g) ?? []).length, 2, out);
+});
+
+test("pipeline: a standalone <br> between paragraphs (the CMS «Espacio» button) stays as a block", async () => {
+  const out = await render("Uno\n\n<br>\n\nDos\n");
+  assert.match(out, /<\/p>\s*<br>\s*<p>/, out);
+});
