@@ -50,6 +50,8 @@ Flujo editorial activado: cada guardado abre un pull request y pasa por Borrador
 
 Edición local sin GitHub: `npm run dev`, abrir `/admin/index.html` en Chrome/Edge y elegir *Work with Local Repository*.
 
+Para mejorar la lectura del cuerpo, el editor del CMS tiene tres recursos: **Mayús+Enter** corta la línea dentro del mismo párrafo (el CMS lo guarda como un salto de línea simple y `src/plugins/breaks.mjs` lo publica como `<br>`, igual que en la vista previa); el botón de **línea horizontal** separa secciones (se guarda como `***`); y el botón **Espacio** deja aire entre dos párrafos (guarda un `<br>` en su propia línea: los Enter repetidos no dejan espacio, porque Markdown descarta los párrafos vacíos). El botón Espacio es un componente propio, registrado en `public/admin/cms.js`. Una etiqueta escrita a mano en el modo de texto enriquecido se guarda escapada (`\<br>`) y se ve como texto; en el modo Markdown sí funciona, y el sitio solo deja pasar las etiquetas de `src/plugins/sanitize.mjs`. La vista previa del CMS usa los estilos de lectura del sitio (`public/admin/preview.css`, cargado por `public/admin/cms.js`): si cambian las reglas de `.hb-article` en `src/styles/hyperborea.css`, actualizarla también.
+
 Las imágenes nuevas se convierten a WebP (máx. 2048 px) y se limitan a 20 MB. Para reducir imágenes pesadas ya existentes: `node scripts/optimize-images.mjs` (`--dry` para simular).
 
 ## Despliegue (Cloudflare Workers con assets)
