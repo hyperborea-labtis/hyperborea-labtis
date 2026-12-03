@@ -9,7 +9,11 @@ export type HeaderKind = "page" | "admin" | "immutable";
 type Headers = Record<string, string | undefined>;
 
 // A CSP has no commas inside, so the joined value splits cleanly.
-const policies = (value: string | undefined) => (value ?? "").split(",").map((s) => s.trim()).filter(Boolean);
+const policies = (value: string | undefined) =>
+  (value ?? "")
+    .split(",")
+    .map((s) => s.trim())
+    .filter(Boolean);
 const restricts = (policy: string) => /\b(script-src|default-src)\b/.test(policy);
 
 export function liveHeaderProblems(kind: HeaderKind, h: Headers): string[] {
@@ -22,7 +26,8 @@ export function liveHeaderProblems(kind: HeaderKind, h: Headers): string[] {
   if (kind === "immutable") {
     const cc = need("cache-control");
     const age = Number(/max-age=(\d+)/.exec(cc)?.[1] ?? 0);
-    if (!/\bimmutable\b/.test(cc) || age < 31536000) p.push(`cache-control must be a year and immutable for hashed files (got "${cc}")`);
+    if (!/\bimmutable\b/.test(cc) || age < 31536000)
+      p.push(`cache-control must be a year and immutable for hashed files (got "${cc}")`);
     return p;
   }
 
@@ -33,9 +38,12 @@ export function liveHeaderProblems(kind: HeaderKind, h: Headers): string[] {
     if (!/\bno-store\b/.test(need("cache-control"))) p.push("cache-control must be no-store on /admin");
     if (!/\bnoindex\b/i.test(need("x-robots-tag"))) p.push("x-robots-tag must say noindex on /admin");
     if (!/unpkg\.com/.test(csp)) p.push("the CMS policy must allow its script from unpkg.com");
-    if (!/(^|;\s*)frame-src [^;]*\bblob:/.test(csp)) p.push("the CMS policy must allow frame-src blob: (the entry preview is a blob: iframe)");
-    if (/'wasm-unsafe-eval'|'sha(256|384|512)-/.test(csp)) p.push("the page policy (hashes, wasm-unsafe-eval) leaked into /admin: it is meant for /es /en /fr only");
-    for (const policy of list.filter(restricts)) for (const m of cspProblems(policy, { allowInlineStyle: true })) p.push(`/admin policy: ${m}`);
+    if (!/(^|;\s*)frame-src [^;]*\bblob:/.test(csp))
+      p.push("the CMS policy must allow frame-src blob: (the entry preview is a blob: iframe)");
+    if (/'wasm-unsafe-eval'|'sha(256|384|512)-/.test(csp))
+      p.push("the page policy (hashes, wasm-unsafe-eval) leaked into /admin: it is meant for /es /en /fr only");
+    for (const policy of list.filter(restricts))
+      for (const m of cspProblems(policy, { allowInlineStyle: true })) p.push(`/admin policy: ${m}`);
     return p;
   }
 
@@ -48,7 +56,8 @@ export function liveHeaderProblems(kind: HeaderKind, h: Headers): string[] {
 
   const hsts = need("strict-transport-security");
   if (hsts) {
-    if (Number(/max-age=(\d+)/.exec(hsts)?.[1] ?? 0) < 31536000) p.push("strict-transport-security: max-age must be at least a year (31536000)");
+    if (Number(/max-age=(\d+)/.exec(hsts)?.[1] ?? 0) < 31536000)
+      p.push("strict-transport-security: max-age must be at least a year (31536000)");
     if (!/includeSubDomains/i.test(hsts)) p.push("strict-transport-security: includeSubDomains is missing");
     if (/preload/i.test(hsts)) p.push("strict-transport-security: preload is not wanted yet (hard to undo)");
   }
@@ -57,6 +66,27 @@ export function liveHeaderProblems(kind: HeaderKind, h: Headers): string[] {
   need("referrer-policy");
   need("cross-origin-opener-policy");
   const pp = need("permissions-policy");
-  if (pp) for (const f of ["camera=()", "microphone=()", "browsing-topics=()"]) if (!pp.includes(f)) p.push(`permissions-policy must contain ${f}`);
+  if (pp)
+    for (const f of ["camera=()", "microphone=()", "browsing-topics=()"])
+      if (!pp.includes(f)) p.push(`permissions-policy must contain ${f}`);
+  return p;
+}
+
+/**
+ * The home pages (/es, /en, /fr) advertise where agents can find things, as RFC 8288 Link headers set in
+ * public/_headers: the sitemap, /llms.txt, the licence and the feed of the page's own language.
+ */
+export function homeLinkProblems(lang: string, h: Headers): string[] {
+  const link = h["link"];
+  if (!link) return ["link is missing (RFC 8288 discovery headers, see public/_headers)"];
+  const p: string[] = [];
+  const has = (rel: string, target: string) =>
+    new RegExp(`<${target.replace(/[.*+?^${}()|[\]\\/]/g, "\\$&")}>[^,]*rel="${rel}"`).test(link);
+  if (!has("sitemap", "/sitemap-index.xml")) p.push('link must carry </sitemap-index.xml>; rel="sitemap"');
+  if (!has("describedby", "/llms.txt")) p.push('link must carry </llms.txt>; rel="describedby"');
+  if (!has("license", "https://creativecommons.org/licenses/by-nc-nd/3.0/"))
+    p.push('link must carry the CC BY-NC-ND 3.0 licence with rel="license"');
+  if (!has("alternate", `/${lang}/rss.xml`))
+    p.push(`link must carry </${lang}/rss.xml>; rel="alternate" (the feed of this language)`);
   return p;
 }
