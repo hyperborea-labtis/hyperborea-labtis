@@ -44,6 +44,8 @@ interface Props {
   breadcrumbs?: { name: string; path: string }[];
   /** Extra <meta name> tags (Google Scholar citation_*); emitted only on indexable pages. */
   metaTags?: { name: string; content: string }[];
+  /** Site-relative path of the Markdown twin of this page (see src/lib/markdown-twin.ts). */
+  markdownPath?: string;
 }
 
 const {
@@ -64,6 +66,7 @@ const {
   jsonLd = [],
   breadcrumbs,
   metaTags = [],
+  markdownPath,
 } = Astro.props;
 const t = useTranslations(lang);
 const metaDescription = description ?? siteDescription(lang);
@@ -115,6 +118,7 @@ const otherLocales = head.hreflang
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="alternate" type="application/rss+xml" title="Hyperborea" href={`/${lang}/rss.xml`} />
+    {markdownPath && <link rel="alternate" type="text/markdown" href={markdownPath} />}
     <meta name="generator" content={Astro.generator} />
   </head>
   <body>
@@ -126,5 +130,9 @@ const otherLocales = head.hreflang
       </main>
       <Footer lang={lang} variant={footerVariant} />
     </div>
+    <script>
+      // WebMCP: read-only search and article tools for AI agents in the browser (src/lib/webmcp.ts).
+      import "../scripts/webmcp";
+    </script>
   </body>
 </html>

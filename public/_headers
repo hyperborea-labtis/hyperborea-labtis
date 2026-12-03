@@ -14,6 +14,17 @@
   X-Frame-Options: DENY
   Content-Security-Policy: frame-ancestors 'none'
 
+# The Link headers of the home pages (sitemap, llms.txt, licence, feed: RFC 8288) are NOT here: they share a rule
+# with the page policy, which scripts/build-headers.mjs generates (src/lib/discovery.ts). Two rules for the same
+# path would not merge, the later would replace this one.
+
+# Markdown twins of the papers (/{lang}/paper/{slug}.md, src/lib/markdown-twin.ts): made for models and tools.
+# The HTML page stays the canonical one for search engines, so the twin is kept out of the index; it is still
+# fully readable by anyone (and by crawlers robots.txt lets in). Checked by `npm run check:headers`.
+/*.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex
+
 # Hashed build output: safe to cache forever.
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
