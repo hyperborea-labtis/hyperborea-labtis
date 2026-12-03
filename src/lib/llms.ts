@@ -44,6 +44,7 @@ export function llmsTxt({ site, issues, sections }: LlmsInput): string {
     "## Fuentes para máquinas",
     "",
     `- [Mapa del sitio](${url("/sitemap-index.xml")})`,
+    `- Cada texto tiene una versión en Markdown, con sus metadatos (autor/a, número, resumen, licencia) en el encabezado: añadan \`.md\` a la dirección del texto (la que empieza por ${url("/es/paper/")})`,
     ...["es", "en", "fr"].map((l) => `- [Canal RSS (${l})](${url(`/${l}/rss.xml`)})`),
     `- [Declaración de accesibilidad](${url("/es/accesibilidad")})`,
     `- [Contacto](${url("/es/contact")})`,

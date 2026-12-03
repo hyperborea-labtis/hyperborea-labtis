@@ -114,3 +114,19 @@ test("home: each relation is required and named in the report", () => {
 test("home: the feed link must be the one of the page's own language", () => {
   assert.match(homeLinkProblems("fr", { link: LINKS }).join(), /\/fr\/rss\.xml/);
 });
+
+const md = () => ({
+  "content-type": "text/markdown; charset=utf-8",
+  "x-robots-tag": "noindex",
+  "x-content-type-options": "nosniff",
+});
+
+test("markdown twin: text/markdown, noindex and nosniff is fine", () => {
+  assert.deepEqual(liveHeaderProblems("markdown", md()), []);
+});
+
+test("markdown twin: a wrong type, an indexable twin or a missing nosniff is reported by name", () => {
+  assert.match(liveHeaderProblems("markdown", { ...md(), "content-type": "text/plain" }).join(), /text\/markdown/);
+  assert.match(liveHeaderProblems("markdown", { ...md(), "x-robots-tag": undefined }).join(), /noindex/);
+  assert.match(liveHeaderProblems("markdown", { ...md(), "x-content-type-options": undefined }).join(), /nosniff/);
+});

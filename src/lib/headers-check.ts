@@ -5,7 +5,7 @@
 
 import { cspProblems } from "./csp.ts";
 
-export type HeaderKind = "page" | "admin" | "immutable";
+export type HeaderKind = "page" | "admin" | "immutable" | "markdown";
 type Headers = Record<string, string | undefined>;
 
 // A CSP has no commas inside, so the joined value splits cleanly.
@@ -28,6 +28,16 @@ export function liveHeaderProblems(kind: HeaderKind, h: Headers): string[] {
     const age = Number(/max-age=(\d+)/.exec(cc)?.[1] ?? 0);
     if (!/\bimmutable\b/.test(cc) || age < 31536000)
       p.push(`cache-control must be a year and immutable for hashed files (got "${cc}")`);
+    return p;
+  }
+
+  if (kind === "markdown") {
+    if (!/^text\/markdown\b/i.test(need("content-type")))
+      p.push(`content-type must be text/markdown for a Markdown twin (got "${h["content-type"]}")`);
+    if (!/\bnoindex\b/i.test(need("x-robots-tag")))
+      p.push("x-robots-tag must say noindex on a Markdown twin (the HTML page is the canonical one)");
+    if ((h["x-content-type-options"] ?? "").toLowerCase() !== "nosniff")
+      p.push("x-content-type-options must be nosniff");
     return p;
   }
 

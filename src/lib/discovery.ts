@@ -4,13 +4,13 @@
 // same rule as the page policy (two rules for the same path do not merge: the later one replaces the first).
 // src/lib/headers-check.ts (homeLinkProblems) checks the live response against the same expectations.
 
-export const LICENSE_URL = "https://creativecommons.org/licenses/by-nc-nd/3.0/";
+import { JOURNAL } from "../data/journal.ts";
 
 export function homeLinkHeader(lang: string): string {
   return [
     `</sitemap-index.xml>; rel="sitemap"; type="application/xml"`,
     `</llms.txt>; rel="describedby"; type="text/plain"`,
-    `<${LICENSE_URL}>; rel="license"`,
+    `<${JOURNAL.license}>; rel="license"`,
     `</${lang}/rss.xml>; rel="alternate"; type="application/rss+xml"; title="RSS"`,
   ].join(", ");
 }

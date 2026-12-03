@@ -20,6 +20,7 @@ const TARGETS = [
   ["page", "/es/paper/aigokeros"],
   ["page", "/es/buscar"],
   ["page", "/es/no-existe-esta-pagina", 404],
+  ["markdown", "/es/paper/aigokeros.md"],
   ["admin", "/admin"],
   ["admin", "/admin/config.yml"],
 ];
