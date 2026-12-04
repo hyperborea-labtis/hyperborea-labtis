@@ -128,3 +128,44 @@ test("the /admin CSP lets the entry preview run: Sveltia renders it in a blob: i
     assert.match(csp, /(^|;\s*)frame-src [^;]*\bblob:/, `${route}: frame-src must allow blob: (the preview iframe)`);
   }
 });
+
+test("the alignment buttons save a Markdown block inside a <div class=\"text-align-…\"> and read it back", async () => {
+  const { components } = await loadCmsJs();
+  for (const [id, side] of [["align-right", "right"], ["align-center", "center"]]) {
+    const c = components.find((x) => x.id === id);
+    assert.ok(c, `cms.js must register ${id}`);
+    assert.equal(c.trigger, "button");
+    const md = c.toBlock({ text: "_Et moi aussi je suis peintre._\nGuillaume Apollinaire (1914)" });
+    // Blank lines inside the div keep the text Markdown (italics, line breaks) instead of raw HTML.
+    assert.equal(md, `<div class="text-align-${side}">\n\n_Et moi aussi je suis peintre._\nGuillaume Apollinaire (1914)\n\n</div>`);
+    const m = c.pattern.exec(`Párrafo.\n\n${md}\n\nOtro párrafo.`);
+    assert.ok(m, `${id}: the pattern must find the block among other paragraphs`);
+    assert.equal(c.fromBlock(m).text, "_Et moi aussi je suis peintre._\nGuillaume Apollinaire (1914)");
+    assert.ok(!c.pattern.test('<div class="otra-clase">\n\ntexto\n\n</div>'), `${id}: only its own class`);
+    const other = components.find((x) => x.id !== id && /^align-/.test(x.id));
+    assert.ok(!c.pattern.test(other.toBlock({ text: "texto" })), `${id}: must not claim the other alignment's block`);
+    for (const col of ["papers", "articles", "pages"]) assert.ok(field(col, "body").editor_components.includes(id), `${col}.body: missing the ${id} button`);
+  }
+});
+
+test("the site and the CMS preview style the aligned blocks the same way, in every page (not only in papers)", () => {
+  const site = fs.readFileSync("src/styles/hyperborea.css", "utf8");
+  const preview = fs.readFileSync("public/admin/preview.css", "utf8");
+  for (const side of ["right", "center"]) {
+    assert.match(site, new RegExp(`\\.hb-article \\.text-align-${side} p\\s*\\{[^}]*text-align:\\s*${side}`));
+    assert.match(preview, new RegExp(`\\.text-align-${side} p\\s*\\{[^}]*text-align:\\s*${side}`));
+  }
+});
+
+test("the «Alinear a la derecha» preview shows the formatting, not the Markdown, and escapes HTML", async () => {
+  const { components } = await loadCmsJs();
+  const preview = components.find((c) => c.id === "align-right").toPreview;
+  assert.equal(
+    preview({ text: "derecha, _derecha_, **derecha**, *otra*" }),
+    '<div class="text-align-right"><p>derecha, <em>derecha</em>, <strong>derecha</strong>, <em>otra</em></p></div>',
+  );
+  assert.equal(preview({ text: "_Et moi_\nGuillaume\n\nSegundo" }), '<div class="text-align-right"><p><em>Et moi</em><br>Guillaume</p><p>Segundo</p></div>');
+  assert.match(preview({ text: "[Hyperborea](https://hyperborea-labtis.org/a_b_c)" }), /<a href="https:\/\/hyperborea-labtis\.org\/a_b_c">Hyperborea<\/a>/, "underscores in a URL are not italics");
+  assert.match(preview({ text: "mi_variable_x y \\_literal\\_" }), /mi_variable_x y _literal_/, "intra-word and escaped underscores stay");
+  assert.doesNotMatch(preview({ text: "<script>alert(1)</script> [x](javascript:alert(1))" }), /<script|href="javascript/);
+});
