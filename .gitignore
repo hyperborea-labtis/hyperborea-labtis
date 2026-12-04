@@ -38,3 +38,6 @@ Thumbs.db
 worker/worker-configuration.d.ts
 /public/_img/
 /src/data/image-manifest.json
+
+# Playwright MCP scratch (page snapshots, console logs)
+/.playwright-mcp/
