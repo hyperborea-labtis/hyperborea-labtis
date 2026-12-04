@@ -116,8 +116,10 @@
 .hb-brand img {
   display: block;
   width: 300px;
-  height: 80px;
-  transition: width 0.2s linear, height 0.2s linear;
+  height: auto;
+  aspect-ratio: 15 / 4; /* the logo is 300x80 */
+  max-width: 100%;
+  transition: width 0.2s linear;
 }
 
 .hb-header-right {
@@ -298,6 +300,17 @@
 .hb-header-container.is-fixed .hb-header-inside {
   min-height: 0;
   padding: 8px 0;
+}
+
+/* The sticky bar takes less of the viewport: a smaller logo (75%) and the language links in a row
+   (stacked they set the bar's height, 3 x 24 px + gaps). */
+.hb-header-container.is-fixed .hb-brand img {
+  width: 225px;
+}
+
+.hb-header-container.is-fixed .hb-lang {
+  flex-direction: row;
+  gap: 0;
 }
 
 /* ---------- Main ---------- */
@@ -900,6 +913,11 @@
 
 /* ---------- Responsive (≤767px) ---------- */
 @media (max-width: 767px) {
+  /* a smaller centred logo leaves more of the first screen to the content */
+  .hb-brand img {
+    width: 240px;
+  }
+
   .hb-header-inside {
     flex-direction: column;
     align-items: center;
