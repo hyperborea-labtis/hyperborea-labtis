@@ -32,7 +32,7 @@ const escapeHtml = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace
 const inlineMarks = (s) =>
   s
     .replace(/\*\*(.+?)\*\*|__(.+?)__/g, (_, a, b) => `<strong>${a ?? b}</strong>`)
-    .replace(/(^|[^\w\\])_(.+?)_(?![\w])|\*(.+?)\*/g, (m, pre, a, b) => (b !== undefined ? `<em>${b}</em>` : `${pre}<em>${a}</em>`));
+    .replace(/(^|[^\w\\])_(.+?)_(?![\w])|\*(.+?)\*/g, (_m, pre, a, b) => (b !== undefined ? `<em>${b}</em>` : `${pre}<em>${a}</em>`));
 const markdownToPreviewHtml = (md) => {
   const links = [];
   const text = escapeHtml(md.replace(/\r\n?/g, "\n").trim()).replace(/\[([^\]]+)\]\(((?:https?:|mailto:|\/|#)[^)\s]*)\)/g, (_, label, href) => {
