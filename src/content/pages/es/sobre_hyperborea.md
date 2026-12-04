@@ -1,7 +1,7 @@
 ---
-translationKey: '66'
 title: Sobre Hyperborea
 slug: sobre_hyperborea
+translationKey: '66'
 aliases: []
 sourceUrl: https://hyperborea-labtis.org/es/sobre_hyperborea
 draft: false
@@ -11,6 +11,8 @@ lang: es
 **_Hyperborea. Revista de ensayo y creación_** es una publicación digital anual sobre literatura, arte y cine del Laboratorio Texto, imagen y sociedad [LabTIS], que funciona en la Sede Andina de la Universidad Nacional de Río Negro desde el año 2016. Las secciones de la revista descansan en los criterios de un equipo compuesto por editores/as que, junto con la dirección de la publicación, se desempeñan como docentes e investigadores en la Universidad Nacional de Río Negro, Universidad de Buenos Aires, Universidad Nacional de La Plata, Universidad Nacional de Rosario, Université Paris Sorbonne, Instituto de Investigaciones Bibliográficas de la Universidad Nacional Autónoma de México, Comisión Nacional de Investigación Científica y Tecnológica de Chile [CONICYT] y el Consejo Nacional de Investigaciones Científico Técnicas de la República Argentina [CONICET]; algunos de ellos, a la par de lo anterior, son traductores, escritores y realizadores de cine de autor.
 
 ![Mercator_Simplified](/sites/default/files/inline-images/Mercator_Simplified.gif)
+
+<div class="text-align-center">
 
 **Directores**  
 Ana Lía Gabrieloni  
@@ -26,7 +28,6 @@ Florencia Llarrull
 Rodolfo Reyes Macaya  
 Tadeo Pablo Stein  
 Mariano Sverdloff  
-
 
 **Edición en francés**  
 Silvana Bianchi
@@ -49,6 +50,8 @@ Bernard Vouilloux, Université Paris-Sorbonne, Francia
 
 **Web**  
 Martin Gersbach, [Microagencia](https://microagencia.com)
+
+</div>
 
 **Revista HYPERBOREA**  
 ISSN 2618-4397  
