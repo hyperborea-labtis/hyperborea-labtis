@@ -4,7 +4,7 @@ slug: aaatestparrafoderecha
 translationKey: ''
 created: ''
 section: ''
-issue: null
+issue: 8
 issueOrder: null
 author: ''
 email: ''
