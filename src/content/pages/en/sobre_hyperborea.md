@@ -1,7 +1,7 @@
 ---
-translationKey: '66'
 title: About Hyperborea
 slug: sobre_hyperborea
+translationKey: '66'
 aliases: []
 sourceUrl: https://hyperborea-labtis.org/en/sobre_hyperborea
 draft: false
