@@ -70,7 +70,7 @@ const t = useTranslations(lang);
             rel="license noopener"
             target="_blank"
           >
-            <img src="/site/cc-88x31.png" alt={t("license.alt")} width="88" height="31" />
+            <img src="/site/cc-88x31.png" alt={t("license.alt")} width="88" height="31" loading="lazy" decoding="async" />
           </a>
         </p>
       </div>
@@ -91,7 +91,7 @@ const t = useTranslations(lang);
         <div class="hb-partners">
           {PARTNERS.map((p) => (
             <a href={p.href} target="_blank" rel="noopener">
-              <img src={p.src} alt={p.alt} width="140" height={p.height} />
+              <img src={p.src} alt={p.alt} width="140" height={p.height} loading="lazy" decoding="async" />
             </a>
           ))}
         </div>
