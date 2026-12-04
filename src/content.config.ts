@@ -1,5 +1,5 @@
 import { defineCollection } from "astro:content";
-import { z } from "astro:schema";
+import { z } from "astro/zod";
 import { glob } from "astro/loaders";
 import type { Loader } from "astro/loaders";
 
@@ -11,7 +11,7 @@ const blankToUndefined = (v: unknown) => (v === "" || v === null ? undefined : v
 const optionalDate = z.preprocess(blankToUndefined, z.coerce.date().optional());
 // Same for other optional non-text fields an editor may clear in the CMS.
 const optionalPositiveInt = z.preprocess(blankToUndefined, z.number().int().positive().optional());
-const optionalUrl = z.preprocess(blankToUndefined, z.string().url().optional());
+const optionalUrl = z.preprocess(blankToUndefined, z.url().optional());
 
 // Extra URLs of the old site that must keep working, one path per line, each
 // starting with "/". They become redirects to this entry at build time

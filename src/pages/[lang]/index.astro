@@ -38,7 +38,7 @@ const intros: Record<Locale, string> = {
       <div class="hb-grid">
         {
           publications.map((p, n) => (
-            <PaperCard title={p.title} href={p.href} image={p.image} columns={3} level={3} titleLang={p.titleLang} eager={n === 0} priority={n === 0} />
+            <PaperCard title={p.title} href={p.href} image={p.image} columns={3} level={3} titleLang={p.titleLang} eager={n < 3} priority={n === 0} />
           ))
         }
       </div>
