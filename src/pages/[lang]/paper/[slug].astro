@@ -156,7 +156,9 @@ const related = relatedPapers(toRelated(paper), (await papersForLocale(lang)).ma
           </section>
         )}
 
-        <Content />
+        <div class="hb-article-body">
+          <Content />
+        </div>
 
         {(section || keywords.length > 0) && (
           <div class="hb-tags">
