@@ -15,7 +15,7 @@ keywords: []
 receivedDate: ''
 evaluatedDate: ''
 publishedDate: ''
-heroImage: ''
+heroImage: /sites/default/files/Reyes copia.webp
 heroAlt: ''
 pdf: ''
 aliases: []
