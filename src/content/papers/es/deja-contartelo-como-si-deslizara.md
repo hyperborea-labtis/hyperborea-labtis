@@ -17,7 +17,7 @@ evaluatedDate: ''
 publishedDate: ''
 heroImage: /sites/default/files/Labarca.webp
 heroAlt: ''
-pdf: /sites/default/files/Labarca.webp
+pdf: ''
 aliases: []
 sourceUrl: ''
 draft: false
