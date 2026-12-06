@@ -7,6 +7,8 @@
 // and loses the title attribute (the caption is already on the page; a tooltip would repeat it).
 // `_text_` or `*text*` in the caption marks the name of a work (a painting, a book, a film): <cite>text</cite>.
 // Images without a title, or inside running text, are left untouched.
+// A figure the CMS saves as HTML (its "Leyenda" field: <figure><img><figcaption>…</figcaption></figure>) is
+// raw HTML, which Markdown does not process, so the text of its figcaption gets the same treatment.
 // The caption is built from the title as text nodes only, so it can never carry HTML. It runs AFTER the
 // sanitizer and BEFORE the images plugin, which then gives the figure's <img> its WebP variants.
 
@@ -34,6 +36,23 @@ export const captionNodes = (title) => {
 };
 
 /**
+ * Marked works in the text of every <figcaption> of a piece of raw HTML (already sanitized, so its text has no
+ * `<`); tags inside the caption (<em>, <a>…) are left as they are.
+ * @param {string} html
+ * @returns {string}
+ */
+const citeInHtmlCaptions = (html) =>
+  html.replace(/(<figcaption(?:\s[^>]*)?>)([\s\S]*?)(<\/figcaption\s*>)/gi, (_m, open, inner, close) => {
+    const marked = inner
+      .split(/(<[^>]*>)/)
+      .map((/** @type {string} */ part, /** @type {number} */ i) =>
+        i % 2 ? part : part.replace(WORK_TITLE, "<cite>$2</cite>"),
+      )
+      .join("");
+    return open + marked + close;
+  });
+
+/**
  * @param {any} node
  * @param {(n: any) => void} fn
  */
@@ -47,6 +66,11 @@ export const figures = {
   name: "figures",
   before(root, ctx) {
     walk(root, (n) => {
+      if (n.type === "raw" && typeof n.value === "string" && /<figcaption/i.test(n.value)) {
+        const value = citeInHtmlCaptions(n.value);
+        if (value !== n.value) ctx.replaceNode(n, { type: "raw", value });
+        return;
+      }
       if (n.type !== "element" || n.tagName !== "p") return;
       const kids = (n.children ?? []).filter((/** @type {any} */ c) => !(c.type === "text" && !c.value.trim()));
       const img = kids.length === 1 && kids[0].type === "element" && kids[0].tagName === "img" ? kids[0] : null;
