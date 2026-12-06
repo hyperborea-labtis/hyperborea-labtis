@@ -12,12 +12,15 @@ p {
   line-height: 1.6;
   text-align: justify;
   /* Journal typesetting: no space between paragraphs; only a paragraph that follows another one is
-     indented, not the first after a heading. */
+     indented, and so is one after a figure or the first of a body that opens with text; not the first
+     after a heading. */
   margin: 0;
   text-indent: 0;
 }
 
+p:first-child,
 p + p,
+figure + p,
 blockquote + p {
   text-indent: 1.5em;
 }
