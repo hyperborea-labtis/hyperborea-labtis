@@ -101,6 +101,7 @@ inconsolable
 <br>
 
 <br>
+
 Me internan latines
 la obligación vuelta placer
 aprenderé el oficio de carpintero
@@ -128,6 +129,7 @@ el mismo río
 <br>
 
 <br>
+
 Madame Ivonne, espiritista
 le inculca palabras de fuego
 las viudas buscan a los caídos del Perú
@@ -152,6 +154,7 @@ crecieron ojos y helechos en las palmas de sus manos
 <br>
 
 <br>
+
 El sol en cántaros quebrados
 espesura al salir de la cabaña
 pólvora entre los dedos, abrazado a un perro
@@ -173,6 +176,7 @@ donde nace una ciudad muere un río
 <br>
 
 <br>
+
 Mar grueso en la pupila
 helechos cimbreados por lenguaraces
 cae nieve, plumas sin memoria
@@ -198,6 +202,7 @@ y la noche retrocede lentamente
 <br>
 
 <br>
+
 Más allá de estas colinas
 nada crece por el viento
 pero en estos pagos de bandurrias
@@ -217,6 +222,7 @@ otra lengua por tu piel
 <br>
 
 <br>
+
 Antes de las primeras lluvias cabalgamos a Traiguén
 los overos se atascan en la selva
 con coligües y lianas que recubren el sendero
@@ -242,6 +248,7 @@ olvidamos rápidamente toda esa miseria
 <br>
 
 <br>
+
 No sé cuándo lo recogieron
 estaba entumido, cargaron con él
 Severino es enjuto, cicatrices en las muñecas
@@ -265,14 +272,14 @@ no puedes hundir los dedos en el papel
 
 <br>
 
-**Rodolfo Reyes Macaya** (Chile, 1988). Escritor e investigador. Doctor en Lengua y literatura por la Sorbona. Actualmente es profesor e investigador postdoctoral en el Instituto de Historia y Patrimonio de la Universidad de Chile. Ha publicado artículos académicos en revistas de Francia, España y Argentina. Entre sus publicaciones literarias destaca la novela *Crin* (Overol, 2021) y el poemario *Yanacona* (Cuadro de Tiza, 2019).
+**Rodolfo Reyes Macaya** (Chile, 1988). Escritor e investigador. Doctor en Lengua y literatura por la Sorbona. Actualmente es profesor e investigador postdoctoral en el Instituto de Historia y Patrimonio de la Universidad de Chile. Ha publicado artículos académicos en revistas de Francia, España y Argentina. Entre sus publicaciones literarias destaca la novela _Crin_ (Overol, 2021) y el poemario _Yanacona_ (Cuadro de Tiza, 2019).
 
 <br>
 
 ## Referencia electrónica
 
-Reyes Macaya, Rodolfo. «Yanacona.» *Hyperborea. Revista de ensayo y creación*, no 9, 2026, pp. xoxo
+Reyes Macaya, Rodolfo. «Yanacona.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 170–182.
 
-URL: https://hyperborea-labtis.org/es/paper/yanacona-reyes-macaya
+URL: [https://hyperborea-labtis.org/es/paper/yanacona-reyes-macaya](https://hyperborea-labtis.org/es/paper/yanacona-reyes-macaya)
 
-DOI: https://doi.org/10.5281/zenodo.23889551
+DOI: [https://doi.org/10.5281/zenodo.23889551](https://doi.org/10.5281/zenodo.23889551)
