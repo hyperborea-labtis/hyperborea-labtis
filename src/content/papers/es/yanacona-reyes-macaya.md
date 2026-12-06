@@ -4,7 +4,7 @@ slug: yanacona-reyes-macaya
 translationKey: ''
 created: ''
 section: Manet et manebit
-issue: null
+issue: 9
 issueOrder: 11
 author: Rodolfo Reyes Macaya
 email: ''
