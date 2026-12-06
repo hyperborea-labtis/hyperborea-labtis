@@ -1,8 +1,7 @@
-// Brand assets derived from the journal's logo (public/site/logo-header.svg, a 300x80 vector
-// recreation with the round emblem in its left 80x80). PROVISIONAL: the SVG redraws the original
-// GIF (text outlined from Cinzel, SIL OFL 1.1, emblem rebuilt from Mercator's 1595 polar map),
-// not an official file. When the client provides the real vector logo, replace the source below
-// (or the outputs) and run `node scripts/build-brand-assets.mjs` again.
+// Brand assets derived from the journal's logo (public/site/logo-header.gif, 300x80, with the
+// round emblem in its left 80x80). PROVISIONAL: the only artwork available is that small GIF,
+// so these are crops and enlargements of it. When the client provides a vector logo, replace
+// the source below (or the outputs) and run `node scripts/build-brand-assets.mjs` again.
 //
 // Writes into public/: favicon.ico (16/32/48), favicon-32.png, apple-touch-icon.png (180),
 // icon-192.png and icon-512.png (the web app manifest, site.webmanifest) and og-default.png (1200x630, the social card used by pages without their own image).
@@ -13,21 +12,15 @@ import sharp from "sharp";
 
 const ROOT = path.resolve(fileURLToPath(import.meta.url), "../..");
 const PUBLIC = path.join(ROOT, "public");
-const LOGO = path.join(PUBLIC, "site", "logo-header.svg");
-const LOGO_W = 300;
-const LOGO_H = 80;
-const EMBLEM_SIZE = 80; // the emblem is the left 80x80 of the logo
-const SCALE = 6; // rasterise the vector at 6x (1800x480) and downsample from there
-
-/** The whole logo rasterised at `scale`x its 300x80 box. */
-const logoAt = (scale) => sharp(LOGO, { density: 72 * scale }).resize(LOGO_W * scale, LOGO_H * scale);
+const LOGO = path.join(PUBLIC, "site", "logo-header.gif");
+const EMBLEM = { left: 0, top: 0, width: 80, height: 80 };
 
 const disc = (size) => Buffer.from(`<svg width="${size}" height="${size}"><circle cx="${size / 2}" cy="${size / 2}" r="${size / 2}"/></svg>`);
 
 /** The emblem as a transparent-cornered disc, `size` px wide. */
 async function emblem(size) {
-  return sharp(await logoAt(SCALE).png().toBuffer())
-    .extract({ left: 0, top: 0, width: EMBLEM_SIZE * SCALE, height: EMBLEM_SIZE * SCALE })
+  return sharp(LOGO)
+    .extract(EMBLEM)
     .resize(size, size, { kernel: "lanczos3" })
     .ensureAlpha()
     .composite([{ input: disc(size), blend: "dest-in" }])
@@ -72,7 +65,8 @@ write(
     .toBuffer(),
 );
 
-// Web app manifest icons: the same black square with the emblem inset.
+// Web app manifest icons: the same black square with the emblem inset (a 512 px icon from an 80 px logo is
+// soft; it improves with the vector logo, like the rest).
 for (const size of [192, 512]) {
   write(
     `icon-${size}.png`,
@@ -83,8 +77,8 @@ for (const size of [192, 512]) {
   );
 }
 
-// Social card: the full logo at 3x, centred on black.
-const logo3x = await logoAt(3).png().toBuffer();
+// Social card: the full logo, enlarged 3x, centred on black.
+const logo3x = await sharp(LOGO).resize(900, 240, { kernel: "lanczos3" }).png().toBuffer();
 write(
   "og-default.png",
   await sharp({ create: { width: 1200, height: 630, channels: 3, background: "#000000" } })
