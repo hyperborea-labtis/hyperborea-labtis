@@ -5,7 +5,7 @@ translationKey: ''
 created: ''
 section: Afinidades electivas
 issue: 9
-issueOrder: 16
+issueOrder: 15
 author: Ana Lía Gabrieloni
 email: ''
 affiliation: ''
@@ -15,7 +15,7 @@ keywords: []
 receivedDate: ''
 evaluatedDate: ''
 publishedDate: ''
-heroImage: ''
+heroImage: /sites/default/files/Gabrieloni2.webp
 heroAlt: ''
 pdf: ''
 aliases: []
