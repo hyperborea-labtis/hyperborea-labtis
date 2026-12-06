@@ -57,3 +57,22 @@ test("pipeline: the figure's image still gets its WebP variants and real size", 
   assert.match(out, /width="2000"/);
   assert.match(out, /loading="lazy"/);
 });
+
+test("a figure the CMS saves as HTML (its «Leyenda» field) gets the same _text_ / *text* works as <cite>", async () => {
+  const md = '<figure><img src="/a.jpg" alt="x"><figcaption>Juan Manuel Blanes. _La Cautiva_. 1880. *Otra obra*</figcaption></figure>\n';
+  const out = await render(md);
+  assert.match(out, /<figcaption>Juan Manuel Blanes\. <cite>La Cautiva<\/cite>\. 1880\. <cite>Otra obra<\/cite><\/figcaption>/);
+});
+
+test("in an HTML caption, underscores inside a word, existing tags and spaces next to them are kept", async () => {
+  const md = '<figure><img src="/a.jpg" alt="x"><figcaption>Archivo foto_1_b de <em>ya</em> y _obra_ fin</figcaption></figure>\n';
+  const out = await render(md);
+  assert.match(out, /<figcaption>Archivo foto_1_b de <em>ya<\/em> y <cite>obra<\/cite> fin<\/figcaption>/);
+});
+
+test("an HTML caption stays sanitized: a script in it is dropped and the works are still marked", async () => {
+  const md = '<figure><img src="/a.jpg" alt="x"><figcaption>_Obra_ <script>alert(1)</script> fin</figcaption></figure>\n';
+  const out = await render(md);
+  assert.ok(!/<script/i.test(out), out);
+  assert.match(out, /<figcaption><cite>Obra<\/cite> {2}fin<\/figcaption>|<figcaption><cite>Obra<\/cite>\s+fin<\/figcaption>/);
+});
