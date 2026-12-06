@@ -23,6 +23,8 @@ sourceUrl: ''
 draft: false
 ---
 
+***
+
 Arranco
 garúa finita en perdigones
 bautismos y tierras de papel
@@ -112,7 +114,7 @@ arranco a plena luz del día
 mantas, harina tostada
 salir adelante en esta vida
 hablar como bruto, si no sabe
-era fanático de *Los misterios de París*
+era fanático de _Los misterios de París_
 monaguillo de latines
 conoce las calles de Londres en sueños
 hasta el english lo blande como un sable
@@ -272,9 +274,11 @@ no puedes hundir los dedos en el papel
 
 <br>
 
+***
+
 **Rodolfo Reyes Macaya** (Chile, 1988). Escritor e investigador. Doctor en Lengua y literatura por la Sorbona. Actualmente es profesor e investigador postdoctoral en el Instituto de Historia y Patrimonio de la Universidad de Chile. Ha publicado artículos académicos en revistas de Francia, España y Argentina. Entre sus publicaciones literarias destaca la novela _Crin_ (Overol, 2021) y el poemario _Yanacona_ (Cuadro de Tiza, 2019).
 
-<br>
+***
 
 ## Referencia electrónica
 
