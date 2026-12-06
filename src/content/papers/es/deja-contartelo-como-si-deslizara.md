@@ -23,6 +23,8 @@ sourceUrl: ''
 draft: false
 ---
 
+***
+
 «Arranco». Con ese verso de una sola palabra inicia _Yanacona_, poemario de Rodolfo Reyes Macaya, y con él el relato de una huida alucinada y una retahíla de preguntas sobre la voz, el lenguaje, el desarraigo, el despojo y la traición. Preguntas que en el texto no echan raíz —fue hurtada—, sino que se despliegan, se echan a andar.
 
 La garúa es finita y cubre perdigones, bautismos y tierras de papel. Empapa el terreno de la escritura y la neblina que trae dificulta su legibilidad. Aunque podemos decir que estamos en el siglo xix: «Me han dicho que es 1888, pero estoy seguro / han pasado menos de cincuenta años desde mi visión».
