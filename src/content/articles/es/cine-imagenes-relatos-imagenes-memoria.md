@@ -4,7 +4,7 @@ slug: cine-imagenes-relatos-imagenes-memoria
 translationKey: ''
 created: 2026-11-27 16:33
 publishedDate: ''
-heroImage: /sites/default/files/Civilizacion.webp
+heroImage: /sites/default/files/ciclo cine.webp
 heroAlt: ''
 pdf: ''
 aliases: []
@@ -12,7 +12,7 @@ sourceUrl: ''
 draft: false
 ---
 
-Ciclo de cine | Imágenes, relatos y poéticas de la memoria
+**Ciclo de cine | Imágenes, relatos y poéticas de la memoria**
 
 <br>
 
@@ -24,9 +24,9 @@ A partir de producciones audiovisuales y textos breves, la actividad abordará l
 
 Se proyectarán:
 
-27.11.- Guzmán, Rubén (dir.). _Civilización_. Argentina, 2012. 56 min. 
+**27.11.-** Guzmán, Rubén (dir.). _Civilización_. Argentina, 2012. 56 min. 
 
-28.11.- Guzmán, Patricio (dir.). _El botón de nácar_. Francia, Chile y España, 2015. 82 min. 
+**28.11.-** Guzmán, Patricio (dir.). _El botón de nácar_. Francia, Chile y España, 2015. 82 min. 
 
 <br>
 
