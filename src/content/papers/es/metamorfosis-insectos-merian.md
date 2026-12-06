@@ -23,9 +23,11 @@ sourceUrl: ''
 draft: false
 ---
 
-Maria Sibylla Merian nació en Alemania a mediados del siglo XVII y falleció en los Países Bajos a inicios del xviii. Estuvo casada con un pintor y grabador, de quien se separó al amparo de una comunidad labadista —de carácter separatista y de origen calvinista dentro del espectro protestante de la época— a la que se unió en la región de Frisia. En el año 1699 viajó a Surinam, cuyo dominio los neerlandeses habían arrebatado a los ingleses y donde el cultivo de la caña y la exportación de azúcar se habían convertido en un negocio de cifras tan siderales como las asociadas a la «importación» de personas desde África para someterlas a la esclavitud en las plantaciones.
+***
 
-Tras visitar las célebres colecciones naturalistas de Ámsterdam, Merian se interesa por saber cómo «las orugas se convertían en crisálidas, y luego en mariposas» (Merian 13), esto es, por saber cómo transcurre la vida mutante y fugitiva en los lugares que esos seres habitan. Le interesa, además, averiguarlo por sí misma, más allá de las huellas de esa vida que otros habían reunido y exhibían disecadas en los gabinetes naturalistas. Merian permanece en Surinam hasta 1701. Ya en Holanda, prepara, a partir de los dibujos y las observaciones del viaje, las sesenta imágenes sobre pergamino que servirán de modelo a las calcografías de su _Metamorphosis insectorum Surinamensium_. El libro, publicado en Ámsterdam en 1705, en latín y en neerlandés, es un catálogo fascinante de las plantas, los insectos y otros animales de esa región de América del Sur. Micaela van Muylem ofrece una traducción de la versión neerlandesa, publicada por Revelada Editorial (Buenos Aires, 2025) en una edición que, alternando los textos con las respectivas planchas, nos atrae tanto por su contenido como por su diseño.
+Maria Sibylla Merian nació en Alemania a mediados del siglo XVII y falleció en los Países Bajos a inicios del XVIII. Estuvo casada con un pintor y grabador, de quien se separó al amparo de una comunidad labadista —de carácter separatista y de origen calvinista dentro del espectro protestante de la época— a la que se unió en la región de Frisia. En el año 1699 viajó a Surinam, cuyo dominio los neerlandeses habían arrebatado a los ingleses y donde el cultivo de la caña y la exportación de azúcar se habían convertido en un negocio de cifras tan siderales como las asociadas al rapto y el comercio de personas para someterlas a la esclavitud en las plantaciones.
+
+Tras visitar las célebres colecciones naturalistas de Ámsterdam, Merian se interesa por saber cómo «las orugas se convertían en crisálidas, y luego en mariposas» (Merian 13), esto es, por saber cómo transcurre la vida mutante y fugitiva en los lugares que esos seres habitan naturalmente. Le interesa, además, averiguarlo por sí misma, más allá de las huellas de esa vida que otros habían reunido y exhibían disecadas en los gabinetes naturalistas. Merian permanece en Surinam hasta 1701. Ya en Holanda, prepara, a partir de los dibujos y las observaciones del viaje, las sesenta imágenes sobre pergamino que servirán de modelo a las calcografías de su _Metamorphosis insectorum Surinamensium_. El libro, publicado en Ámsterdam en 1705, en latín y en neerlandés, es un catálogo fascinante de las plantas, los insectos y otros animales de esa región de América del Sur. Micaela van Muylem ofrece una traducción de la versión neerlandesa, publicada por Revelada Editorial (Buenos Aires, 2025) en una edición que, alternando los textos con las respectivas planchas, nos atrae tanto por su contenido como por su diseño.
 
 La anfibia fascinación que atrapa a Merian ante la naturaleza no es precisamente lo que reviste de originalidad su obra. Sus intereses responden al cruce característico de la época entre la observación y la descripción propias de la tradición naturalista, por un lado, y el dibujo y la teoría de la representación que confluyen en la historia del arte, por el otro. _Le Détail du monde. L’art perdu de la description de la nature_ (2019), un estudio de Romain Bertrand sobre las relaciones entre historia natural e ilustración (fundamentalmente entre los siglos XVIII y XIX), invita a considerar que en el libro de Merian los enigmáticamente diminutos botones rojos del cuerpo de las orugas, apenas visibles a través de una lupa, se imponen a la atención junto con las alas de las mariposas, los lagartos, los árboles y los arbustos, «no porque el ser humano importara poco, sino porque todo importaba infinitamente» (Bertrand 4–5). E importaba en la medida en que la naturaleza deparaba fenómenos que el ojo humano no estaba acostumbrado a ver. Precisamente esos fenómenos debían quedar fuera de las artes de la pintura y la escultura por su capacidad de irritar la mirada del espectador, según la expresión de algunos pintores académicos de entonces.
 
@@ -41,9 +43,9 @@ La descripción de la lámina XLV, es motivo de uno de los textos más breves e 
 
 ## Notas
 
-[01] Véase «La experiencia del final y la literatura como museo.» _Dossier_ «La precariedad de la situación.» Editado por Cristian Molina, _El taco en la brea_, no 18, junio-noviembre 2023, pp. 156–167. https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/ElTacoenlaBrea/article/view/13193/18127
+[01] Véase «La experiencia del final y la literatura como museo.» _Dossier_ «La precariedad de la situación.» Editado por Cristian Molina, _El taco en la brea_, no 18, junio-noviembre 2023, pp. 156–167. [https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/ElTacoenlaBrea/article/view/13193/18127](https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/ElTacoenlaBrea/article/view/13193/18127)
 
-[02] En el sentido que Pablo Oyarzún analiza en «Extraña sensación, Kant sobre el asco». _Methodus_, no 3, 2008, pp. 7–21. https://doi.org/10.5771/0718-2775-2008-3-7
+[02] En el sentido que Pablo Oyarzún analiza en «Extraña sensación, Kant sobre el asco». _Methodus_, no 3, 2008, pp. 7–21. [https://doi.org/10.5771/0718-2775-2008-3-7](https://doi.org/10.5771/0718-2775-2008-3-7)
 
 [03] Diría que aquí radica lo diferencial de este libro: el modo de ejecución visual de las ilustraciones en articulación con el género las descripciones verbales.
 
@@ -53,9 +55,13 @@ Merian, Maria Sibylla. _La metamorfosis de los insectos de Surinam_. Prólogo de
 
 ## Bibliografía
 
-Gabrieloni, Ana Lía. «La experiencia del final y la literatura como museo.» _Dossier_ «La precariedad de la situación.» Editado por Cristian Molina, _El taco en la brea_, no 18, junio-noviembre 2023, pp. 156–167. https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/ElTacoenlaBrea/article/view/13193/18127
+Gabrieloni, Ana Lía. «La experiencia del final y la literatura como museo.» _Dossier_ «La precariedad de la situación.» Editado por Cristian Molina, _El taco en la brea,_ no 18, junio-noviembre 2023, pp. 156–167. [https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/ElTacoenlaBrea/article/view/13193/18127](https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/ElTacoenlaBrea/article/view/13193/18127)
 
-Oyarzún, Pablo. «Extraña sensación, Kant sobre el asco». _Methodus_, no 3, 2008, pp. 7–21. https://doi.org/10.5771/0718-2775-2008-3-7
+Oyarzún, Pablo. «Extraña sensación, Kant sobre el asco». _Methodus_, no 3, 2008, pp. 7–21. [https://doi.org/10.5771/0718-2775-2008-3-7](https://doi.org/10.5771/0718-2775-2008-3-7?utm_source=chatgpt.com)
+
+## 
+
+***
 
 ## Referencia electrónica
 
