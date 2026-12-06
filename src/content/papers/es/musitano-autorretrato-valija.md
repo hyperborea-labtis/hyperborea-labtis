@@ -5,7 +5,7 @@ translationKey: ''
 created: ''
 section: Afinidades electivas
 issue: 9
-issueOrder: 17
+issueOrder: 16
 author: Adriana Musitano
 email: adrianamusitano@gmail.com
 affiliation: Bosquemadura e-ditorial de arte, Córdoba
@@ -15,7 +15,7 @@ keywords: []
 receivedDate: ''
 evaluatedDate: ''
 publishedDate: ''
-heroImage: ''
+heroImage: /sites/default/files/Musitano8.webp
 heroAlt: ''
 pdf: ''
 aliases: []
