@@ -23,6 +23,8 @@ sourceUrl: ''
 draft: false
 ---
 
+***
+
 Lewis Carroll nos mostró las palabras valija —_portmanteau words_— cuando Humpty Dumpty enseña a Alicia que, al igual que una valija (que se abre en dos mitades), en estas palabras hay «dos significados empaquetados en una sola».[\[1\]](#01) Desde ese concepto lúdico quiero entrar y salir portando imágenes de lo que se abre y cierra, para asir algunas preguntas e interpretaciones que me ha generado la muestra (que estuvo disponible en Córdoba hasta el 27 de noviembre) y que se inauguró en 220 Cultura Contemporánea, _Leopardos cazan leopardos_, con la curaduría de Gustavo Blázquez y Sofía Torres Kosiba.
 
 _— Autorretrato-valija_. Busco estas palabras como imágenes-conceptos con su doble significado para asir algo de lo que hace presente Marcello Mercado con una cabeza escaneada y hecha _arte_ —mediante 3D e IA— en la que su rostro y sus proporciones biológicas exactas han sido manipuladas. Contemplamos uno o múltiples autorretrato/s aunque no lo vemos como un mapa de [auto] información, de quien se [auto] escanea. Digo [auto] entre corchetes porque no olvido la IA, esa presencia ausencia que hace que lo propio del artista se extrañe (en el doble sentido de lo que queda fuera y se lamenta como pérdida). La [auto]representación de aquello que vemos —como si fuera su rostro— en autorretrato porque el algoritmo vincula lo orgánico y lo sintético, en sus mutaciones, errores e inestabilidad.
@@ -162,6 +164,8 @@ Musitano, Adriana. «De la puesta en abismo a los paisajes ficcionales». _Pharu
 \_\_\_ ; «Marcello Mercado, Argentina, el videoarte y la representación audiovisual del cadáver». _Poéticas de lo cadavérico. Teatro, plástica y videoarte de fines del siglo XX_, Comunicarte, 2011, pp. 295–320.
 
 Tosco, Bianca, e Ignacio Liziardi. «El valor de un dedo mocho: Agustín Tosco entre la inteligencia artificial, el conocimiento del pasado y la imaginación histórica». _La tinta_, 20 oct. 2026, https://latinta.com.ar/2026/10/20/valor-dedo-mocho-agustin-tosco-inteligencia-artificial-conocimiento-pasado-imaginacion-historica/.
+
+***
 
 ## Referencia electrónica
 
