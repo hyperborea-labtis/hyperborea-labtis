@@ -1133,6 +1133,11 @@
 .hb-article-body blockquote p,
 .hb-article-body li p { text-indent: 0; }
 .hb-article-body p[id] { margin-top: 0.4em; }
+/* Verse lines shifted with spaces: Markdown reads 4+ spaces as a code block. The journal has no code, so
+   they read as text and keep their spaces. Keep in step with public/admin/preview.css. */
+.hb-article pre { margin: 0; font: inherit; font-size: 16px; line-height: 1.6; white-space: pre-wrap; }
+.hb-article blockquote pre { font-size: inherit; line-height: 1.4; }
+.hb-article pre code { font: inherit; }
 .hb-article-author { font-size: 15px; color: var(--hb-ink); }
 /* Category + keywords after a paper */
 .hb-tags { margin-top: 2em; }

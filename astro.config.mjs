@@ -121,7 +121,9 @@ export default defineConfig({
   // title into its caption; `breaks` turns a newline inside a paragraph (Shift+Enter in the CMS) into <br>;
   // `images` runs last (it adds srcset/sizes, which the sanitizer would drop).
   // `satteri()` is Astro's default Markdown processor; this only adds the plugins.
-  markdown: { processor: satteri({ hastPlugins: [sanitize, footnotes, figures, breaks, images] }) },
+  // No syntax highlighting: the journal has no code, and a verse shifted with 4+ spaces (a code block in
+  // Markdown) must not turn into a dark box with inline styles.
+  markdown: { processor: satteri({ hastPlugins: [sanitize, footnotes, figures, breaks, images] }), syntaxHighlight: false },
   trailingSlash: "never",
   build: { format: "file" },
   // Never inline assets as data: URIs (fonts included): keeps the CSP free of `data:`

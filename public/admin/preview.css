@@ -18,7 +18,8 @@ p {
   text-indent: 0;
 }
 
-p:first-child,
+/* :where() keeps this at the weight of a plain `p`, so quotes, list items and aligned blocks still win. */
+p:where(:first-child),
 p + p,
 figure + p,
 blockquote + p {
@@ -110,4 +111,15 @@ blockquote p {
 .text-align-right + p,
 .text-align-center + p {
   text-indent: 1.5em;
+}
+
+/* Verse lines shifted with spaces: Markdown reads 4+ spaces as a code block. The journal has no code, so
+   they read as text and keep their spaces. Keep in step with src/styles/hyperborea.css. */
+pre,
+pre code {
+  margin: 0;
+  padding: 0;
+  background: none;
+  font: inherit;
+  white-space: pre-wrap;
 }
