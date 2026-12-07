@@ -1,5 +1,5 @@
 ---
-title: «Deja contártelo como si deslizara  / otra lengua por tu piel»  Sobre Yanacona de Rodolfo Reyes Macaya
+title: «Deja contártelo como si deslizara  / otra lengua por tu piel.» Sobre Yanacona de Rodolfo Reyes Macaya
 slug: deja-contartelo-como-si-deslizara
 translationKey: ''
 created: ''
@@ -55,7 +55,7 @@ Rodolfo Reyes Macaya, _Yanacona_, Ed. Cuadro de Tiza, 2019, Santiago de Chile, 3
 
 ## Referencia electrónica
 
-Labarca, Nicolás. «Deja contártelo como si deslizara / otra lengua por tu piel» Sobre _Yanacona_ de Rodolfo Reyes Macaya.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 167–169.
+Labarca, Nicolás. «"Deja contártelo como si deslizara / otra lengua por tu piel". Sobre _Yanacona_ de Rodolfo Reyes Macaya.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 167–169.
 
 URL: [https://hyperborea-labtis.org/es/paper/deja-contartelo-como-si-deslizara](https://hyperborea-labtis.org/es/paper/deja-contartelo-como-si-deslizara)
 
