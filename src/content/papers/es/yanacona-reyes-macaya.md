@@ -38,7 +38,7 @@ recuerdos zurcen tus párpados
 <br>
 
 <br>
-
+⧽⧼⧽⧼
 <br>
 
 <br>
@@ -73,7 +73,7 @@ moneda fundida sobre párpados
 <br>
 
 <br>
-
+⧽⧼⧽⧼
 <br>
 
 <br>
@@ -99,7 +99,7 @@ inconsolable
 <br>
 
 <br>
-
+⧽⧼⧽⧼
 <br>
 
 <br>
@@ -127,7 +127,7 @@ el mismo río
 <br>
 
 <br>
-
+⧽⧼⧽⧼
 <br>
 
 <br>
@@ -152,7 +152,7 @@ crecieron ojos y helechos en las palmas de sus manos
 <br>
 
 <br>
-
+⧽⧼⧽⧼
 <br>
 
 <br>
@@ -174,7 +174,7 @@ donde nace una ciudad muere un río
 <br>
 
 <br>
-
+⧽⧼⧽⧼
 <br>
 
 <br>
@@ -200,7 +200,7 @@ y la noche retrocede lentamente
 <br>
 
 <br>
-
+⧽⧼⧽⧼
 <br>
 
 <br>
@@ -220,7 +220,7 @@ otra lengua por tu piel
 <br>
 
 <br>
-
+⧽⧼⧽⧼
 <br>
 
 <br>
@@ -246,7 +246,7 @@ olvidamos rápidamente toda esa miseria
 <br>
 
 <br>
-
+⧽⧼⧽⧼
 <br>
 
 <br>
