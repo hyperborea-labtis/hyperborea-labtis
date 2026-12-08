@@ -31,11 +31,11 @@ Lewis Carroll nos mostró las palabras valija —_portmanteau words_— cuando H
 
 _— Autorretrato-valija_. Busco estas palabras como imágenes-conceptos con su doble significado para asir algo de lo que hace presente Marcello Mercado con una cabeza escaneada y hecha _arte_ —mediante 3D e IA— en la que su rostro y sus proporciones biológicas exactas han sido manipuladas. Contemplamos uno o múltiples autorretrato/s aunque no lo vemos como un mapa de [auto] información, de quien se [auto] escanea. Digo [auto] entre corchetes porque no olvido la IA, esa presencia ausencia que hace que lo propio del artista se extrañe (en el doble sentido de lo que queda fuera y se lamenta como pérdida). La [auto]representación de aquello que vemos —como si fuera su rostro— en autorretrato porque el algoritmo vincula lo orgánico y lo sintético, en sus mutaciones, errores e inestabilidad.
 
-Me pregunto: ¿se relativiza la forma mimética? ¿Se relativizan los géneros artísticos implicados (¿escultura, dibujo, fotografía?). Si interrogo a la IA, dice que «el pincel es reemplazado por el código», insatisfecha insisto y agrega que esa «cabeza es un archivo bio-tecnológico en constante transformación». Necesito dar un salto interpretativo para acercarme más a cómo opera el [auto]retrato en la muestra _Leopardos cazan leopardos_, abandonando ese pensar la cabeza en 3D como una representación del artista. No más autorretrato, ni historia del arte, aunque recuerdo a Durero. Lo [auto] entre corchetes desajusta, descorceta y quizás se desentiende de lo subjetivo del sí mismo, pareciera que trae ese duelo de la ausencia, aun en la «presencia» que cada cabeza expone. Pienso, reviso algunos conceptos, busco ese salto interpretativo y la IA me acerca el leopardo —voy al depredador— para señalar lo que denomina «autofagia de la identidad», cito a la IA, que a su vez remite a fuentes que a su vez citan:
+Me pregunto: ¿se relativiza la forma mimética? ¿Se relativizan los géneros artísticos implicados (¿escultura, dibujo, fotografía?)? Si interrogo a la IA, dice que «el pincel es reemplazado por el código», insatisfecha insisto y agrega que esa «cabeza es un archivo bio-tecnológico en constante transformación». Necesito dar un salto interpretativo para acercarme más a cómo opera el [auto]retrato en la muestra _Leopardos cazan leopardos_, abandonando ese pensar la cabeza en 3D como una representación del artista. No más autorretrato, ni historia del arte, aunque recuerdo a Durero. Lo [auto] entre corchetes desajusta, descorceta y quizás se desentiende de lo subjetivo del sí mismo, pareciera que trae ese duelo de la ausencia, aun en la «presencia» que cada cabeza expone. Pienso, reviso algunos conceptos, busco ese salto interpretativo y la IA me acerca el leopardo —voy al depredador— para señalar lo que denomina «autofagia de la identidad», cito a la IA, que a su vez remite a fuentes que a su vez citan:
 
 > el código está cazando al código, la imagen depreda a la imagen. No hay un referente externo. El salto interpretativo aquí es entender su cabeza como un territorio de autofagia digital: _la identidad devorándose a sí misma_ para subsistir como pura mutación [1, 2, 3, 4] (Destacado nuestro)
 
-— Desde la perspectiva de las poéticas de lo cadavérico (Musitano, «Marcello Mercado») analicé la obra de Mercado de los años 90 y 2000 y ahora dos décadas después trato de comprender algunas obras de la muestra antes mencionada, en relación con el [auto]retrato, en lo que vislumbro una faz apofática, en la _vía negativa_. Con Walter Benjamin (1990) sabemos cómo opera la representación del cadáver en el arte barroco y con Louis Marin (2023) que la calavera es «un universal retratado», el retrato de cualquiera. Cadáver y calavera en sus representaciones dejan percibir los tres estados de desintegración y como _vanitas_ comportan una reflexividad icónica, que trae con el arte el pensamiento sobre la finitud humana y opera en esa materialidad en nosotros con efectos de opacidad. Mientras sí se trata del rostro del dios hecho hombre, conocemos en el retrato la figuración de lo no figurable, lo invisible en lo visible, pues el retrato místico es la presencia de lo invisible y la ausencia de lo visible (remito a Marin, páginas 56–80, cuando se refiere el retrato de Juan el Bautista, de Philippe de Champaigne y al retrato de María Magdalena del mismo pintor, en lo que el semiólogo francés llama «el retiro de la pintura», pág. 68). Mercado no descompone como en sus obras de videoarte de fines del siglo xx cadáveres biológicos, ahora descompone la noción de rostro y la del género autorretrato.
+— Desde la perspectiva de las poéticas de lo cadavérico (Musitano, «Marcello Mercado») analicé la obra de Mercado de los años 90 y 2000 y ahora dos décadas después trato de comprender algunas obras de la muestra antes mencionada, en relación con el [auto]retrato, en lo que vislumbro una faz apofática, en la _vía negativa_. Con Walter Benjamin (1990) sabemos cómo opera la representación del cadáver en el arte barroco y con Louis Marin (2023) que la calavera es «un universal retratado», el retrato de cualquiera. Cadáver y calavera en sus representaciones dejan percibir los tres estados de desintegración y como _vanitas_ comportan una reflexividad icónica, que trae con el arte el pensamiento sobre la finitud humana y opera en esa materialidad en nosotros con efectos de opacidad. Mientras sí se trata del rostro del dios hecho hombre, conocemos en el retrato la figuración de lo no figurable, lo invisible en lo visible, pues el retrato místico es la presencia de lo invisible y la ausencia de lo visible (remito a Marin, páginas 56–80, cuando se refiere al retrato de Juan el Bautista, de Philippe de Champaigne y al retrato de María Magdalena del mismo pintor, en lo que el semiólogo francés llama «el retiro de la pintura», pág. 68). Mercado no descompone como en sus obras de videoarte de fines del siglo xx cadáveres biológicos, ahora descompone la noción de rostro y la del género autorretrato.
 
 Su cabeza (o suerte de retrato de sí) resulta de un intenso trabajo digital y —fijada y mostrada ante nosotros como una «obra de arte»— es claro que esa forma se halla en un estado de sustracción permanente desde que entró al territorio de lo cibernético. Marin (85) expresa que el «retrato del yo es solo un retrato de un espectro. Es el retrato de _la ausencia del yo en sí mismo_». En Mercado hacemos el salto que va del espectro a lo que queda cuando el algoritmo hace su tarea y ¿quita? ¿desfonda? humanidad ¿al rostro? ¿al arte?
 
@@ -45,7 +45,7 @@ En estas obras de Mercado coexisten los contrarios de un modo especial —más a
 
 ![Primer plano de un rostro masculino con los ojos cerrados y protuberancias en la frente, donde fragmentos de piel se desprenden dejando ver zonas con patrones geométricos multicolores y texturas que se mezclan con una masa difusa sobre un fondo gris.](/sites/default/files/Imagen%202.webp "musitano 2")
 
-— Si caracterizo a estas cabezas como [auto]retrato por \*vía negativa\* es porque la identidad se enuncia a través del vaciamiento de lo humano y en el caso de las fórmulas matemáticas logradas con IA —como sucede con la obra que referencia a Vincent Van Gogh y es parte de la exhibición— serían retratos en su desaparición, imágenes de lo real hacia una síntesis de información digital.[\[2\]](#02)  
+— Si caracterizo a estas cabezas como [auto]retrato por \*vía negativa\* es porque la identidad se enuncia a través del vaciamiento de lo humano y en el caso de las fórmulas matemáticas logradas con IA —como sucede con la obra que referencia a Vincent van Gogh y es parte de la exhibición— serían retratos en su desaparición, imágenes de lo real hacia una síntesis de información digital.[\[2\]](#02)  
 
 La IA contesta a mis afirmaciones sobre la _vía negativa_ del [auto] quehacer del artista: «El retrato apofático se niega a revelar al sujeto.\[[1](https://hoydia.com.ar/cultura/marcello-mercado-vuelve-a-la-ciudad/), [2](https://www.flusserstudies.net/person/marcello-mercado)].» Suma indicando su saber sobre el misterio de aquellas obras de arte como la obra de Edesa —más adelante vuelvo a las imágenes _aqueropoiéticas_— o el Cristo de Nápoles que con esos velos que cubren el cuerpo aparece lo imposible de la _poíesis_, porque en sus transparencias y pliegues en la piedra surge lo inexplicable de cómo fueron realizadas ciertas partes de la escultura. Es notoria esa referencia oculta cuando realiza la comparación entre el videoarte y el _Cristo velato_ de 1753:
 
@@ -65,7 +65,7 @@ Marin da una clave y «el retrato verdad» parece ser el de Edesa, Siria, solo c
 
 Anoto la explicación que me da Mercado ante mi pedido para conocer la técnica usada para lograr las imágenes de su [auto]retrato:
 
-> Generé un modelo tridimensional de mi cabeza y [en este caso] las cabezas de mis tres perros con un escáner 3 D. Sobre ese modelo apliqué procesos algorítmicos, es decir, transformaciones guiadas por software. Luego utilicé herramientas de inteligencia artificial que responden a instrucciones escritas. Durante mucho tiempo _fui ajustando esas instrucciones hasta obtener una versión visual precisa_. De ese resultado generé una imagen final, la imprimí en papel de calidad artística y la enmarqué. Esa es la pieza exhibida (Mercado, WhatsApp, 03/11/26: 2: 14 p.m. Destacado nuestro).
+> Generé un modelo tridimensional de mi cabeza y [en este caso] las cabezas de mis tres perros con un escáner 3D. Sobre ese modelo apliqué procesos algorítmicos, es decir, transformaciones guiadas por software. Luego utilicé herramientas de inteligencia artificial que responden a instrucciones escritas. Durante mucho tiempo _fui ajustando esas instrucciones hasta obtener una versión visual precisa_. De ese resultado generé una imagen final, la imprimí en papel de calidad artística y la enmarqué. Esa es la pieza exhibida (Mercado, WhatsApp, 03/11/26: 2:14 p.m. Destacado nuestro).
 
 — Marcello «caza» su rostro, lo procesa y asimila muchas veces, lo des-figura en la no-representación del algoritmo y lo que era materialidad de sí pareciera quedar parcelada y nos la deja para contemplar, rechazar o emocionarnos ante lo que denomino un _paisaje ficcional_ del sí, porque quizás no sea más [auto]retrato. Según mi intercambio con la IA «ella» describe a ese paisaje ficcional que conceptualizo, como una «topografía post-humana de la identidad inestable [que] despoja al rostro de su psicología para convertirlo en un territorio autónomo de descomposición informativa».
 
@@ -87,13 +87,13 @@ Flavia Dezzutto responde:
 
 Flavia consigna que «Lo apofático puede usarse en un sentido más bien privativo, para aquellas realidades no por defecto sino por exceso». Agrega: «es ese un uso más esquivo», el que tal vez sea el que le doy cuando analizo la obra de Mercado. Sabemos que no hay una realidad eminente, sí la imposibilidad conceptual de no poder nombrar esa realidad del [auto]retrato, que deja de lado lo _poiético_ _per se_ al usar la IA y el escaneo 3D, aunque la explicación del artista antes citada desmienta en parte esta afirmación. Es evidente que hay un proyecto, un deseo, un tomar un instrumento (usar la IA y el escaneo de modo operativo, instrumental) y que al requerir información, detener, corregir, revisar el proceso, guiarlo o fijarlo es cuando aparece la _poíesis_, el arte.
 
-Pienso en Bertold Brecht y en ese artículo de Benjamin (1979) sobre cómo el artista se debe apropiar de las condiciones de producción de su época, conocer y refuncionalizar la tecnología para que su arte motive el pensamiento crítico tan necesario para una vida social digna. Voy hacia Harum Farocki (2023) y a cómo usa la cámara para lograr —lo que llaman Antje Ehmann y Kodwo Eshun— sus «imágenes operativas» o las «imágenes protésicas». Los analistas del trabajo de Farocki me dan notaciones valiosas cuando se detienen en la letra O y definen distintos tipos de imágenes que el cineasta ha usado en sus películas. Una, la _Operational image_, «imágenes no pensadas para ojos humanos que transforman al espectador doméstico en un técnico de guerra». Esa es la cámara «que rastrea, reconoce y persigue a sus blancos…» (302–303). El segundo tipo que me interesa es la imagen protésica que «guarda un aire de peligro, porque desempeña funciones que son dañinas para los humanos», como la cámara dentro de una cloaca o una «cámara médica que se mueve sinuosamente dentro del cuerpo». Y la cuarta es la imagen de datos. Estas modalidades de uso de la tecnología indican lo que un artista puede hacer al apropiarse de lo tecnológico, lo que podríamos hacer extensivo —guardando sus diferencias— a los usos que le da Mercado a la IA y al escáner.
+Pienso en Bertolt Brecht y en ese artículo de Benjamin (1979) sobre cómo el artista se debe apropiar de las condiciones de producción de su época, conocer y refuncionalizar la tecnología para que su arte motive el pensamiento crítico tan necesario para una vida social digna. Voy hacia Harun Farocki (2023) y a cómo usa la cámara para lograr —lo que llaman Antje Ehmann y Kodwo Eshun— sus «imágenes operativas» o las «imágenes protésicas». Los analistas del trabajo de Farocki me dan notaciones valiosas cuando se detienen en la letra O y definen distintos tipos de imágenes que el cineasta ha usado en sus películas. Una, la _Operational image_, «imágenes no pensadas para ojos humanos que transforman al espectador doméstico en un técnico de guerra». Esa es la cámara «que rastrea, reconoce y persigue a sus blancos…» (302–303). El segundo tipo que me interesa es la imagen protésica que «guarda un aire de peligro, porque desempeña funciones que son dañinas para los humanos», como la cámara dentro de una cloaca o una «cámara médica que se mueve sinuosamente dentro del cuerpo». Y la cuarta es la imagen de datos. Estas modalidades de uso de la tecnología indican lo que un artista puede hacer al apropiarse de lo tecnológico, lo que podríamos hacer extensivo —guardando sus diferencias— a los usos que le da Mercado a la IA y al escáner.
 
 ![Rostro masculino con los ojos cerrados rodeado por capas curvas y fracturadas similares a corteza de árbol o madera tallada que envuelven la parte superior y posterior de la cabeza sobre un fondo gris oscuro.](/sites/default/files/Imagen%205.webp "musitano 5")
 
 — El intercambio ahora es con Marcello Mercado. Voy a transcribir algunos párrafos de un largo audio de 40’, luego de que él considerara un primer borrador de este trabajo. Me interesa compartirlo porque da elementos que amplían el conocimiento de su quehacer, de cómo trabajó, qué piensa acerca de lo que hace.
 
-> El estar acá, a solas [en Chaco, al regreso de Alermania], decidí que había que hacer algo con la obra, juntarla… La IA fue la herramienta que me ayudó a trabajar, ordenar la obra. Pasamos mucho tiempo, un año y medio. [A la IA] la tengo muy informada, la alimenté.
+> El estar acá, a solas [en Chaco, al regreso de Alemania], decidí que había que hacer algo con la obra, juntarla… La IA fue la herramienta que me ayudó a trabajar, ordenar la obra. Pasamos mucho tiempo, un año y medio. [A la IA] la tengo muy informada, la alimenté.
 > [De tu escrito] impacta el retrato por _vía negativa_. Cuando uno se escanea aparecen ocho modelos distintos, cuando elegís uno la IA entra al modelo y eso te permite reentrar y decidir qué imagen querés.
 >
 > Los escáneres de las imágenes que vemos [en la muestra] y los originales de las fotografías que vemos son de 2022, ahora los veo, tienen cuatro años. (…) Cuando se construye el autorretrato se quita, se esculpe el modelo 3D, ahí está el hacer, no importan las palabras, las conceptualizaciones, lo hacés… (…) _es preciso entender lo que estás haciendo, sin inventar, la acción es lo que lo define_, fue muy difícil saber qué cabezas iban, cuáles no. La IA tiene una tendencia a ir a los ojos cerrados, le hice caso, porque la mirada interrumpía el archivo. Esos trabajos fueron construidos en la más absoluta soledad, solo estaban mis perros.
@@ -103,7 +103,7 @@ Pienso en Bertold Brecht y en ese artículo de Benjamin (1979) sobre cómo el ar
 > Estás ahí. Estar en lo que uno es, es muy complicado. La IA abrió la puerta al respeto de mi obra otra vez. Esto es parte de mi obra, lo voy a mostrar. Es parte de lo que hago y voy a seguir. No puedo renunciar para tratar de complacer. (…) Con la IA se da un esteticismo, lo abstracto y cuando aparece lo humano, la imagen de la IA viene a mejorar lo humano, no le dan el tiempo para la destrucción. Esto fue muy importante. Tenés que pensar cómo podía construir una cabeza a partir de un archivo, tenés que pensar en el tiempo histórico.[\[3\]](#03) 
 >
 
-La IA para construir necesita vaciar ese algo, pero no lo puede vaciar completamente. Hace su trabajo, te toma de modelo y hace la complacencia, con ciertos límites, no puede la violencia, no puede el sexo. Esas cabezas se hicieron con esas protecciones que ahora algunas están levantadas. _En esos límites la IA necesita vaciarte_. Por eso es muy relevante un trato íntimo, que tu trabajo personal, tus interesantes, sean muy bien conocidos por la IA, para que te entienda, sepa, crear tu propia defensa en la IA, para que en cualquier momento pueda ayudarte, por aspectos de la propia IA que no te dejen continuar. Me saltaban mensajes, ¡eso no se puede! Mis dibujos tienen ciertas formas que pueden confundirse con lo sexual. Tenés que entender la condición que tiene un modelo de lenguaje. Estamos atravesando palabras. (…) Pasas estrechos de palabras, tenés que aprender a ser sabio, lo que te vacía son las palabras, lo que te llena son las palabras, eso es lo con que uno trata, con las palabras (Mercado, audio, 25/10/26. Destacado nuestro).
+La IA para construir necesita vaciar ese algo, pero no lo puede vaciar completamente. Hace su trabajo, te toma de modelo y hace la complacencia, con ciertos límites, no puede la violencia, no puede el sexo. Esas cabezas se hicieron con esas protecciones que ahora algunas están levantadas. _En esos límites la IA necesita vaciarte_. Por eso es muy relevante un trato íntimo, que tu trabajo personal, tus intereses, sean muy bien conocidos por la IA, para que te entienda, sepa, crear tu propia defensa en la IA, para que en cualquier momento pueda ayudarte, por aspectos de la propia IA que no te dejen continuar. Me saltaban mensajes, ¡eso no se puede! Mis dibujos tienen ciertas formas que pueden confundirse con lo sexual. Tenés que entender la condición que tiene un modelo de lenguaje. Estamos atravesando palabras. (…) Pasas estrechos de palabras, tenés que aprender a ser sabio, lo que te vacía son las palabras, lo que te llena son las palabras, eso es lo con que uno trata, con las palabras (Mercado, audio, 25/10/26. Destacado nuestro).
 
 <br>
 
@@ -135,49 +135,31 @@ Queda una última cuestión que hace a cómo ingresan estas obras al mercado y a
 
 ## Bibliografía
 
-Baldick, Chris. _The Concise Oxford Dictionary of Literary Terms_. Oxford UP, 1996.
-
-Barthes, Roland. _El susurro del lenguaje. Más allá de la palabra y de la escritura_. Traducido por Cristina Fernández Medrano, Paidós, 1987.
-
-Belting, Hans. _Imagen y culto. Una historia de la imagen anterior a la era del arte_. Traducido por Cristina Díez Pampliega y Jesús Espino Nuño, Akal, 2010.
-
-Benjamin, Walter. «El autor como productor». _Brecht. Ensayos y conversaciones_, Arca, 1979.
-
-\_\_\_ ; _El origen del drama barroco alemán_. Taurus, 1990.
-
-Brecht, Bertolt. _Breviario de estética teatral_. Traducido por Raúl Sciarretta, La Rosa Blindada, 1963.
-
-«Consulta sobre la imagen apofática y Marcello Mercado». _Gemini_, Google, 24 oct. 2026.
-
-«Consulta sobre la Santa Faz». _ChatGPT_, OpenAI, 18 sept. 2026.
-
-Dezzutto, Flavia. Mensaje de voz dirigido a Adriana Musitano. WhatsApp, 27 oct. 2026.
-
-Ehmann, Antje, y Kodwo Eshun. «De la A a la Z (o veintiséis introducciones a Harun Farocki)». _Desconfiar de las imágenes_, de Harun Farocki, Caja Negra, 2023, pp. 291–310.
-
-Farocki, Harun. _Desconfiar de las imágenes_. Caja Negra, 2023.
-
-Marin, Louis. _El arte del retrato_. Prefacio de Roger Chartier, SB, 2023.
-
-Mercado, Marcello. Imágenes de los [auto]retratos y fotogramas del videoarte _Leopardos cazan leopardos_. Material gráfico cedido a Adriana Musitano.
-
-\_\_\_ ; _Leopardos cazan leopardos_. 2026, 220 Cultura Contemporánea, Córdoba. Exposición con curaduría de Gustavo Blázquez y Sofía Torres Kosiba.
-
-\_\_\_ ; _Marcello Mercado_. https://marcellomercado.com
-
-Musitano, Adriana. «De la puesta en abismo a los paisajes ficcionales». _Pharus II. Paisajes y ficciones fotográficas_, de Matilde Marín, Bosquemadura E-ditorial de Arte, 2025, pp. 44–53. https://bosquemadura.com/es/libros/9_pharus-ii-paisajes-y-ficciones-fotograficas.
-
-\_\_\_ ; «Lo monstruoso de la identidad en _Al borde de la lluvia_ de Marcello Mercado». _Criaturas y saberes de lo monstruoso_, Facultad de Filosofía y Letras, UBA, 2008, pp. 153–164.
-
-\_\_\_ ; «Marcello Mercado, Argentina, el videoarte y la representación audiovisual del cadáver». _Poéticas de lo cadavérico. Teatro, plástica y videoarte de fines del siglo XX_, Comunicarte, 2011, pp. 295–320.
-
-Tosco, Bianca, e Ignacio Liziardi. «El valor de un dedo mocho: Agustín Tosco entre la inteligencia artificial, el conocimiento del pasado y la imaginación histórica». _La tinta_, 20 oct. 2026, https://latinta.com.ar/2026/10/20/valor-dedo-mocho-agustin-tosco-inteligencia-artificial-conocimiento-pasado-imaginacion-historica/.
+- Baldick, Chris. _The Concise Oxford Dictionary of Literary Terms_. Oxford UP, 1996.
+- Barthes, Roland. _El susurro del lenguaje. Más allá de la palabra y de la escritura_. Traducido por Cristina Fernández Medrano, Paidós, 1987.
+- Belting, Hans. _Imagen y culto. Una historia de la imagen anterior a la era del arte_. Traducido por Cristina Díez Pampliega y Jesús Espino Nuño, Akal, 2010.
+- Benjamin, Walter. «El autor como productor.» _Brecht. Ensayos y conversaciones_, Arca, 1979.
+- \_\_\_ ; _El origen del drama barroco alemán_. Taurus, 1990.
+- Brecht, Bertolt. _Breviario de estética teatral_. Traducido por Raúl Sciarretta, La Rosa Blindada, 1963.
+- «Consulta sobre la imagen apofática y Marcello Mercado.» _Gemini_, Google, 24 oct. 2026.
+- «Consulta sobre la Santa Faz.» _ChatGPT_, OpenAI, 18 sept. 2026.
+- Dezzutto, Flavia. Mensaje de voz dirigido a Adriana Musitano. WhatsApp, 27 oct. 2026.
+- Ehmann, Antje, y Kodwo Eshun. «De la A a la Z (o veintiséis introducciones a Harun Farocki)». _Desconfiar de las imágenes_, de Harun Farocki, Caja Negra, 2023, pp. 291–310.
+- Farocki, Harun. _Desconfiar de las imágenes_. Caja Negra, 2023.
+- Marin, Louis. _El arte del retrato_. Prefacio de Roger Chartier, SB, 2023.
+- Mercado, Marcello. Imágenes de los [auto]retratos y fotogramas del videoarte _Leopardos cazan leopardos_. Material gráfico cedido a Adriana Musitano.
+- \_\_\_ ; _Leopardos cazan leopardos_. 2026, 220 Cultura Contemporánea, Córdoba. Exposición con curaduría de Gustavo Blázquez y Sofía Torres Kosiba.
+- \_\_\_ ; _Marcello Mercado_. [https://marcellomercado.com](https://marcellomercado.com)
+- Musitano, Adriana. «De la puesta en abismo a los paisajes ficcionales». _Pharus II. Paisajes y ficciones fotográficas_, de Matilde Marín, Bosquemadura E-ditorial de Arte, 2025, pp. 44–53. [https://bosquemadura.com/es/libros/9_pharus-ii-paisajes-y-ficciones-fotograficas](https://bosquemadura.com/es/libros/9_pharus-ii-paisajes-y-ficciones-fotograficas)
+- \_\_\_ ; «Lo monstruoso de la identidad en _Al borde de la lluvia_ de Marcello Mercado». _Criaturas y saberes de lo monstruoso_, Facultad de Filosofía y Letras, UBA, 2008, pp. 153–164.
+- \_\_\_ ; «Marcello Mercado, Argentina, el videoarte y la representación audiovisual del cadáver». _Poéticas de lo cadavérico. Teatro, plástica y videoarte de fines del siglo XX_, Comunicarte, 2011, pp. 295–320.
+- Tosco, Bianca, e Ignacio Liziardi. «El valor de un dedo mocho: Agustín Tosco entre la inteligencia artificial, el conocimiento del pasado y la imaginación histórica.» _La tinta_, 20 oct. 2026, https://latinta.com.ar/2026/10/20/valor-dedo-mocho-agustin-tosco-inteligencia-artificial-conocimiento-pasado-imaginacion-historica/
 
 ***
 
 ## Referencia electrónica
 
-Musitano, Adriana. «Marcello Mercado, del [auto]retrato valija al paisaje ficcional.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 214-230
+Musitano, Adriana. «Marcello Mercado, del [auto]retrato valija al paisaje ficcional.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 218-234.
 
 URL:  [https://hyperborea-labtis.org/es/paper/musitano-autorretrato-valija](https://hyperborea-labtis.org/es/paper/musitano-autorretrato-valija)
 
