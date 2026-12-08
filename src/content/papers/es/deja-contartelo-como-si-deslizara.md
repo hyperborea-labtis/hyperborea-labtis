@@ -35,7 +35,7 @@ El término _yanacona_ se usa como sinónimo de traidor, al menos en su acepció
 
 «El ultraje es mi piel», nos dice, como si encarnara esta historia de infamia, mientras le «internan latines», es educado en otros idiomas, incluso el de los muertos: «Madame Ivonne, espiritista, / le inculca palabras de fuego». Sin embargo, «la piel es una máquina en susurros», y el susurro persiste: «Hay que cortarse la lengua / oídos sin párpados / aunque mis manos escribirán / carnívoro solsticio / si me las corto también / la cabeza continuará soñando en esta lengua».
 
-Estos poemas dan cuenta de esta persistencia y en su afán de decir intentan tocarnos, pasarnos la lengua: «Deja contártelo como si deslizara / otra lengua por tu piel». En su dinamismo niegan a su vez las pretensiones de musealización de la historia: «El fotógrafo abre baúles, te adorna / y veinte minutos cierran una placa (…) postales en las que sonríes en el Rijkmuseum».
+Estos poemas dan cuenta de esta persistencia y en su afán de decir intentan tocarnos, pasarnos la lengua: «Deja contártelo como si deslizara / otra lengua por tu piel». En su dinamismo niegan a su vez las pretensiones de musealización de la historia: «El fotógrafo abre baúles, te adorna / y veinte minutos cierran una placa (…) postales en las que sonríes en el Rijksmuseum».
 
 ¿Qué se traiciona, entonces? ¿Un territorio, una identidad, una lengua? ¿Qué podemos escuchar de esa lengua cuando se desliza por nuestra piel? Los poemas y las preguntas se echan a andar, buscan en los papeles y en los muertos, revuelven la tierra: «Esto es una nalca, en su hoja gigantesca / puedes envolver a un muerto / aunque la tierra sea amarga / no puedes hundir los dedos en el papel».
 
@@ -45,7 +45,7 @@ Presentamos aquí una selección de diez poemas que recorren el arco del libro, 
 
 #### Referencia
 
-Rodolfo Reyes Macaya, _Yanacona_, Ed. Cuadro de Tiza, 2019, Santiago de Chile, 32 pp.
+Reyes Macaya, Rodolfo. _Yanacona._ Cuadro de Tiza, 2019.
 
 ***
 
@@ -55,7 +55,7 @@ Rodolfo Reyes Macaya, _Yanacona_, Ed. Cuadro de Tiza, 2019, Santiago de Chile, 3
 
 ## Referencia electrónica
 
-Labarca, Nicolás. «"Deja contártelo como si deslizara / otra lengua por tu piel". Sobre _Yanacona_ de Rodolfo Reyes Macaya.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 167–169.
+Labarca, Nicolás. «"Deja contártelo como si deslizara / otra lengua por tu piel". Sobre _Yanacona_ de Rodolfo Reyes Macaya.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 170–173.
 
 URL: [https://hyperborea-labtis.org/es/paper/deja-contartelo-como-si-deslizara](https://hyperborea-labtis.org/es/paper/deja-contartelo-como-si-deslizara)
 
