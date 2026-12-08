@@ -38,7 +38,9 @@ recuerdos zurcen tus párpados
 <br>
 
 <br>
+
 ⧽⧼⧽⧼
+
 <br>
 
 <br>
@@ -73,7 +75,9 @@ moneda fundida sobre párpados
 <br>
 
 <br>
+
 ⧽⧼⧽⧼
+
 <br>
 
 <br>
@@ -99,7 +103,9 @@ inconsolable
 <br>
 
 <br>
+
 ⧽⧼⧽⧼
+
 <br>
 
 <br>
@@ -127,7 +133,9 @@ el mismo río
 <br>
 
 <br>
+
 ⧽⧼⧽⧼
+
 <br>
 
 <br>
@@ -152,7 +160,9 @@ crecieron ojos y helechos en las palmas de sus manos
 <br>
 
 <br>
+
 ⧽⧼⧽⧼
+
 <br>
 
 <br>
@@ -174,7 +184,9 @@ donde nace una ciudad muere un río
 <br>
 
 <br>
+
 ⧽⧼⧽⧼
+
 <br>
 
 <br>
@@ -200,7 +212,9 @@ y la noche retrocede lentamente
 <br>
 
 <br>
+
 ⧽⧼⧽⧼
+
 <br>
 
 <br>
@@ -220,7 +234,9 @@ otra lengua por tu piel
 <br>
 
 <br>
+
 ⧽⧼⧽⧼
+
 <br>
 
 <br>
@@ -246,7 +262,9 @@ olvidamos rápidamente toda esa miseria
 <br>
 
 <br>
+
 ⧽⧼⧽⧼
+
 <br>
 
 <br>
@@ -282,7 +300,7 @@ no puedes hundir los dedos en el papel
 
 ## Referencia electrónica
 
-Reyes Macaya, Rodolfo. «Yanacona.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 170–182.
+Reyes Macaya, Rodolfo. «Yanacona.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 174–186.
 
 URL: [https://hyperborea-labtis.org/es/paper/yanacona-reyes-macaya](https://hyperborea-labtis.org/es/paper/yanacona-reyes-macaya)
 
