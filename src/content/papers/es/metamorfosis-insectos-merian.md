@@ -43,9 +43,9 @@ La descripción de la lámina XLV, es motivo de uno de los textos más breves e 
 
 ## Notas
 
-[01] Véase «La experiencia del final y la literatura como museo.» _Dossier_ «La precariedad de la situación.» Editado por Cristian Molina, _El taco en la brea_, no 18, junio-noviembre 2023, pp. 156–167. [https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/ElTacoenlaBrea/article/view/13193/18127](https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/ElTacoenlaBrea/article/view/13193/18127)
+[01] Véase «La experiencia del final y la literatura como museo.» \_Dossier\_ «La precariedad de la situación.» Editado por Cristian Molina, \_El taco en la brea\_, no 18, junio-noviembre 2023, pp. 156–167. [https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/ElTacoenlaBrea/article/view/13193/18127](https://bibliotecavirtual.unl.edu.ar/publicaciones/index.php/ElTacoenlaBrea/article/view/13193/18127)
 
-[02] En el sentido que Pablo Oyarzún analiza en «Extraña sensación, Kant sobre el asco». _Methodus_, no 3, 2008, pp. 7–21. [https://doi.org/10.5771/0718-2775-2008-3-7](https://doi.org/10.5771/0718-2775-2008-3-7)
+[02] En el sentido que Pablo Oyarzún analiza en «Extraña sensación, Kant sobre el asco». \_Methodus\_, no 3, 2008, pp. 7–21. [https://doi.org/10.5771/0718-2775-2008-3-7](https://doi.org/10.5771/0718-2775-2008-3-7)
 
 [03] Diría que aquí radica lo diferencial de este libro: el modo de ejecución visual de las ilustraciones en articulación con el género las descripciones verbales.
 
@@ -70,3 +70,7 @@ Gabrieloni, Ana Lía. «_La metamorfosis de los insectos de Surinam_ de Maria Si
 URL: [https://hyperborea-labtis.org/es/paper/metamorfosis-insectos-merian](https://hyperborea-labtis.org/es/paper/metamorfosis-insectos-merian)
 
 DOI:[ https://doi.org/10.5281/zenodo.23890011](https://doi.org/10.5281/zenodo.23890011)
+
+<br>
+
+_Imagen superior: detalle de Maria Sibylla Merian,_ Metamorphosis insectorum Surinamensium, _lámina LVI, 1705._
