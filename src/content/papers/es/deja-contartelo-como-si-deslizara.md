@@ -15,7 +15,7 @@ keywords: []
 receivedDate: ''
 evaluatedDate: ''
 publishedDate: ''
-heroImage: /sites/default/files/Labarca_definitivo.webp
+heroImage: /sites/default/files/Reyes1.webp
 heroAlt: ''
 pdf: ''
 aliases: []
