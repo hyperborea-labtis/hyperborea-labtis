@@ -8,7 +8,7 @@ issue: 9
 issueOrder: 10
 author: Nicolás Labarca
 email: ''
-affiliation: Universidad de Santiago de Chile (IDEA-Usach)
+affiliation: Universidad de Santiago de Chile (IDEA–Usach)
 abstract: ''
 abstractSource: ''
 keywords: []
@@ -27,7 +27,7 @@ draft: false
 
 «Arranco». Con ese verso de una sola palabra inicia _Yanacona_, poemario de Rodolfo Reyes Macaya, y con él el relato de una huida alucinada y una retahíla de preguntas sobre la voz, el lenguaje, el desarraigo, el despojo y la traición. Preguntas que en el texto no echan raíz —fue hurtada—, sino que se despliegan, se echan a andar.
 
-La garúa es finita y cubre perdigones, bautismos y tierras de papel. Empapa el terreno de la escritura y la neblina que trae dificulta su legibilidad. Aunque podemos decir que estamos en el siglo xix: «Me han dicho que es 1888, pero estoy seguro / han pasado menos de cincuenta años desde mi visión».
+La garúa es finita y cubre perdigones, bautismos y tierras de papel. Empapa el terreno de la escritura y la neblina que trae dificulta su legibilidad. Aunque podemos decir que estamos en el siglo XIX: «Me han dicho que es 1888, pero estoy seguro / han pasado menos de cincuenta años desde mi visión».
 
 Esta visión o sueño febril se encarna en la forma. Por eso la escritura aquí es opaca, barroquizante, confunde planos y temporalidades, no es de fiar. _Yanacona_ hace del oficio del trabajo de archivo, de leer papeles viejos, estudiarlos y traerlos al presente, una vía para el poema. Desdibuja así sus fronteras y produce una hibridación textual en la que se cruzan hilachas de crónica histórica, relato de iniciación, biografía, wéstern, y un prisma de objetos decimonónicos. ¿Poemas mestizos? ¿Champurrias? ¿Poemas yanaconas de su género?
 
