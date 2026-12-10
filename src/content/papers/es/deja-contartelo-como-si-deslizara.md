@@ -21,7 +21,7 @@ evaluatedDate: ''
 publishedDate: ''
 heroImage: /sites/default/files/Reyes1.webp
 heroAlt: ''
-pdf: ''
+pdf: /sites/default/files/hyperborea_09_labarca-yanacona-de-reyes-macaya.pdf
 aliases: []
 sourceUrl: ''
 draft: false
