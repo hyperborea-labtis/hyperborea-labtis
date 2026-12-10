@@ -866,51 +866,6 @@
   }
 }
 
-/* ---------- Content-page top footer (Institucional / Menú al pie) ---------- */
-.hb-topfooter {
-  background: #fff;
-  padding: 45px 0 35px;
-}
-
-.hb-topfooter-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 30px;
-}
-
-.hb-topfooter-col {
-  flex: 1 1 320px;
-  min-width: 0;
-}
-
-.hb-topfooter-title {
-  margin: 0 0 18px;
-  font-size: 17.92px;
-  font-weight: 700;
-  text-transform: uppercase;
-  color: var(--hb-ink);
-}
-
-.hb-topfooter-menu {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.hb-topfooter-menu li {
-  margin-bottom: 14px;
-}
-
-.hb-topfooter-menu a {
-  font-size: 16px;
-  font-weight: 300;
-  color: var(--hb-ink);
-}
-
-.hb-topfooter-menu a:hover {
-  color: var(--hb-yellow-text);
-}
-
 /* ---------- Responsive (≤767px) ---------- */
 @media (max-width: 767px) {
   /* a smaller centred logo leaves more of the first screen to the content */
@@ -1043,12 +998,6 @@
 
   .hb-lead p {
     text-align: left;
-  }
-
-  .hb-topfooter-row {
-    flex-direction: column;
-    gap: 24px;
-    text-align: center;
   }
 }
 
