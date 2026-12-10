@@ -1,24 +1,33 @@
 ---
-lang: "es"
-translationKey: "391"
-created: "2025-11-29T02:42:00.000Z"
-slug: "poemas-391"
-title: "Poemas de Laura Petrecca"
-section: "Manet et manebit"
+title: Poemas de Laura Petrecca
+slug: poemas-391
+translationKey: '391'
+created: 2025-11-29T02:42:00.000Z
+section: Manet et manebit
 issue: 8
 issueOrder: 8
-author: "Laura Petrecca"
-abstract: "Selección de cuatro poemas breves de Laura Petrecca en los que las piedras son una imagen recurrente: sobre su superficie viscosa el yo poético ve un mensaje, entre ellas busca un lugar junto al agua mientras otro, desconfiado, presiente un peligro, y saltando entre ellas ensaya un camino para no lastimarse. Los poemas recogen además un grito que resuena entre la gente que busca a un niño perdido, el deseo de desaparecer sin dejar cicatriz en el tiempo y la duda sobre lo aprendido."
-abstractSource: editorial
+author: Laura Petrecca
+email: ''
+affiliation: ''
+abstract: 'Selección de cuatro poemas breves de Laura Petrecca en los que las piedras son una imagen recurrente: sobre su superficie viscosa el yo poético ve un mensaje, entre ellas busca un lugar junto al agua mientras otro, desconfiado, presiente un peligro, y saltando entre ellas ensaya un camino para no lastimarse. Los poemas recogen además un grito que resuena entre la gente que busca a un niño perdido, el deseo de desaparecer sin dejar cicatriz en el tiempo y la duda sobre lo aprendido.'
+abstractSource: ''
 keywords:
-  - "Laura Petrecca"
-  - "Poesía contemporánea"
-  - "Argentina"
-  - "piedras"
-heroImage: "/sites/default/files/ct-paper/petrecca-ruskin_0.png"
+  - Laura Petrecca
+  - Poesía contemporánea
+  - Argentina
+  - piedras
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/petrecca-ruskin_0.png
+heroAlt: ''
+pdf: ''
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/poemas-391
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/poemas-391"
+lang: es
 ---
+
 * * *
 
 Sobre la superficie viscosa de las piedras vi un mensaje  
