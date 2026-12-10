@@ -169,3 +169,12 @@ test("the «Alinear a la derecha» preview shows the formatting, not the Markdow
   assert.match(preview({ text: "mi_variable_x y \\_literal\\_" }), /mi_variable_x y _literal_/, "intra-word and escaped underscores stay");
   assert.doesNotMatch(preview({ text: "<script>alert(1)</script> [x](javascript:alert(1))" }), /<script|href="javascript/);
 });
+
+// Sveltia's relation menu keys its options by the term's name: two terms with the same name break
+// «Palabras clave». `unique` makes the CMS refuse to save the second one.
+test("the CMS refuses a keyword that already exists, and no keyword is repeated", () => {
+  const vocabulary = collection("vocabulary");
+  assert.equal(vocabulary.fields.find((f) => f.name === "name").unique, true);
+  const names = fs.readdirSync(vocabulary.folder).map((f) => JSON.parse(fs.readFileSync(path.join(vocabulary.folder, f), "utf8")).name.trim());
+  assert.deepEqual(names.filter((n, i) => names.indexOf(n) !== i), [], "a repeated term could not be saved again");
+});
