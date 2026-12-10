@@ -11,7 +11,13 @@ email: ''
 affiliation: ''
 abstract: ''
 abstractSource: ''
-keywords: []
+keywords:
+  - Maria Sibylla Merian
+  - historia natural
+  - historia del arte
+  - Metamorphosis insectorum Surinamensium
+  - Colonialismo
+  - América y Europa
 receivedDate: ''
 evaluatedDate: ''
 publishedDate: ''
