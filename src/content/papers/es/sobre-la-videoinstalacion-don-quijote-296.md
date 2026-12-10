@@ -119,8 +119,6 @@ Gente en el rincón opuesto [\[3\]](#03) del mundo que interactúa con pantallas
 
 <figure><img src="/sites/default/files/inline-images/2-videoinstalacion-don-quijote-tristes-figuras-usina-cultural-unvm26042022.jpg" alt="2 Videoinstalación Don Quijote Tristes Figuras Usina Cultural UNVM26042022"><figcaption>Imágenes tomadas durante la videoinstalación Don Quijote: Tristes figuras de Mieke Bal. Usina Cultural UNVM, 26 de abril de 2022 Villa María, Córdoba, Argentina.</figcaption></figure>
 
-Imágenes tomadas durante la videoinstalación _Don Quijote: Tristes figuras_ de Mieke Bal. Usina Cultural UNVM, 26 de abril de 2022 Villa María, Córdoba, Argentina.
-
 ## Notas
 
 [1] Véase [https://www.miekebal.org/copy-of-artwork-page-template-2](https://www.miekebal.org/copy-of-artwork-page-template-2)
