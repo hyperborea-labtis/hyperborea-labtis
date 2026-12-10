@@ -17,7 +17,7 @@ evaluatedDate: ''
 publishedDate: ''
 heroImage: /sites/default/files/Reyes_definitivo.webp
 heroAlt: ''
-pdf: ''
+pdf: /sites/default/files/hyperborea_09_reyes_macaya-yanacona.pdf
 aliases: []
 sourceUrl: ''
 draft: false
