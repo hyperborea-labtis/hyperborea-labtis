@@ -30,9 +30,13 @@ lang: es
 
 * * *
 
+<br>
+
 Sobre la superficie viscosa de las piedras vi un mensaje  
 y en ese momento me sobresaltó una voz que me llamaba  
 venía desde afuera pero también desde adentro.
+
+<br>
 
 El grito fue uno solo  
 mis manos resbalaron contra el nácar  
@@ -40,6 +44,8 @@ el grito hizo eco en la gente que miraba
 buscaban a un niño que se había perdido.
 
 ![star](/sites/default/files/inline-images/petrecca_star.png)
+
+<br>
 
 No sé bien cómo explicarle  
 porqué habría que tener gusto por el agua  
@@ -49,20 +55,28 @@ acercar los pies hasta la ola
 pero me mira previendo un peligro  
 del que yo no logro darme cuenta.
 
+<br>
+
 Ve con desconfianza algo que para mi es muy conocido  
 algo bueno de otro tiempo que parece haber vuelto  
 y que él refracta en el esplendor de su presente  
 me mira sin saber porqué  
 yo tengo tanta afición a buscar un lugar entre las piedras.
 
+<br>
+
 Un pez, dice, y yo me alejo.
 
 ![star](/sites/default/files/inline-images/petrecca_star.png)
+
+<br>
 
 Ni con los brazos abiertos sobre una montaña de troncos  
 ni esperando calzarse en un cofre de colores  
 uno especial, con piedras adosadas, brillantes  
 volados o seda.
+
+<br>
 
 Sin otras manos cerca  
 sin música, sin pensamientos  
@@ -72,6 +86,8 @@ que pudiera significar otra cosa
 una suspensión en la vida de los otros  
 aunque fuera un momento.
 
+<br>
+
 Desaparecer, esfumarse  
 que en el tiempo se forme un hueco  
 que nadie va a poder recordar  
@@ -80,8 +96,12 @@ sin dejar una cicatriz.
 
 ![star](/sites/default/files/inline-images/petrecca_star.png)
 
+<br>
+
 Saltando entre las piedras  
 ensayo un camino para no lastimarme.
+
+<br>
 
 Piso sin tener suerte  
 segura que con el tiempo  
