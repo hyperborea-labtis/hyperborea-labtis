@@ -178,3 +178,14 @@ test("the CMS refuses a keyword that already exists, and no keyword is repeated"
   const names = fs.readdirSync(vocabulary.folder).map((f) => JSON.parse(fs.readFileSync(path.join(vocabulary.folder, f), "utf8")).name.trim());
   assert.deepEqual(names.filter((n, i) => names.indexOf(n) !== i), [], "a repeated term could not be saved again");
 });
+
+// Bodies imported from the old site open with a horizontal line, which left their first paragraph without the
+// indent of a body that opens with text. Only a leading line: a section break inside the text keeps its layout.
+test("the paragraph after a leading horizontal line is indented, on the site and in the CMS preview", () => {
+  for (const [file, selector] of [["src/styles/hyperborea.css", ".hb-article-body > hr:first-child + p"], ["public/admin/preview.css", ":where(hr:first-child) + p"]]) {
+    const rules = [...fs.readFileSync(file, "utf8").replace(/\/\*[\s\S]*?\*\//g, "").matchAll(/([^{}]+)\{([^}]*)\}/g)];
+    const indented = rules.filter(([, , body]) => /text-indent:\s*1\.5em/.test(body)).flatMap(([, sel]) => sel.split(",").map((s) => s.trim()));
+    assert.ok(indented.includes(selector), `${file}: no indent after a leading line`);
+    assert.ok(!indented.some((s) => /(^|[\s>])hr \+ p$/.test(s)), `${file}: a line inside the text must not indent`);
+  }
+});

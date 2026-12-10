@@ -12,14 +12,15 @@ p {
   line-height: 1.6;
   text-align: justify;
   /* Journal typesetting: no space between paragraphs; only a paragraph that follows another one is
-     indented, and so is one after a figure or the first of a body that opens with text; not the first
-     after a heading. */
+     indented, and so is one after a figure or the first of a body that opens with text (also behind a
+     leading line); not the first after a heading or a line inside the text. */
   margin: 0;
   text-indent: 0;
 }
 
 /* :where() keeps this at the weight of a plain `p`, so quotes, list items and aligned blocks still win. */
 p:where(:first-child),
+:where(hr:first-child) + p,
 p + p,
 figure + p,
 blockquote + p {
