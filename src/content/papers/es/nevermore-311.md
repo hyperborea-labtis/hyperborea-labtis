@@ -1,30 +1,38 @@
 ---
-lang: "es"
-translationKey: "311"
-created: "2023-11-07T04:20:00.000Z"
-slug: "nevermore-311"
-title: "Nevermore. [Interludio y capítulo iv]"
-section: "Manet et manebit"
+title: Nevermore. [Interludio y capítulo IV]
+slug: nevermore-311
+translationKey: '311'
+created: 2023-11-07T04:20:00.000Z
+section: Manet et manebit
 issue: 6
 issueOrder: 11
-author: "Cécile Wajsbrot"
-abstract: "Traducción, a cargo de Ana Lía Gabrieloni, de un interludio y del capítulo IV de la novela Nevermore de Cécile Wajsbrot (Le Bruit du temps, 2021). El interludio recorre la High Line como escenario del reciclaje arquitectónico y del olvido. En el capítulo IV, la narradora, una traductora que reside en Dresde con una beca, traduce Time Passes, el corredor que une los dos bloques de To the Lighthouse de Virginia Woolf, y expone sus vacilaciones ante frases del original. El capítulo enlaza lagos y faros, del Averno de la Eneida y el lago junto al campo de Ravensbrück a The Phantom Light de Michael Powell, con la zona de exclusión de Chernóbil, la memoria de la ciudad bombardeada en 1945 y el encuentro, sobre un puente del Elba, con una presencia espectral que evoca a una amiga."
-abstractSource: editorial
+author: Cécile Wajsbrot
+email: ''
+affiliation: ''
+abstract: Traducción, a cargo de Ana Lía Gabrieloni, de un interludio y del capítulo IV de la novela Nevermore de Cécile Wajsbrot (Le Bruit du temps, 2021). El interludio recorre la High Line como escenario del reciclaje arquitectónico y del olvido. En el capítulo IV, la narradora, una traductora que reside en Dresde con una beca, traduce Time Passes, el corredor que une los dos bloques de To the Lighthouse de Virginia Woolf, y expone sus vacilaciones ante frases del original. El capítulo enlaza lagos y faros, del Averno de la Eneida y el lago junto al campo de Ravensbrück a The Phantom Light de Michael Powell, con la zona de exclusión de Chernóbil, la memoria de la ciudad bombardeada en 1945 y el encuentro, sobre un puente del Elba, con una presencia espectral que evoca a una amiga.
+abstractSource: ''
 keywords:
-  - "Cécile Wajsbrot"
-  - "Nevermore"
-  - "Le Bruit du temps"
-  - "literatura francesa"
-  - "novela"
-  - "Traducción"
-  - "Virginia Woolf"
-  - "\"Time Passes\""
-  - "To the Lighthouse"
-heroImage: "/sites/default/files/ct-paper/11.wajsbrot.jpg"
-pdf: "/sites/default/files/ct-paper/hyperborea_06_wajsbrot-nevermore-iv.pdf"
+  - Cécile Wajsbrot
+  - Nevermore
+  - Le Bruit du temps
+  - literatura francesa
+  - novela
+  - Traducción
+  - Virginia Woolf
+  - '"Time Passes"'
+  - To the Lighthouse
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/11.wajsbrot.jpg
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_06_wajsbrot-nevermore-iv.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/nevermore-311
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/nevermore-311"
+lang: es
 ---
+
 * * *
 
 ## \-. Interludio
