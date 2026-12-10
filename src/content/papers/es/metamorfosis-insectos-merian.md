@@ -11,12 +11,7 @@ email: ''
 affiliation: ''
 abstract: ''
 abstractSource: ''
-keywords:
-  - Maria Sibylla Merian
-  - historia del arte
-  - Europa y América colonial
-  - siglos XVII y XVIII
-  - historia natural
+keywords: []
 receivedDate: ''
 evaluatedDate: ''
 publishedDate: ''
