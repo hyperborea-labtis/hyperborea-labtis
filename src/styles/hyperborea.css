@@ -1113,7 +1113,7 @@
 .hb-article img { display: block; max-width: 100%; height: auto; margin: 1.4em auto; }
 /* Paper body, academic-journal typesetting: a paragraph that follows another paragraph opens with an indent;
    the first one after a heading or rule does not. A paragraph after a figure is indented, and so is the first
-   one of a body that opens with text instead of a heading. Paragraphs are not separated by space. Footnotes
+   one of a body that opens with text instead of a heading (also behind a leading rule, as imported bodies do). Paragraphs are not separated by space. Footnotes
    (paragraphs with an id), quotes and list items keep their own layout.
    Keep in step with public/admin/preview.css. */
 .hb-article-body h2 { font-style: italic; }
@@ -1124,6 +1124,7 @@
 .hb-article .text-align-center p { text-align: center; text-indent: 0; }
 .hb-article-body p { margin: 0; text-indent: 0; }
 .hb-article-body > p:first-child,
+.hb-article-body > hr:first-child + p,
 .hb-article-body p + p,
 .hb-article-body figure + p,
 .hb-article-body blockquote + p,
