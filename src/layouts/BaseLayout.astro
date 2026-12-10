@@ -19,7 +19,6 @@ interface Props {
   lang: Locale;
   /** Locale-relative path (same across languages): canonical, hreflang and the language switcher. */
   path?: string;
-  footerVariant?: "full" | "minimal";
   /** Language of the text on the page. Different from `lang` = untranslated Spanish fallback:
    * canonical to the Spanish page and noindex (see src/lib/seo.ts). */
   contentLang?: Locale;
@@ -53,7 +52,6 @@ const {
   description,
   lang,
   path = "",
-  footerVariant = "minimal",
   contentLang,
   alternates,
   noindex = false,
@@ -128,7 +126,7 @@ const otherLocales = head.hreflang
       <main id="main-content" tabindex="-1">
         <slot />
       </main>
-      <Footer lang={lang} variant={footerVariant} />
+      <Footer lang={lang} />
     </div>
     <script>
       // WebMCP: read-only search and article tools for AI agents in the browser (src/lib/webmcp.ts).

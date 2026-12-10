@@ -1,52 +1,13 @@
 ---
-import {
-  footerInstitucional,
-  footerMenu,
-  subfooterNav,
-  PARTNERS,
-} from "../data/nav";
+import { subfooterNav, PARTNERS } from "../data/nav";
 import { useTranslations, type Locale } from "../i18n/config";
 
 interface Props {
   lang: Locale;
-  variant?: "full" | "minimal";
 }
-const { lang, variant = "full" } = Astro.props;
+const { lang } = Astro.props;
 const t = useTranslations(lang);
 ---
-
-{
-  variant === "full" && (
-    <div class="hb-topfooter">
-      <div class="hb-container">
-        <div class="hb-topfooter-row">
-          <nav class="hb-topfooter-col" aria-label={t("footer.institucional")}>
-            <h2 class="hb-topfooter-title">{t("footer.institucional")}</h2>
-            <ul class="hb-topfooter-menu">
-              {footerInstitucional(lang).map((link) => (
-                <li>
-                  <a href={link.href} {...(link.external ? { rel: "noopener" } : {})}>
-                    {link.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </nav>
-          <nav class="hb-topfooter-col" aria-label={t("footer.menu")}>
-            <h2 class="hb-topfooter-title">{t("footer.menu")}</h2>
-            <ul class="hb-topfooter-menu">
-              {footerMenu(lang).map((link) => (
-                <li>
-                  <a href={link.href}>{link.label}</a>
-                </li>
-              ))}
-            </ul>
-          </nav>
-        </div>
-      </div>
-    </div>
-  )
-}
 
 <footer class="hb-footer">
   <div class="hb-container">
