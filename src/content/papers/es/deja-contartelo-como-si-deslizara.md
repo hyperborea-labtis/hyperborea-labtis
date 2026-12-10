@@ -11,7 +11,11 @@ email: ''
 affiliation: Universidad de Santiago de Chile (IDEA–Usach)
 abstract: ''
 abstractSource: ''
-keywords: []
+keywords:
+  - Poesía contemporánea
+  - Rodolfo Reyes Macaya
+  - Chile
+  - Yanacona
 receivedDate: ''
 evaluatedDate: ''
 publishedDate: ''
