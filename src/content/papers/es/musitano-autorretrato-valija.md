@@ -21,7 +21,7 @@ keywords:
 receivedDate: ''
 evaluatedDate: ''
 publishedDate: ''
-heroImage: /sites/default/files/Musitano8.webp
+heroImage: ''
 heroAlt: ''
 pdf: /sites/default/files/hyperborea_09_musitano-del-[auto]retrato-valija-al-paisaje- ficcional .pdf
 aliases: []
