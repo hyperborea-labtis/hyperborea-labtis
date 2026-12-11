@@ -69,9 +69,9 @@ Este artículo busca poner en contexto el proyecto de Ackermann y de Mora e inte
 
 <br>
 
-<figure><img src="/sites/default/files/inline-images/paolinirucavadofigura1upscaled_0.jpg" alt="Portada de The Grave (1808) y Meditaciones poéticas (1826)"><figcaption>Figura 1. Portada de The Grave (1808)</figcaption></figure>
+<figure><img src="/sites/default/files/inline-images/paolinirucavadofigura1upscaled_0.jpg" alt="Portada de The Grave (1808) y Meditaciones poéticas (1826)"><figcaption>Figura 1. Portada de _The Grave_ (1808)</figcaption></figure>
 
-<figure><img src="/sites/default/files/inline-images/paolinirucavadofigura2aupscaled_0.jpg" alt="Portada de The Grave (1808) y Meditaciones poéticas (1826)"><figcaption>Figura 2. Portada de Meditaciones poéticas (1826)</figcaption></figure>
+<figure><img src="/sites/default/files/inline-images/paolinirucavadofigura2aupscaled_0.jpg" alt="Portada de The Grave (1808) y Meditaciones poéticas (1826)"><figcaption>Figura 2. Portada de _Meditaciones poéticas_ (1826)</figcaption></figure>
 
 Las _Meditaciones_ de Mora constituyen una écfrasis, lo que W. J. T. Mitchell (1994) define como una representación verbal de una representación visual. Pero Blake era un artista singular, poseedor de una cosmovisión única, y vale la pena preguntarse qué es lo que vio Mora en sus ilustraciones. Mora, después de todo, era una figura más ligada a los principios de la Ilustración que a las nuevas tendencias que hoy llamamos románticas, y es posible que su interpretación de las imágenes blakeanas difiera de lo que hubiese querido Blake; es posible, incluso, que esté en las antípodas. Esa, justamente, es nuestra hipótesis.
 
@@ -139,7 +139,7 @@ Hay que decir que la figura de la imagen claramente remite a Cristo, y que ning�
 
 Si esto ya es una desviación importante de la visión protestante del mundo que se encuentra en el poema de Blair, es directamente la antítesis del singular cristianismo de Blake, su humanismo apocalíptico. Un Creador deísta como el imaginado por Mora habría sido completamente anatema para Blake: se trata nada menos que de una figura urizénica, del tipo que atacó en _Europa, una profecía_ y todavía más en _El Libro de Urizen_, una parodia tanto del Génesis como del Timeo de Platón. Se podría decir que, a través de sus versos, Mora transformó esencialmente al Redentor en Demiurgo, al Cristo triunfante en «El Anciano de los Días», la representación de Blake de dios padre en su faceta más tiránica (fig. 5).
 
-<figure><img src="/sites/default/files/inline-images/paolinirucavadofigura5a.jpg" alt="PaoliniRucavadoFigura5a"><figcaption>Figura 5. Frontispicio de Europe, A Prophecy, también conocido como «The Ancient of Days» o «El anciano de los días»</figcaption></figure>
+<figure><img src="/sites/default/files/inline-images/paolinirucavadofigura5a.jpg" alt="PaoliniRucavadoFigura5a"><figcaption>Figura 5. Frontispicio de _Europe, A Prophecy_, también conocido como «The Ancient of Days» o «El anciano de los días»</figcaption></figure>
 
 Basta comparar unos versos de la primera de las _Meditaciones poéticas_ con un fragmento de _Europa, una profecía_ para notar la enorme diferencia. Aquí Mora:
 
