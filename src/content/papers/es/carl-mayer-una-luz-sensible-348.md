@@ -62,7 +62,7 @@ Carl Mayer (1894-1944), guionista nacido en Graz, Austria, es una figura clave p
 
 En una publicación anterior en _Hyperborea_ [\[3\]](#03) hemos abordado el cine expresionista, especialmente en relación con la arquitectura. Mayer comenzó su carrera como guionista con dos filmes emblemáticos: _Das Kabinett des Dr. Caligari_ \[_El gabinete del Dr. Caligari_] (1919) (fig. 1), coescrita con Hans Janowitz, y Genuine (1920), ambas dirigidas por Robert Wiene. [\[4\]](#04) Aunque las experiencias personales de ambos guionistas nutrieron la historia e inspiraron la creación de los personajes de _Caligari_, es importante destacar que el guion original no hacía referencia a los decorados ni a su innovador estilo visual.
 
-<figure><img src="/sites/default/files/inline-images/3_caligari.jpeg" alt="Figura 1. Fotograma del filme Das Kabinett des Dr. Caligari [El gabinete del doctor Caligari]. Dir. Robert Wiene, 1919"><figcaption>Figura 1. Fotograma del filme Das Kabinett des Dr. Caligari [El gabinete del doctor Caligari]. Dir. Robert Wiene, 1919</figcaption></figure>
+<figure><img src="/sites/default/files/inline-images/3_caligari.jpeg" alt="Figura 1. Fotograma del filme Das Kabinett des Dr. Caligari [El gabinete del doctor Caligari]. Dir. Robert Wiene, 1919"><figcaption>Figura 1. Fotograma del filme _Das Kabinett des Dr. Caligari_ [El gabinete del doctor Caligari]. Dir. Robert Wiene, 1919</figcaption></figure>
 
 En 1920, Mayer inició su colaboración con el director alemán Friedrich Wilhelm Murnau en _Der Bucklige und die Tänzerin_ \[_El jorobado y la bailarina_] y _Der Gang in die Nacht_ \[_La luz que mata_], seguidos por _Schloss Vogelöd_ \[_El castillo encantado_] (1921) (fig. 2). A lo largo de su carrera en Alemania, Mayer continuó escribiendo guiones para otros filmes de Murnau, algunos de los cuales se mencionarán más adelante.
 
@@ -76,7 +76,7 @@ Del mismo modo, el _Kammerspielfilm_ es un cine íntimo que explora la esencia c
 
 En el _Kammerspielfilm_, generalmente, hay pocos personajes y la escenografía refleja ambientes confinados e íntimos de la vida cotidiana. Dos de sus primeros exponentes son _Hintertreppe_ \[_Escalera de servicio_] (1921) del director teatral Leopold Jessner con la colaboración de Paul Leni, [\[5\]](#05) y _Scherben_ \[_Añicos_] (1921) dirigida por el rumano-alemán Lupu Pick (fig. 3).
 
-<figure><img src="/sites/default/files/inline-images/5_scherben_2upscaled.jpg" alt="Figura 3. Scherben [Añicos]. Dir. Lupu Pick, 1921"><figcaption>Figura 3. Scherben [Añicos]. Dir. Lupu Pick, 1921</figcaption></figure>
+<figure><img src="/sites/default/files/inline-images/5_scherben_2upscaled.jpg" alt="Figura 3. Scherben [Añicos]. Dir. Lupu Pick, 1921"><figcaption>Figura 3. _Scherben_ [Añicos]. Dir. Lupu Pick, 1921</figcaption></figure>
 
 En el caso de _Scherben_, Carl Mayer y Lupu Pick revolucionan el cine mudo despojándolo de los intertítulos. Solo a través de las imágenes el espectador podrá desentrañar el drama individual, adivinando «lo que ocurre en el alma de los héroes» (Eisner 126). _Scherben_, y más tarde _Sylvester_[\[6\]](#06) (1923) constituirían la vanguardia de los filmes psicológicos.
 
@@ -108,7 +108,7 @@ En efecto, la cámara —que representa al propio espectador— fue montada por 
 
 Poco después, Mayer otorgó a la cámara, operada por Karl Freund, una libertad de movimiento sin precedentes. Se trata de la obra maestra de F. W. Murnau, _Der Letzte Mann_ \[_El último hombre o La última carcajada_] (1924) (fig. 5). [\[7\]](#07) Hasta entonces, nadie había sabido «ver» el cine desde su concepción. Fue Mayer quien finalmente «liberó» la cámara en el espacio.
 
-<figure><img src="/sites/default/files/inline-images/6_schloss-vogeloed-german-movie-poster-md.jpg" alt="Figura 3. Scherben [Añicos]. Dir. Lupu Pick, 1921"><figcaption>Figura 4. Scherben [Añicos]. Dir. Lupu Pick, 1921</figcaption></figure>
+<figure><img src="/sites/default/files/inline-images/6_schloss-vogeloed-german-movie-poster-md.jpg" alt="Figura 3. Scherben [Añicos]. Dir. Lupu Pick, 1921"><figcaption>Figura 4. _Scherben_ [Añicos]. Dir. Lupu Pick, 1921</figcaption></figure>
 
 <figure><img src="/sites/default/files/inline-images/7_letzte_mann.jpeg" alt="Figura 5. Fotograma del filme Der Letzte Mann [El último hombre o La última carcajada]. Dir. Friedrich Wilhelm Murnau, 1924"><figcaption>Figura 5. Fotograma del filme Der Letzte Mann [El último hombre o La última carcajada]. Dir. Friedrich Wilhelm Murnau, 1924</figcaption></figure>
 
@@ -124,9 +124,9 @@ Con Mayer emergió un nuevo estilo de cine, cálido e íntimo, que se acercaba m
 
 El interés de Mayer en los aspectos psicológicos y sociológicos lo llevó a una colaboración con el vanguardista alemán Walther Ruttmann en _Berlin, Die Sinfonie der Großstadt_ \[_Berlín, sinfonía de una gran ciudad_] (1927) (fig. 7).
 
-<figure><img src="/sites/default/files/inline-images/8_sunrise.jpg" alt="Figura 6. Fotograma del filme Sunrise [Amanecer]. Dir. Friedrich Wilhelm Murnau, 1927"><figcaption>Figura 6. Fotograma del filme Sunrise [Amanecer]. Dir. Friedrich Wilhelm Murnau, 1927</figcaption></figure>
+<figure><img src="/sites/default/files/inline-images/8_sunrise.jpg" alt="Figura 6. Fotograma del filme Sunrise [Amanecer]. Dir. Friedrich Wilhelm Murnau, 1927"><figcaption>Figura 6. Fotograma del filme _Sunrise_ [Amanecer]. Dir. Friedrich Wilhelm Murnau, 1927</figcaption></figure>
 
-<figure><img src="/sites/default/files/inline-images/9_berlin.jpg" alt="Figura 7. Fotograma del filme Berlin, Die Sinfonie der Großstadt [Berlín, sinfonía de una gran ciudad]. Dir. Walther Ruttmann, 1927"><figcaption>Figura 7. Fotograma del filme Berlin, Die Sinfonie der Großstadt [Berlín, sinfonía de una gran ciudad]. Dir. Walther Ruttmann, 1927</figcaption></figure>
+<figure><img src="/sites/default/files/inline-images/9_berlin.jpg" alt="Figura 7. Fotograma del filme Berlin, Die Sinfonie der Großstadt [Berlín, sinfonía de una gran ciudad]. Dir. Walther Ruttmann, 1927"><figcaption>Figura 7. Fotograma del filme _Berlin, Die Sinfonie der Großstadt_ [Berlín, sinfonía de una gran ciudad]. Dir. Walther Ruttmann, 1927</figcaption></figure>
 
 La idea original de esta notable sinfonía de imágenes, erróneamente considerada por muchos como un documental, [\[8\]](#08) fue de Mayer. No obstante, el guionista discrepó con el tratamiento frío y mecánico que Ruttmann imprimió a la obra (influenciado notablemente por el montaje soviético), lo que lo llevó a retirar su nombre de los créditos. Es posible que la simpatía de Ruttmann hacia el nacionalsocialismo haya tensado aún más la relación entre ambos.
 
