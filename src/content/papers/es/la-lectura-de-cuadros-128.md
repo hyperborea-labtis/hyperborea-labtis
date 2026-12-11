@@ -163,7 +163,7 @@ La lectura de cuadros, entonces, significa antes que nada procesar las palabras 
 
 [3] Sobre la impotencia de Bloom, véase Henke 254.
 
-[4] Véase la _Anunciación_ (c. 1333) de Martini y Memmi, y la _Anunciación_ de Rafael (1502-3). Para acceder a reproducciones de las obras mencionadas en este ensayo, recupere el archivo de imágenes en [http://www.jamesheff.com/library/00_SLIDES_RP.pptx.pdf](http://www.jamesheff.com/library/00_SLIDES_RP.pptx.pdf)
+[4] Véase la \_Anunciación\_ (c. 1333) de Martini y Memmi, y la \_Anunciación\_ de Rafael (1502-3). Para acceder a reproducciones de las obras mencionadas en este ensayo, recupere el archivo de imágenes en [http://www.jamesheff.com/library/00_SLIDES_RP.pptx.pdf](http://www.jamesheff.com/library/00_SLIDES_RP.pptx.pdf)
 
 [5] He ofrecido en _Cultivating Picturacy_ una interpretación de la fotografía _Pasatiempos de domingo_, de Sally Mann, así como de varias pinturas abstractas de Gerhard Richter (36-38, 300-09).
 
@@ -293,10 +293,6 @@ La versión original en inglés de este artículo se publicó con el título «R
 <br>
 
 Traducción: Lucrecia Radyk.
-
-* * *
-
-## 
 
 ***
 
