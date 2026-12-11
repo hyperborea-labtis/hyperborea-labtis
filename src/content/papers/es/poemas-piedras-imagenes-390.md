@@ -1,32 +1,45 @@
 ---
-lang: "es"
-translationKey: "390"
-created: "2025-11-29T02:43:00.000Z"
-slug: "poemas-piedras-imagenes-390"
-title: "POEMAS, PIEDRAS, IMÁGENES"
-section: "Manet et manebit"
+title: POEMAS, PIEDRAS, IMÁGENES
+slug: poemas-piedras-imagenes-390
+translationKey: '390'
+created: 2025-11-29T02:43:00.000Z
+section: Manet et manebit
 issue: 8
 issueOrder: 7
-author: "Laura Petrecca"
-abstract: "Texto breve de Laura Petrecca, encabezado por un epígrafe de Ósip Mandelstam sobre Dante, que reflexiona sobre la relación entre la naturaleza, la fantasía y la escritura poética. Los poemas se conciben como formas momentáneas, piedras en las cuales apoyarse y encontrar imágenes, y se enumeran motivos como la desaparición de las personas en una ciudad, la creación de un monstruo marino o el origen del relámpago. La autora plantea la posibilidad de extraer una esencia material del mundo de los poemas."
+author: Laura Petrecca
+email: ''
+affiliation: ''
+abstract: ''
 abstractSource: editorial
 keywords:
-  - "posía contemporánea"
-  - "Argentina"
-  - "Imagen"
-  - "naturaleza"
-  - "piedras"
-  - "Ósip Mandelstam"
-heroImage: "/sites/default/files/ct-paper/petrecca6.png"
-pdf: "/sites/default/files/ct-paper/hyperborea_08_petrecca-laura-poemas-piedras-imagenes.pdf"
+  - posía contemporánea
+  - Argentina
+  - Imagen
+  - naturaleza
+  - piedras
+  - Ósip Mandelstam
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/petrecca6.png
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_08_petrecca-laura-poemas-piedras-imagenes.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/poemas-piedras-imagenes-390
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/poemas-piedras-imagenes-390"
+lang: es
 ---
+
 * * *
 
-«La piedra es un diario impresionista del clima, acumulado durante millones de desastres»
+<div class="text-align-right">
 
-Ósip Mandelstam, sobre Dante [\[1\]](#01)
+«La piedra es un diario impresionista del clima, acumulado durante millones de desastres»
+Ósip Mandelstam, sobre Dante \\[1\](#01)
+
+</div>
+
+<br>
 
 #### ✴︎
 
@@ -34,16 +47,16 @@ La naturaleza crea sin detenerse, dispone en el mundo elementos distintos que co
 
 ## Nota
 
-\[1\] *Coloquio sobre Dante*. Traducido por Selma Ancira, El Acantilado, 2004, p. 53.
+[1] _Coloquio sobre Dante_. Traducido por Selma Ancira, El Acantilado, 2004, p. 53.
 
 * * *
 
 ## Referencia electrónica
 
-Petrecca, Laura. «Poemas, piedras, imágenes.» *Hyperborea. Revista de ensayo y creación,* no. 8, 2025, pp. 116–17.  
+Petrecca, Laura. «Poemas, piedras, imágenes.» _Hyperborea. Revista de ensayo y creación,_ no. 8, 2025, pp. 116–17.  
 URL: [https://www.hyperborea-labtis.org/es/paper/poemas-piedras-imagenes-390](/es/paper/poemas-piedras-imagenes-390)   
 DOI: [https://doi.org/10.5281/zenodo.17664604](https://doi.org/10.5281/zenodo.17664604)
 
 * * *
 
-*John Ruskin. Rocks and torrent, Glenfinlas. 1853, acuarela sobre papel, det.*
+_John Ruskin. Rocks and torrent, Glenfinlas. 1853, acuarela sobre papel, det._
