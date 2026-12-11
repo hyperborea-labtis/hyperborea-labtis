@@ -1,34 +1,40 @@
 ---
-lang: "es"
-translationKey: "356"
-created: "2024-11-05T19:18:00.000Z"
-slug: "con-los-ojos-abiertos-escrituras-de-lo-visual-en-las-poetas-sudamericanas-356"
-title: "Con los ojos abiertos. Escrituras de lo visual en las poetas sudamericanas"
-section: "Afinidades electivas"
+title: Con los ojos abiertos. Escrituras de lo visual en las poetas sudamericanas
+slug: con-los-ojos-abiertos-escrituras-de-lo-visual-en-las-poetas-sudamericanas-356
+translationKey: '356'
+created: 2024-11-05T19:18:00.000Z
+section: Afinidades electivas
 issue: 7
 issueOrder: 14
-author: "María José Punte"
-email: "majo.punte@gmail.com"
-affiliation: "Universidad Católica Argentina, Universidad de Buenos Aires"
-abstract: "La reseña presenta Con los ojos abiertos. Escrituras de lo visual en las poetas sudamericanas, de María Lucía Puppo (Iberoamericana/Vervuert, 2024), estudio que vincula, mediante series y genealogías, a poetas uruguayas (Delmira Agustini, Amanda Berenguer, Marosa di Giorgio), chilenas (Elvira Hernández, Cecilia Vicuña) y argentinas (Alejandra Pizarnik, Juana Bignozzi, Alicia Genovese). Según la reseña, el libro parte de la pregunta de por qué no leer literatura desde los estudios visuales y, en diálogo con W. J. T. Mitchell, examina cómo estas poetas indagan la imagen entre lo tecnológico y lo natural, lo fantasmático y lo material, las artes plásticas y la calle, recorridos que organizan sus cinco capítulos. El título, tomado de un poema de Sophia de Mello, remite a la escritura como testimonio de la disponibilidad y la reticencia de la mirada. La reseña concluye que la crítica literaria rescata autoras relegadas por las historias canónicas y, como la poesía, contribuye a hacer comunidad."
-abstractSource: editorial
+author: María José Punte
+email: majo.punte@gmail.com
+affiliation: Universidad Católica Argentina, Universidad de Buenos Aires
+abstract: ''
+abstractSource: ''
 keywords:
-  - "Con los ojos abiertos. Escrituras de lo visual en las poetas sudamericanas"
-  - "María Lucía Puppo"
-  - "ut pictura poesis"
-  - "visión"
-  - "cultura visual"
-  - "Marosa di Giorgio"
-  - "Amanda Berenguer"
-  - "Elvira Hernández"
-  - "Alejandra Pizarnik"
-  - "Juana Bignozzi"
-  - "Alicia Genovese"
-heroImage: "/sites/default/files/ct-paper/punte_junquillo.png"
-pdf: "/sites/default/files/ct-paper/hyperborea_07_punte-con_los_ojos_abiertos.pdf"
+  - Con los ojos abiertos. Escrituras de lo visual en las poetas sudamericanas
+  - María Lucía Puppo
+  - ut pictura poesis
+  - visión
+  - cultura visual
+  - Marosa di Giorgio
+  - Amanda Berenguer
+  - Elvira Hernández
+  - Alejandra Pizarnik
+  - Juana Bignozzi
+  - Alicia Genovese
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/punte_junquillo.png
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_07_punte-con_los_ojos_abiertos.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/con-los-ojos-abiertos-escrituras-de-lo-visual-en-las-poetas-sudamericanas-356
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/con-los-ojos-abiertos-escrituras-de-lo-visual-en-las-poetas-sudamericanas-356"
+lang: es
 ---
+
 * * *
 
 *Con los ojos abiertos. Escrituras de lo visual en las poetas sudamericanas* tiende puentes en el aire, arma malabarismos visuales que son también juegos de ideas, un trabajo sostenido en el tiempo a propósito de mujeres poetas contemporáneas, sobre cuya lectura María Lucía Puppo viene insistiendo desde hace años y a las que ahora, mediante los recorridos que traza en estas páginas, hace emerger como una visión, un holograma que nos permite observarlas a través de los ojos de la letra. Insisto en la metáfora visual, que viene muy bien a cuento: digo «ver» estas figuras que produjeron obras impactantes, porque de eso se trata cuando leemos las aproximaciones críticas que –justamente, y como parte de su mecanismo– las hace «próximas» entre sí, allegadas (como diría Paul Ricœur). Percibir esas conexiones entre autoras uruguayas (Delmira Agustini, Amanda Berenguer, Marosa di Giorgio), chilenas (Elvira Hernández, Cecilia Vicuña) y argentinas (Alejandra Pizarnik, Juana Bignozzi, Alicia Genovese), gracias al armado de series y genealogías, supone entender el trabajo literario como uno que emerge de la comunidad y la construye. Por otro lado, las que aparecen aquí son mujeres «faro» en muchos sentidos –grandes poetas todas ellas–, pero también constituyen parte de un entramado textual al que llamamos «Literatura latinoamericana», al que se integran como sustrato y como sostén, como emergente y como aparición. Sin lugar a dudas, ellas son mojones de esa historia, engranajes de una máquina, como piezas insustituibles y necesarias para que esta funcione. De ahí la importancia de dedicarles estudios, lecturas, una escucha atenta y sensible como la que ofrece este libro, incluido en la prestigiosa colección «Nexos y Diferencias. Estudios de la Cultura de América Latina», que forma parte del catálogo de la editorial Iberoamericana-Vervuert.
