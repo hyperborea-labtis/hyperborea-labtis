@@ -73,8 +73,6 @@ Este artículo busca poner en contexto el proyecto de Ackermann y de Mora e inte
 
 <figure><img src="/sites/default/files/inline-images/paolinirucavadofigura2aupscaled_0.jpg" alt="Portada de The Grave (1808) y Meditaciones poéticas (1826)"><figcaption>Figura 2. Portada de Meditaciones poéticas (1826)</figcaption></figure>
 
-<br>
-
 Las _Meditaciones_ de Mora constituyen una écfrasis, lo que W. J. T. Mitchell (1994) define como una representación verbal de una representación visual. Pero Blake era un artista singular, poseedor de una cosmovisión única, y vale la pena preguntarse qué es lo que vio Mora en sus ilustraciones. Mora, después de todo, era una figura más ligada a los principios de la Ilustración que a las nuevas tendencias que hoy llamamos románticas, y es posible que su interpretación de las imágenes blakeanas difiera de lo que hubiese querido Blake; es posible, incluso, que esté en las antípodas. Esa, justamente, es nuestra hipótesis.
 
 ## El proyecto hispanoamericano de Rudolph Ackermann
@@ -124,8 +122,6 @@ Almeida y Calzada Medina postulan una «poética blakeana» (148) en Mora y argu
 Vamos por partes. No es un dato menor que Ackermann y Mora alteren el orden y los títulos de las ilustraciones. En algunos casos no hay cambios (como «The Soul Exploring the Recesses of the Grave», octavo en ambos libros); en otros, solo uno menor («The Descent of Man into the Vale of Death» es sexto en Cromek y séptimo en Ackermann-Mora); pero en un caso la alteración es más radical: «A family Meeting in Heaven» es segundo en Cromek y penúltimo en Ackermann-Mora, remodelando su significado al situarlo después del Juicio Final y, por tanto, ilustrando una humanidad restaurada. En la siguiente tabla (1) pueden verse los cambios:
 
 <figure><img src="/sites/default/files/inline-images/rucavado-cuadro-para-la-web-ver-4.jpg" alt="tabla_1"><figcaption>Tabla 1. Orden y título de las ilustraciones en las tres secuencias. Para facilitar la comparación, se incluye el título original de Blake a continuación de los títulos de Mora</figcaption></figure>
-
-<br>
 
 Como puede comprobarse también en la tabla, en el libro de Ackermann y Mora se utiliza otro conjunto de títulos para las ilustraciones, los cuales son mucho más centrales que en _The Grave_: si allí acompañan al poema preexistente, en las _Meditaciones_ sirven de título para cada uno de los poemas que Mora compuso como «ilustraciones de las estampas». Los nuevos están, naturalmente, en español, pero no son traducciones exactas de los títulos en inglés. Algunos son sobre todo abreviaturas, un poco más concretos y arquetípicos que los originales: por ejemplo, «A family Meeting in Heaven [Una reunión familiar en el cielo]» se traduce como «La reunión». Pero otros cambiaron más, como «The Soul Exploring the Recesses of the Grave [El alma que explora el fondo de la tumba]» se convierte en «La caverna», con ecos platónicos que difícilmente tuviera en mente Blake. En el caso que más nos interesa el título español es completamente diferente: se trata de la primera de las _Meditaciones_, «La eternidad y el espacio», que analizaremos a continuación para poner de relieve las transformaciones llevadas a cabo por Mora.
 
