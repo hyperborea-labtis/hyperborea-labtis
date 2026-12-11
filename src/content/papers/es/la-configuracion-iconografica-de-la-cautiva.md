@@ -118,7 +118,7 @@ En ambas imágenes, el cuerpo de la cautiva funciona como un soporte de inscripc
 
 Las dos representaciones de Blanes tituladas _La Cautiva_, presumiblemente realizadas entre 1870–1880, leídas en el contexto de la Conquista del Desierto, parecen funcionar como una estrategia visual de instrumentalización del cuerpo femenino para justificar moral y filosóficamente el Estado-Nación moderno. Con todo, la vitalidad de esta temática de las cautivas no se agotó en las producciones iconográficas de Rugendas y Blanes. En las últimas décadas del siglo XIX, dentro del mismo registro, el canon iconográfico exhibe la figura de _la_ cautiva a través de la obra de Ángel Della Valle.
 
-## La vuelta del malón _(1892)_: la cautiva como símbolo permanente en el imaginario nacional\*\*
+## La vuelta del malón _(1892)_: la cautiva como símbolo permanente en el imaginario nacional
 
 Concebida con el propósito de ser exhibida en la Exposición Universal de Chicago (Lazzari-Lenton), en el año 1892 apareció una de las pinturas más emblemáticas del arte nacional: _La vuelta del malón_ de Ángel Della Valle.[\[10\]](#10) La pintura no solo operó como una justificación visual de la Conquista del Desierto (Malosetti, _Rapto de cautivas blancas_), sino que logró consolidarse como una pieza singular y distintiva dentro de la vasta red de textos e imágenes que, a lo largo del siglo XIX, estructuró un imaginario nacional. En este sentido, la transposición de Della Valle estuvo en consonancia con la de Blanes.
 
