@@ -1,28 +1,36 @@
 ---
-lang: "es"
-translationKey: "196"
-created: "2020-10-30T12:37:29.000Z"
-publishedDate: "2020-11-02"
-slug: "manchas-de-humedad-de-rodolfo-reyes-macaya-196"
-title: "Manchas de humedad de Rodolfo Reyes Macaya "
-section: "Manet et manebit"
+title: Manchas de humedad de Rodolfo Reyes Macaya
+slug: manchas-de-humedad-de-rodolfo-reyes-macaya-196
+translationKey: '196'
+created: 2020-10-30T12:37:29.000Z
+section: Manet et manebit
 issue: 3
 issueOrder: 12
-abstract: "Selección, realizada por Francisca Toledo Candia, de textos de Manchas de humedad, libro de Rodolfo Reyes Macaya publicado en Santiago de Chile por Jámpster Libros en 2019. Incluye poemas de las secciones Para una historia del viento, Manchas de humedad y Semillas de cardo, y una serie de fragmentos numerados en prosa en los que un narrador casi inmóvil cuida a Nerón, el perro de unos amigos que se fueron, observa las manchas de humedad de la pared y a sus vecinos, asiste a la eutanasia del animal y lee sobre Czapski, que habló de memoria sobre Proust en el Gulag. Recorren los textos imágenes de viento, cardos, jaibas y olas, una foto que dice Valdivia 1960 pero fue tomada en Pichilemu 1994 y el gesto de tomar aire para contar algo y no contar nada."
-abstractSource: editorial
+author: Rodolfo Reyes Macaya
+email: ''
+affiliation: ''
+abstract: ''
+abstractSource: ''
 keywords:
-  - "Rodolfo Reyes Macaya"
-  - "Manchas de humedad"
-  - "Poesía latinoamericana"
-  - "Poesía contemporánea"
-heroImage: "/sites/default/files/ct-paper/reyes_macaya2x.jpg"
-pdf: "/sites/default/files/ct-paper/hyperborea_03_toledo_reyes-macaya-manchas-humedad_1.pdf"
+  - Rodolfo Reyes Macaya
+  - Manchas de humedad
+  - Poesía latinoamericana
+  - Poesía contemporánea
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: 2020-11-02
+heroImage: /sites/default/files/ct-paper/reyes_macaya2x.jpg
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_03_toledo_reyes-macaya-manchas-humedad_1.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/manchas-de-humedad-de-rodolfo-reyes-macaya-196
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/manchas-de-humedad-de-rodolfo-reyes-macaya-196"
+lang: es
 ---
+
 * * *
 
-## *I.-* Para una historia del viento
+## _I.-_ Para una historia del viento
 
 Ella hizo una manda hace veinte inviernos
 
@@ -38,6 +46,12 @@ Compraban huevos trizados
 
 guardaban carne en la nieve
 
+<div class="text-align-center">
+
+⧼⧽
+
+</div>
+
 Un día se echó una manta sobre los hombros
 
 y les dio la espalda a los mallines
@@ -50,7 +64,13 @@ aviones, las hélices del Twin Otter
 
 que ves pasar desde la tierra y entrar a los hangares
 
+<br>
+
+<div class="text-align-center">
+
 ⧼⧽
+
+</div>
 
 Antes de empañarse
 
@@ -72,9 +92,17 @@ Serenidad, escribir en la arena
 
 dejar que el viento lo borre
 
+<br>
+
+<div class="text-align-center">
+
 ⧽⧼⧽⧼
 
-## *II.- Manchas de humedad*
+</div>
+
+<br>
+
+## _II.- Manchas de humedad_
 
 Los matorrales rasguñan el envoltorio del paisaje
 
@@ -100,7 +128,15 @@ y aquellas que desaparecen entremedio
 
 como si recién hubieran nacido
 
+<br>
+
+<div class="text-align-center">
+
 ⧼⧽
+
+</div>
+
+<br>
 
 Metes tus manos en el abrigo
 
@@ -144,49 +180,137 @@ pero fue tomada en Pichilemu 1994
 
 En ella dos niños corren frente al mar
 
+<br>
+
+<div class="text-align-center">
+
 ⧼⧽
+
+</div>
+
+<br>
 
 1\. Quise detenerme en el momento en que uno toma aire para contar algo y no cuenta nada. Mis días son señales de humo sobre este colchón, donde escribo notas que voy pegando en la pared.
 
+<br>
+
+<div class="text-align-center">
+
 ⧼⧽
+
+</div>
+
+<br>
 
 2\. Mis sábanas tendidas al sol, agujereadas por el pucho. Es domingo. El ficus está mustio y la ropa, sucia. Nerón tiene pulgas. No siempre viví así. Me acuerdo de cuando el presente era la monotonía perfecta de mi nombre, susurrado torpemente para levantarme y ponerme la ropa.
 
+<br>
+
+<div class="text-align-center">
+
 ⧼⧽
+
+</div>
+
+<br>
 
 5\. Acepté cuidar a Nerón para pasar el frío o simplemente porque aquí podía estar quieto mientras el viento golpeaba las ventanas. Quedan dos paquetes de fideos en la despensa. Arrastro mis pies. Me agazapo entre las cortinas. Las cosas brillan empapadas por la lluvia. Veo a mis vecinos: Irene y Marcelo. Una vez tocaron a la puerta. No quise dejarlos entrar. Hacerlo habría sido evidenciar mi condición de jaiba que huye del tsunami. Conversamos afuera. Marcelo intentó estrecharme la mano. Dijo que era veterinario y que tenía su consulta a solo tres cuadras. Irene habló muy poco. Ya sabes, cualquier cosa que necesites, etc.
 
+<br>
+
+<div class="text-align-center">
+
 ⧼⧽
+
+</div>
+
+<br>
 
 7\. Intento no moverme. No bañarme. Observar una pared es suficiente. Rasguño el envoltorio del paisaje. Creo haberlo visto todo a través de ella. Cuando me aburro de la pared, está la ventana. Miro entre las cortinas. ¿Qué veo? Niños jugando. ¿A qué juegan? Es otoño. Aplastan las hojas. No oigo el crujido. Se ríen. Corren en círculos. De pronto Marcelo, el vecino, aparece en escena y me dirige una mirada desde la calle. ¿Me ve? Supongo que no. Se hurga la nariz. O tal vez me ve y hace ese gesto para despistarme.
 
+<br>
+
+<div class="text-align-center">
+
 ⧼⧽
+
+</div>
+
+<br>
 
 8\. Se acerca el invierno. En la cocina hay hormigas. Me acuerdo de un cuento indio. ¿Cómo lo aprendí? Me lo contaba mi mamá. A ratos intento acordarme. ¿Cómo era? No recuerdo. Aparecían hormigas. No importa.
 
+<br>
+
+<div class="text-align-center">
+
 ⧼⧽
+
+</div>
+
+<br>
 
 9\. Nerón está enfermo. Paso horas en el colchón. Clavo mi vida sobre manchas de humedad. Veo una playa desierta en la pared, un cielo salpicado por nubes.
 
+<br>
+
+<div class="text-align-center">
+
 ⧼⧽
+
+</div>
+
+<br>
 
 12\. Me recostaré. Nerón, cada vez más enfermo. Tiene fiebre. Jadea. No hay modo de hacer que la nada se retraiga, pero su dolor podría desaparecer si vamos juntos al veterinario.
 
+<br>
+
+<div class="text-align-center">
+
 ⧼⧽
+
+</div>
+
+<br>
 
 16\. Marcelo, el vecino veterinario, está fumando afuera cuando llego con Nerón. Entramos. Lo examina. Hace un diagnóstico rápido. Me palmotea la espalda. Habla de las bondades de la eutanasia. Dice que no hay otro camino. Me encojo de hombros. En una jaula hay un gato pelado. También hay un terrario con luz ultravioleta donde duerme una tortuga. Marcelo prepara la inyección. En la radio suenan Los Beatles.
 
+<br>
+
+<div class="text-align-center">
+
 ⧼⧽
+
+</div>
+
+<br>
 
 17\. Quise detenerme en el momento en que uno toma aliento para contar algo y no cuenta nada. Finalmente no pude resistir a la tentación y terminé contándolo todo. Da lo mismo. Más tarde cavaré un agujero en el jardín. Aunque esté pálido y me duela la garganta, enterraré a Nerón. Luego, por si las moscas, adoptaré a otro perro. Tal vez un gato. Nadie notará la diferencia.
 
+<br>
+
+<div class="text-align-center">
+
 ⧼⧽
 
-20\. Leo para matar el tiempo o lo hago porque es lo único que sé hacer. Leo los viejos libros de mis amigos que se fueron y me dejaron a cargo de su perro. Leo sobre Czapski. Artista polaco y capitán de caballería durante la Segunda Guerra. Capturado por los soviéticos, dio conferencias sobre Proust entre los piojos del Gulag. Carecía de un ejemplar de *En busca del tiempo perdido* (que había leído durante una convalecencia por el tifus), entonces habló de memoria sobre un libro que trata sobre la memoria.
+</div>
+
+<br>
+
+20\. Leo para matar el tiempo o lo hago porque es lo único que sé hacer. Leo los viejos libros de mis amigos que se fueron y me dejaron a cargo de su perro. Leo sobre Czapski. Artista polaco y capitán de caballería durante la Segunda Guerra. Capturado por los soviéticos, dio conferencias sobre Proust entre los piojos del Gulag. Carecía de un ejemplar de _En busca del tiempo perdido_ (que había leído durante una convalecencia por el tifus), entonces habló de memoria sobre un libro que trata sobre la memoria.
+
+<br>
+
+<div class="text-align-center">
 
 ⧽⧼⧽⧼
 
-## *III.-* Semillas de cardo
+</div>
+
+<br>
+
+## _III.-_ Semillas de cardo
 
 Sombras recortadas por la bruma
 
@@ -220,7 +344,15 @@ un puñado de ramas en el fuego
 
 humo, poca lumbre y animales muertos
 
+<br>
+
+<div class="text-align-center">
+
 ⧼⧽
+
+</div>
+
+<br>
 
 La garúa moja las ramas torcidas
 
@@ -240,7 +372,15 @@ no habrá días grises, eso no pasa en esta historia
 
 mi vecino perdió la voluntad de seguir adelante
 
+<br>
+
+<div class="text-align-center">
+
 ⧼⧽
+
+</div>
+
+<br>
 
 Medio cubierta por una sábana
 
@@ -252,7 +392,15 @@ inmóvil, abierto el hocico
 
 hasta que pase algo
 
+<br>
+
+<div class="text-align-center">
+
 ⧼⧽
+
+</div>
+
+<br>
 
 El crepitar de mi aliento
 
@@ -272,22 +420,26 @@ las heridas se vuelven cicatrices
 
 como semillas de cardo, el viento nos esparce
 
+<br>
+
+<div class="text-align-center">
+
 ⧽⧼⧽⧼
 
-![Libro\_Manchas](/sites/default/files/inline-images/reyes_macaya-libro_0.png)
+</div>
 
-Portada del libro *Manchas de humedad* de Rodolfo Reyes Macaya (Santiago de Chile, 2019)
+<figure><img src="/sites/default/files/inline-images/reyes_macaya-libro_0.png" alt="Libro_Manchas"><figcaption>Portada del libro _Manchas de humedad_ de Rodolfo Reyes Macaya (Santiago de Chile, 2019)</figcaption></figure>
 
 ⧽⧼⧽⧼
 
 * * *
 
-Selección de Francisca Toledo Candia, extraída de Rodolfo Reyes Macaya, *Manchas de humedad*. Santiago de Chile: Jámpster Libros, 2019.
+Selección de Francisca Toledo Candia, extraída de Rodolfo Reyes Macaya, _Manchas de humedad_. Santiago de Chile: Jámpster Libros, 2019.
 
-Agradecemos a la editorial Jámpster Libros la amable autorización para reproducir estos textos en *Hyperborea. Revista de ensayo y creación.*
+Agradecemos a la editorial Jámpster Libros la amable autorización para reproducir estos textos en _Hyperborea. Revista de ensayo y creación._
 
 * * *
 
 ## Referencia electrónica
 
-Toledo Candia, Francisca. *«Manchas de humedad* de Rodolfo Reyes Macaya». *Hyperborea. Revista de ensayo y creación* 3 (2020): 260-285. [https://www.hyperborea-labtis.org/es/paper/manchas-de-humedad-de-rodolfo-reyes-macaya-196](/es/paper/manchas-de-humedad-de-rodolfo-reyes-macaya-196)
+Toledo Candia, Francisca. _«Manchas de humedad_ de Rodolfo Reyes Macaya». _Hyperborea. Revista de ensayo y creación_ 3 (2020): 260-285. [https://www.hyperborea-labtis.org/es/paper/manchas-de-humedad-de-rodolfo-reyes-macaya-196](/es/paper/manchas-de-humedad-de-rodolfo-reyes-macaya-196)
