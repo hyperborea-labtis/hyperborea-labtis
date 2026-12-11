@@ -34,7 +34,6 @@ draft: false
 lang: es
 ---
 
-
 <div class="text-align-center">
 
 _Si on savait quelque chose de ce qu’on va écrire, avant de le faire, avant d’écrire, on n’écrirait jamais. Ce ne serait pas la peine._
@@ -81,7 +80,7 @@ Frente a la idea de identidad cerrada que puede presentarse en la ficción conve
 
 ¿Cómo construir una identidad desde el mito? ¿Cómo romper lo mítico? La historia de una familia se ve atravesada por la historia de un país. Albertina Carri no tiene recuerdos de sus padres desaparecidos, de su historia, entonces los reconstruye y de-construye, así como los inventa. Ficción y documental se combinan, se tensan, evidencian que no pueden existir el uno sin el otro. El yo-directora aparece en pantalla, dirige, edita, opina. Pone el cuerpo para realizar una película. El yo-Albertina es auxiliado por la ficción, la imposibilidad de poner el cuerpo emocionalmente hace que aparezca una actriz. Capas que se abren y muestran la complejidad de una identidad, sus versiones posibles, sus puntos de fuga. Convivencia de tiempos superpuestos: el pasado representado en un _stop motion_ de _play movils_, el presente performativo de construir una identidad mediante la realización de una película, filmar para ser.
 
-<figure><img src="/sites/default/files/inline-images/Hyperborea_01-Gatt%C3%A1s%20Vargas-Formas%20del%20r%C3%ADo-Fig01.jpg" alt="Hyperborea_01-Gattás Vargas-Formas del río-Fig01"><figcaption> Fotograma de _Los Rubios_. Dir. Albertina Carri, 2003.</figcaption></figure>
+<figure><img src="/sites/default/files/inline-images/Hyperborea_01-Gatt%C3%A1s%20Vargas-Formas%20del%20r%C3%ADo-Fig01.jpg" alt="Hyperborea_01-Gattás Vargas-Formas del río-Fig01"><figcaption> Fotograma de _Los Rubios_. Dir. Albertina Carri, 2003</figcaption></figure>
 
 <br>
 
@@ -91,7 +90,7 @@ Un viaje quieto, construido a través de fotografías fijas que, lejos de retrat
 
 La identidad de la narradora se va construyendo precariamente para arribar al fin al punto de llegada que, en simultáneo, es el punto de partida: la foto de su padre. El origen es la culminación del viaje. Miles de fotos para llegar a una foto única. Todas las otras, todos los viajes, todos los escenarios vacíos y ajenos, los lugares impersonales visitados de paso, se humanizan con la foto del padre.
 
-<figure><img src="/sites/default/files/inline-images/Hyperborea_01-Gatt%C3%A1s%20Vargas-Formas%20del%20r%C3%ADo-Fig02.jpg" alt="Hyperborea_01-Gattás Vargas-Formas del río-Fig02"><figcaption> Fotograma de _Viaje sentimental_. Dir. Verónica Chen, 2010.</figcaption></figure>
+<figure><img src="/sites/default/files/inline-images/Hyperborea_01-Gatt%C3%A1s%20Vargas-Formas%20del%20r%C3%ADo-Fig02.jpg" alt="Hyperborea_01-Gattás Vargas-Formas del río-Fig02"><figcaption> Fotograma de _Viaje sentimental_. Dir. Verónica Chen, 2010</figcaption></figure>
 
 <br>
 
@@ -109,7 +108,7 @@ Filmar es voluntad de registro, de retener la experiencia, el caos de impresione
 
 Tiempos circulares que insisten y crean ritmos de imágenes precarias, donde el adentro-afuera en constante diálogo, así como lo sagrado y lo profano conviven, se mezclan; todo forma parte de lo mismo: la virgen, el fuego, los animales, el baile, lo muerto.
 
-<figure><img src="/sites/default/files/inline-images/Hyperborea_01-Gatt%C3%A1s%20Vargas-Formas%20del%20r%C3%ADo-Fig03.jpg" alt="Hyperborea_01-Gattás Vargas-Formas del río-Fig02"><figcaption>Fotograma de _Puna_. Dir. Hernán Khourián, 2006.</figcaption></figure>
+<figure><img src="/sites/default/files/inline-images/Hyperborea_01-Gatt%C3%A1s%20Vargas-Formas%20del%20r%C3%ADo-Fig03.jpg" alt="Hyperborea_01-Gattás Vargas-Formas del río-Fig02"><figcaption>Fotograma de _Puna_. Dir. Hernán Khourián, 2006</figcaption></figure>
 
 <br>
 
@@ -119,7 +118,7 @@ Podríamos pensar esta película como una autobiografía, un documental experime
 
 Este film está estructurado por las preguntas kantianas ¿qué puedo saber? ¿qué debo hacer? ¿qué puedo esperar? Aquí, la subjetividad de la realizadora se percibe resquebrajada. No hay un punto de vista único, no hay un(a) narrador(a), sino múltiples. Hay un descentramiento. Aun cuando es un autorretrato, hay polifonía. Hay amigos, animales, incluso la voz de un terapeuta, diferentes registros musicales. La autora juega a desdoblarse, como en el mito de Narciso al que el título de su obra alude, pero el reflejo no es de ella, no es el ego-sujeto moderno, sino múltiples personajes posibles. En este juego entre las imágenes y los sonidos, de prueba y error, de experimento, surge la potencia de lo nuevo, la invención de una identidad y de una nueva forma.
 
-<figure><img src="/sites/default/files/inline-images/Hyperborea_01-Gatt%C3%A1s%20Vargas-Formas%20del%20r%C3%ADo-Fig04.jpg" alt="Figura 4. Fotograma de El mito de Narciso. Dir. Narcisa Hirsch. La medina producciones, 2010."><figcaption>Fotograma de _El mito de Narciso_. Dir. Narcisa Hirsch, 2010.</figcaption></figure>
+<figure><img src="/sites/default/files/inline-images/Hyperborea_01-Gatt%C3%A1s%20Vargas-Formas%20del%20r%C3%ADo-Fig04.jpg" alt="Figura 4. Fotograma de El mito de Narciso. Dir. Narcisa Hirsch. La medina producciones, 2010."><figcaption>Fotograma de _El mito de Narciso_. Dir. Narcisa Hirsch, 2010</figcaption></figure>
 
 <br>
 
@@ -133,7 +132,7 @@ Aquí destacamos, en último lugar, dos realizadores que trabajan en la frontera
 
 Los diarios parisinos del escritor Ernst Jünger son la materia prima para realizar una película, que se pregunta por la Historia y su construcción. Creada por completo con materiales de archivo, se halla poblada de citas de una época específica: la ocupación alemana en Francia acontecida en la Segunda Guerra Mundial. Imágenes públicas, palabras privadas, ideología vociferante o subrepticia, música premiada o prohibida. Según el propio Cozarinsky, este film es «una ficción documental o un documental de ficción». ¿Acaso este entrecruzamiento no es constitutivo de la Historia, atravesada siempre por el poder del relato de los vencedores y el silencio de los vencidos?
 
-<figure><img src="/sites/default/files/inline-images/Hyperborea_01-Gatt%C3%A1s%20Vargas-Formas%20del%20r%C3%ADo-Fig05.jpg" alt="Hyperborea_01-Gattás Vargas-Formas del río-Fig05"><figcaption>Fotograma de _Guerre d'un seule homme_. Dir. Edgardo Cozarinsky, 1981.</figcaption></figure>
+<figure><img src="/sites/default/files/inline-images/Hyperborea_01-Gatt%C3%A1s%20Vargas-Formas%20del%20r%C3%ADo-Fig05.jpg" alt="Hyperborea_01-Gattás Vargas-Formas del río-Fig05"><figcaption>Fotograma de _Guerre d'un seule homme_. Dir. Edgardo Cozarinsky, 1981</figcaption></figure>
 
 <br>
 
@@ -143,7 +142,7 @@ El retrato de un fotógrafo alemán, que es al mismo tiempo el retrato del monte
 
 Elegir qué filmar, encuadrar, editar, es establecer recortes y selecciones de la inmensidad. Guzmán nos muestra que una piedra puede contener una montaña, así como una montaña contiene la piedra: en lo pequeño está lo grande y en lo grande lo pequeño. Imágenes que nos reclaman lentitud, detenimiento, imágenes que no son de ningún lugar porque son de todos.
 
-<figure><img src="/sites/default/files/inline-images/Hyperborea_01-Gatt%C3%A1s%20Vargas-Formas%20del%20r%C3%ADo-Fig06.jpg" alt="Hyperborea_01-Gattás Vargas-Formas del río-Fig05"><figcaption>Fotograma de _Imágenes de ningún lugar_, Dir. Rubén Guzmán (2016).</figcaption></figure>
+<figure><img src="/sites/default/files/inline-images/Hyperborea_01-Gatt%C3%A1s%20Vargas-Formas%20del%20r%C3%ADo-Fig06.jpg" alt="Hyperborea_01-Gattás Vargas-Formas del río-Fig05"><figcaption>Fotograma de _Imágenes de ningún lugar_, Dir. Rubén Guzmán (2016)</figcaption></figure>
 
 El ensayo, una forma inquieta como el agua, condensa el dilema de Heráclito y Parménides. Por un lado, nos da cuenta del devenir perpetuo, exhibiendo cómo todo cambia, cómo «nadie se baña dos veces en el mismo río». Al ver un ensayo filmográfico podemos llegar a sentir que estamos en un viaje inesperado, donde no hay lógica, ni cronología. Como se observa en el agua, suceden movimientos en direcciones opuestas: lo centrífugo que se abre, ramifica, genera intertextualidad y derivas, y lo centrípeto, que condensa, retoma, une, busca una esencia. Como el agua, las películas de cine ensayo se transforman, pasan por distintos estados: lo liquido, lo sólido, lo gaseoso, hay en estas producciones momentos de mayor fluidez, otros donde parece que uno se encuentra perdido y, finalmente, la condensación de una idea, sensación o experiencia, hay algo que permanece.
 
