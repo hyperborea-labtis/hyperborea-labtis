@@ -48,7 +48,7 @@ _The Natural Space in Alice Oswald's Poetry_
 
 ## _Abstract_
 
-_The main purpose of this article is to discuss and reflect on, from a theoretical-critical perspective, an analysis of the poetics of the contemporary English writer, Alice Oswald, who practises writing as well as gardening. It also aims at evaluating the possibilities and conditions of an ethics that is currently manifested in and through literature. Our initial objective is to take a brief tour of the diffuse relationships between literature and visual arts in relation to nature, before analyzing the work_ Woods etc\*.\*
+_The main purpose of this article is to discuss and reflect on, from a theoretical-critical perspective, an analysis of the poetics of the contemporary English writer, Alice Oswald, who practises writing as well as gardening. It also aims at evaluating the possibilities and conditions of an ethics that is currently manifested in and through literature. Our initial objective is to take a brief tour of the diffuse relationships between literature and visual arts in relation to nature, before analyzing the work_ Woods etc.
 
 ## _Keywords_
 
@@ -207,7 +207,6 @@ Quizás éste sea el efecto que quiere alcanzar la poeta-jardinera al construir 
 > ¡Zas! Lo que nunca imaginaste que pudiera ocurrir;  
 > El espectro del árbol flota en el aire.  
 >   
-
 
 >NOTAS AL PIE  
 La A es por Ash Trees (Fresnos), las letras más majestuosas  
