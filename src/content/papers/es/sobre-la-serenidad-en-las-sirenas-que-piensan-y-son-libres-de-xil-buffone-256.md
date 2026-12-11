@@ -1,33 +1,41 @@
 ---
-lang: "es"
-translationKey: "256"
-created: "2021-10-24T20:00:00.000Z"
-slug: "sobre-la-serenidad-en-las-sirenas-que-piensan-y-son-libres-de-xil-buffone-256"
-title: "Sobre la serenidad en las sirenas que piensan y son libres de Xil Buffone"
-section: "Afinidades electivas"
+title: Sobre la serenidad en las sirenas que piensan y son libres de Xil Buffone
+slug: sobre-la-serenidad-en-las-sirenas-que-piensan-y-son-libres-de-xil-buffone-256
+translationKey: '256'
+created: 2021-10-24T20:00:00.000Z
+section: Afinidades electivas
 issue: 4
 issueOrder: 20
-author: "Ana Lía Gabrieloni"
-abstract: "El ensayo examina Sirenas argentinas, serie pictórica e instalación de Xil Buffone exhibida en 2019 en el Centro Cultural de la Cooperación de Buenos Aires, compuesta por quince módulos horizontales al óleo y un mapa escolar intervenido por la artista. Ante la inexistencia de sirenas en el imaginario argentino, Buffone decidió crearlas y situarlas en paisajes como el río Paraná, los salitrales, las Malvinas, las Cataratas del Iguazú, el Lago Gutiérrez o la Antártida. El texto relaciona la serie con tradiciones pictóricas como la representación de estaciones y regiones, el tema mitológico y la repetición de un motivo bajo distintas luces, y analiza el color como el lazo con que estas sirenas atan, a partir de Carlos García Gual, Baudelaire, Bachelard y Jacques Darriulat. Propone que reflexión y libertad sintetizan la visión de las sirenas y la de la propia artista."
-abstractSource: editorial
+author: Ana Lía Gabrieloni
+email: ''
+affiliation: ''
+abstract: ''
+abstractSource: ''
 keywords:
-  - "Xil Buffone"
-  - "Ana Lía Gabrieloni"
-  - "pintura"
-  - "“Sirenas argentinas”"
-  - "América Latina"
-  - "Argentina"
-  - "arte contemporáneo"
-  - "espacio"
-  - "paisaje"
-  - "instalacíón"
-  - "sirenas"
-  - "mito"
-heroImage: "/sites/default/files/ct-paper/hyp.4_xilb_tapa.png"
-pdf: "/sites/default/files/ct-paper/hyperborea_04_gabrieloni-sirenas_serenas_xil_buffone.pdf"
+  - Xil Buffone
+  - Ana Lía Gabrieloni
+  - pintura
+  - “Sirenas argentinas”
+  - América Latina
+  - Argentina
+  - arte contemporáneo
+  - espacio
+  - paisaje
+  - instalacíón
+  - sirenas
+  - mito
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/hyp.4_xilb_tapa.png
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_04_gabrieloni-sirenas_serenas_xil_buffone.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/sobre-la-serenidad-en-las-sirenas-que-piensan-y-son-libres-de-xil-buffone-256
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/sobre-la-serenidad-en-las-sirenas-que-piensan-y-son-libres-de-xil-buffone-256"
+lang: es
 ---
+
 * * *
 
 Pintadas. En efecto, pintadas, interpretan el inveterado silencio de los cuadros con un especial canto; las sirenas de Xil Buffone nacen de ese Maelstrom vital que origina ser conscientes de la ausencia como contingencia pero también a perpetuidad.[\[1\]](#1)
