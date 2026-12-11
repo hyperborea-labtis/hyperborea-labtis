@@ -8,7 +8,7 @@ issue: 7
 issueOrder: 14
 author: María José Punte
 email: majo.punte@gmail.com
-affiliation: Universidad Católica Argentina, Universidad de Buenos Aires
+affiliation: Universidad Católica Argentina – Universidad de Buenos Aires
 abstract: ''
 abstractSource: ''
 keywords:
