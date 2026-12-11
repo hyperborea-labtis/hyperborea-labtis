@@ -67,9 +67,13 @@ En 1808, Robert Hartley Cromek reeditó el poema _The Grave_ de Robert Blair (fi
 
 Este artículo busca poner en contexto el proyecto de Ackermann y de Mora e interrogar la relación de los poemas con las ilustraciones de Blake.
 
+<br>
+
 <figure><img src="/sites/default/files/inline-images/paolinirucavadofigura1upscaled_0.jpg" alt="Portada de The Grave (1808) y Meditaciones poéticas (1826)"><figcaption>Figura 1. Portada de The Grave (1808)</figcaption></figure>
 
 <figure><img src="/sites/default/files/inline-images/paolinirucavadofigura2aupscaled_0.jpg" alt="Portada de The Grave (1808) y Meditaciones poéticas (1826)"><figcaption>Figura 2. Portada de Meditaciones poéticas (1826)</figcaption></figure>
+
+<br>
 
 Las _Meditaciones_ de Mora constituyen una écfrasis, lo que W. J. T. Mitchell (1994) define como una representación verbal de una representación visual. Pero Blake era un artista singular, poseedor de una cosmovisión única, y vale la pena preguntarse qué es lo que vio Mora en sus ilustraciones. Mora, después de todo, era una figura más ligada a los principios de la Ilustración que a las nuevas tendencias que hoy llamamos románticas, y es posible que su interpretación de las imágenes blakeanas difiera de lo que hubiese querido Blake; es posible, incluso, que esté en las antípodas. Esa, justamente, es nuestra hipótesis.
 
@@ -121,6 +125,8 @@ Vamos por partes. No es un dato menor que Ackermann y Mora alteren el orden y lo
 
 <figure><img src="/sites/default/files/inline-images/rucavado-cuadro-para-la-web-ver-4.jpg" alt="tabla_1"><figcaption>Tabla 1. Orden y título de las ilustraciones en las tres secuencias. Para facilitar la comparación, se incluye el título original de Blake a continuación de los títulos de Mora</figcaption></figure>
 
+<br>
+
 Como puede comprobarse también en la tabla, en el libro de Ackermann y Mora se utiliza otro conjunto de títulos para las ilustraciones, los cuales son mucho más centrales que en _The Grave_: si allí acompañan al poema preexistente, en las _Meditaciones_ sirven de título para cada uno de los poemas que Mora compuso como «ilustraciones de las estampas». Los nuevos están, naturalmente, en español, pero no son traducciones exactas de los títulos en inglés. Algunos son sobre todo abreviaturas, un poco más concretos y arquetípicos que los originales: por ejemplo, «A family Meeting in Heaven [Una reunión familiar en el cielo]» se traduce como «La reunión». Pero otros cambiaron más, como «The Soul Exploring the Recesses of the Grave [El alma que explora el fondo de la tumba]» se convierte en «La caverna», con ecos platónicos que difícilmente tuviera en mente Blake. En el caso que más nos interesa el título español es completamente diferente: se trata de la primera de las _Meditaciones_, «La eternidad y el espacio», que analizaremos a continuación para poner de relieve las transformaciones llevadas a cabo por Mora.
 
 ## Del Redentor al Demiurgo
@@ -130,6 +136,8 @@ Como puede comprobarse también en la tabla, en el libro de Ackermann y Mora se 
 La transformación, a nivel religioso y político, es profunda. La imagen de Blake sugiere el «desgarramiento del Infierno» (es decir, el descenso de Cristo tras su muerte para abrir las puertas del infierno), la Resurrección (las llaves serían símbolos del poder de Cristo sobre la tumba) o incluso el Apocalipsis, con un Cristo triunfante que ha vencido a la muerte. Cualquiera de estos significados encajaría con _The Grave,_ dada la creencia protestante de que el único camino a la salvación está en Jesucristo. Mora, al cambiar el título, disminuye la referencia a Cristo como salvador y, en su lugar, convierte la imagen en una representación de un Creador (deísta), llevando a cabo una secularización del relato bíblico de la Creación y neutralizando la fuerza escatológica de la imagen, que ahora parece referirse no al final de los tiempos, sino al principio.
 
 <figure><img src="/sites/default/files/inline-images/paolinirucavadofigura4aupscaled.jpg" alt="PaoliniRucavadoFigura4a"><figcaption>Figura 4. «La eternidad y el espacio»</figcaption></figure>
+
+<br>
 
 Hay que decir que la figura de la imagen claramente remite a Cristo, y que ningún lector del siglo XIX, de cualquier lado del Atlántico, pensaría lo contrario; el poema, sin embargo, le da un contexto totalmente distinto. Después de leer el poema, la figura de la ilustración, para un lector hispanohablante de Mora, ya no sería Jesucristo, sino algo más cercano al Dios deísta; las llaves ya no significan su poder sobre la tumba, sino sobre la eternidad (es decir, el tiempo) y el espacio. Incluso este detalle apunta al deísmo del siglo XVIII: la Creación no comienza con la luz, como en el Génesis, sino con el tiempo y el espacio, los elementos constitutivos del universo newtoniano (Blake, vale la pena subrayar, criticó ácidamente la visión de Newton; Erdman 225).
 
