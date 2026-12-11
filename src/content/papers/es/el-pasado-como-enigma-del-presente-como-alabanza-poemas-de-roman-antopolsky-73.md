@@ -20,7 +20,7 @@ keywords:
 receivedDate: ''
 evaluatedDate: ''
 publishedDate: ''
-heroImage: /sites/default/files/ct-paper/hyperborea_manet_antopolsky_intro_12x.jpg
+heroImage: /sites/default/files/antopolsky_new.webp
 heroAlt: ''
 pdf: /sites/default/files/ct-paper/Hyperborea-01-Antopolsky_poemas_Intro_Sverdloff.pdf
 aliases: []
@@ -67,8 +67,6 @@ Mariano Sverdloff
 
                      ![](/sites/default/files/inline-images/Hyperborea_Manet_Antopolsky_Babur_1_1.png)
 
-                       
-
 <div class="text-align-center">
 
 ⋊ ・・ ⋉
@@ -93,8 +91,6 @@ y
 su salto para  
 escapar de la imagen,  
 así sea muerto.
-
-                        
 
 <br>
 
@@ -121,8 +117,6 @@ la imagen se ama a
 sí misma–  
 no muta.       
 
-                     
-
 <div class="text-align-center">
 
 ⋊ ・・ ⋉
@@ -130,8 +124,6 @@ no muta.       
 </div>
 
 ![](/sites/default/files/inline-images/Hyperborea_Manet_Antopolsky_Babur_2a.png)
-
-                       
 
 <div class="text-align-center">
 
@@ -153,8 +145,6 @@ urbe.
 Sin habla cuatro días.  
 Recapacito y vuelvo al cuerpo.  
 No logro volver a Samarkand.
-
-                      
 
 <div class="text-align-center">
 
@@ -185,8 +175,6 @@ Ríos de Fergana
 para el fermento de lo real  
 del cruce y el irreal  
 arribo.                           
-
-                       
 
 <div class="text-align-center">
 
@@ -403,6 +391,8 @@ Ahora, 
 ⋊ ・・ ⋉
 
 </div>
+
+<br>
 
 ma wara’u’n-nahr   
 Caí en   
