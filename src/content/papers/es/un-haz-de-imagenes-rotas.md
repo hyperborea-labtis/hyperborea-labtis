@@ -43,10 +43,9 @@ _Only a cock stood on the rooftree_
 _Co co rico co co rico_  
 _In a flash of lightning. Then a damp gust_  
 _Bringing rain._  
-_(T. S. Eliot,_ The Waste Land, _vv. 385–394)_
+(T. S. Eliot, _The Waste Land_, vv. 385–394)
 
 </div>
-
 
 Los versos anteriores forman parte del quinto canto del poema _The Waste Land_ (1922) de T. S. Eliot (1888–1965), llamado «What the Thunder Said». En esta última parte, el poeta nos presenta una procesión de almas en pena que cruza una montaña pedregosa buscando agua, sin hallarla. «Here is no water but only rock/Rock and no water and the sandy road» (vv. 331–332) se lamentan; pero el trueno que ruge amenazante sobre sus cabezas es estéril, no trae la lluvia.
 
@@ -95,4 +94,4 @@ DOI: [https://doi.org/10.5281/zenodo.17664658](https://doi.org/10.5281/zenodo.17
 
 * * *
 
-_Imagen superior: Edward Burne‑Jones,_ Love Among the Ruins (_ca. 1873), detalle_
+Imagen superior: Edward Burne‑Jones, _Love Among the Ruins_ (ca. 1873), detalle
