@@ -1,34 +1,42 @@
 ---
-lang: "es"
-translationKey: "241"
-created: "2021-10-27T07:30:02.000Z"
-slug: "la-obra-cinematografica-introduccion-para-visionarios-y-reflexivos-241"
-title: "La obra cinematográfica. Introducción para «visionarios» y «reflexivos»"
-section: "Kino LabTIS"
+title: La obra cinematográfica. Introducción para «visionarios» y «reflexivos»
+slug: la-obra-cinematografica-introduccion-para-visionarios-y-reflexivos-241
+translationKey: '241'
+created: 2021-10-27T07:30:02.000Z
+section: Kino LabTIS
 issue: 4
 issueOrder: 7
-author: "Por el Dr. Kurt Pinthus[1]"
-abstract: "Traducción al castellano, por Enrique Bein, de la introducción de Kurt Pinthus a Das Kinobuch (1914), con notas del traductor sobre juegos de palabras del original. Pinthus distingue el drama cinematográfico, que lleva a la pantalla obras de teatro o novelas y debe extinguirse, de la obra cinematográfica propiamente dicha, y sostiene que el cine no tiene nada en común con el teatro, cuyo medio esencial es la palabra. Explica la atracción del público por el afán de ampliar conocimientos y experiencias, de ver al hombre y su destino y de encontrar lo extraordinario, incluido el Kitsch, y afirma que el cine logra con medios primitivos lo que busca el arte más encumbrado, sin ser por ello arte. Identifica tres medios de expresión, el ambiente ilimitado, el movimiento y la situación o truco, aglutinados por el hombre y su destino, y presenta las obras del libro como intentos de hallar una forma literaria apta para el cine."
-abstractSource: editorial
+author: Por el Dr. Kurt Pinthus[1]
+email: ''
+affiliation: ''
+abstract: ''
+abstractSource: ''
 keywords:
-  - "Kurt Pinthus"
-  - "Das Kinobuch"
-  - "historia del cine"
-  - "expresionismo"
-  - "Vanguardia"
-  - "Europa"
-  - "cine de autor"
-  - "Alemania"
-heroImage: "/sites/default/files/ct-paper/hyp.4_kinopinthus_1.png"
-pdf: "/sites/default/files/ct-paper/hypeborea_4_pinthus-la_obra_cinematografica.pdf"
+  - Kurt Pinthus
+  - Das Kinobuch
+  - historia del cine
+  - expresionismo
+  - Vanguardia
+  - Europa
+  - cine de autor
+  - Alemania
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/hyp.4_kinopinthus_1.png
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hypeborea_4_pinthus-la_obra_cinematografica.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/la-obra-cinematografica-introduccion-para-visionarios-y-reflexivos-241
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/la-obra-cinematografica-introduccion-para-visionarios-y-reflexivos-241"
+lang: es
 ---
+
 * * *
 
-Queda a criterio del lector considerar este Libro del Cine \[*Kinobuch*\] una broma entretenida o un esfuerzo serio por otorgarle al cine, que se encuentra actualmente en apuros, nuevas obras o motivos de inspiración.
+Queda a criterio del lector considerar este Libro del Cine \[_Kinobuch_] una broma entretenida o un esfuerzo serio por otorgarle al cine, que se encuentra actualmente en apuros, nuevas obras o motivos de inspiración.
 
-Nadie niega la justificación de películas que brindan una enseñanza, sin embargo, a veces se le cuestiona la posibilidad a la obra cinematográfica \[*Kinostück*\] propiamente dicha. Es por eso que cabe discutir al comienzo de un libro sobre obras cinematográficas la esencia de las mismas.
+Nadie niega la justificación de películas que brindan una enseñanza, sin embargo, a veces se le cuestiona la posibilidad a la obra cinematográfica \[_Kinostück_] propiamente dicha. Es por eso que cabe discutir al comienzo de un libro sobre obras cinematográficas la esencia de las mismas.
 
 Distíngase entre «drama cinematográfico» y «obra cinematográfica». El «drama cinematográfico» que pone en pantalla dramas teatrales o que dramatiza novelas debe extinguirse. Pues este es el error principal del cine: que comienza a despreciar su ser específico. El cine quiere devenir en teatro, sin reconocer que, en realidad, no tiene nada en común con el teatro. El cine sólo podrá mantenerse y desarrollarse si verdaderamente aspira a ser cine, o sea, si recuerda sus infinitas posibilidades y abandona sus pretensiones de emular un teatro.
 
@@ -38,7 +46,7 @@ Toda obra de teatro filmada brinda un extracto crudo que habrá que hacer compre
 
 Pero, se objeta, hay algo que el teatro y el cine tienen en común: el hombre, el actor. Sin embargo, ni siquiera el actor es común al teatro y al cine, porque todo cineasta confirmará que, por lo general, ningún actor de teatro es un buen actor de película y que si quiere llegar a serlo tendrá que aprender el oficio. La mímica del cine deberá ser otra que la del teatro: La del teatro está atada a la palabra hablada – la del cine deberá existir y quedar clara sin ella. Por eso deberá ser más contundente, pegadiza y violenta.
 
-Más parecida que a la obra de teatro, la obra cinematográfica podría ser asociada a la novela. Mientras que en la obra de teatro los personajes están sujetos al escenario, tanto en la novela como en la obra cinematográfica el espectador puede desplazarse junto al actor y ver cómo se ejecutan acciones en un movimiento constante sin estar sometido a limitaciones espaciales. Viaja de *Posemuckel*[\[2\]](#02) a América o asciende a la torre Eiffel. El público del cine es esencialmente un público lector de novelas. — Pero una novela llevada a la pantalla no brindará más que ilustraciones que acompañarán el relato: detalles del ambiente, explicaciones, episodios. Sin los rudimentarios carteles de texto explicativo, la acción de la novela (como la de la obra de teatro) nos sería incomprensible.
+Más parecida que a la obra de teatro, la obra cinematográfica podría ser asociada a la novela. Mientras que en la obra de teatro los personajes están sujetos al escenario, tanto en la novela como en la obra cinematográfica el espectador puede desplazarse junto al actor y ver cómo se ejecutan acciones en un movimiento constante sin estar sometido a limitaciones espaciales. Viaja de _Posemuckel_[\[2\]](#02) a América o asciende a la torre Eiffel. El público del cine es esencialmente un público lector de novelas. — Pero una novela llevada a la pantalla no brindará más que ilustraciones que acompañarán el relato: detalles del ambiente, explicaciones, episodios. Sin los rudimentarios carteles de texto explicativo, la acción de la novela (como la de la obra de teatro) nos sería incomprensible.
 
 El camino errado y la decadencia del cine comenzaron en el momento en que el cine olvidó su verdadera esencia, perdió su independencia y comenzó a llevar a la pantalla obras literarias existentes en vez de aprender a inventar obras propias (no obras de teatro) acordes con sus posibilidades.
 
@@ -58,7 +66,7 @@ El hombre de nuestros días que trabaja siempre en la misma rutina, cuando desca
 
 El hombre ve pasar todos los días a toda velocidad al rico en su auto; pero cómo se prepara el asalto a este auto, cómo unos muchachos infames tienden una soga que atraviesa la ruta, cómo un pequeño ingeniero valiente hace parar a último momento ese auto y se casa finalmente con la hija del rico, —eso solamente se ve en el cine. Cualquiera viaja en ferrocarril, pero no vivencia cómo ese tren se desplaza a altas velocidades por países desconocidos y exóticos, cómo de repente remonta vuelo por valles y montañas, o bien cómo un niño inocente que juega en las vías se salva por perseguir una mariposa. Nunca se ha visto, y por eso la gente estalla en risa, cuando se exhibe gente verdaderamente parada de cabeza, un automóvil que se incrusta en una pila de vajilla que cae estrepitosamente o cuando huye una suegra por los tejados. Por eso el hombre va al cine. También las almas resecas permiten gustosamente que hierva en ellas jugo dulce y salvaje.
 
-Y quizá deban resignarse los amigos serios del arte con el penoso reconocimiento de que el individuo que va al cine busca en él lo extraordinario, lo exagerado, más allá de lo exacto real busca lo grotesco, sobre todo aquello que se ha dado en llamar *Kitsch*. Uno debe acostumbrarse a la idea de que nunca podrá ser erradicado el Kitsch de la humanidad. Después de habernos esforzado durante decenios en alejarlo del teatro ahora renace en el cine. Debemos convencernos de que si no hubiera surgido el cine, el pueblo habría vuelto a encontrar el Kitsch expulsado de la escena teatral en otro lugar (de hecho, en la opereta) —así como otras manifestaciones del arte expulsadas del escenario encontraron su lugar en la *variété*. Incluso podrá ser ventajoso para un reflorecimiento del arte dramático serio que aquellos que antaño buscaban el Kitsch en el teatro ahora vayan al cine: la vuelta al mundo en 80 días, obras de transformación y dramas policiales ya nadie querrá verlos en el teatro sino sólo en el cine.
+Y quizá deban resignarse los amigos serios del arte con el penoso reconocimiento de que el individuo que va al cine busca en él lo extraordinario, lo exagerado, más allá de lo exacto real busca lo grotesco, sobre todo aquello que se ha dado en llamar _Kitsch_. Uno debe acostumbrarse a la idea de que nunca podrá ser erradicado el Kitsch de la humanidad. Después de habernos esforzado durante decenios en alejarlo del teatro ahora renace en el cine. Debemos convencernos de que si no hubiera surgido el cine, el pueblo habría vuelto a encontrar el Kitsch expulsado de la escena teatral en otro lugar (de hecho, en la opereta) —así como otras manifestaciones del arte expulsadas del escenario encontraron su lugar en la _variété_. Incluso podrá ser ventajoso para un reflorecimiento del arte dramático serio que aquellos que antaño buscaban el Kitsch en el teatro ahora vayan al cine: la vuelta al mundo en 80 días, obras de transformación y dramas policiales ya nadie querrá verlos en el teatro sino sólo en el cine.
 
 ![separador](/sites/default/files/inline-images/ddfa70c96a98f63f12cca83e58abdd3d.png)
 
@@ -104,19 +112,21 @@ Por eso, en realidad, da lo mismo si estas obras han de centellear alguna vez en
 
 ## Notas
 
-\[1\] *N. del T.:* Pinthus contrapone a partir de un juego de palabras en alemán estos dos tipos de personas: *Vordenkliche* (visionarios, guías de pensamiento, pre-juiciosos) y *Nachdenkliche* (personas reflexivas) a partir de las preposiciones temporales y prefijos antagónicos *vor* (que indica anterioridad) y *nach* (posterioridad); pero el término «*Vordenkliche*» es creación de él.
+[1] _N. del T.:_ Pinthus contrapone a partir de un juego de palabras en alemán estos dos tipos de personas: _Vordenkliche_ (visionarios, guías de pensamiento, pre-juiciosos) y _Nachdenkliche_ (personas reflexivas) a partir de las preposiciones temporales y prefijos antagónicos _vor_ (que indica anterioridad) y _nach_ (posterioridad); pero el término «_Vordenkliche_» es creación de él.
 
-\[2\] *N. del T.:* hoy Podmokle Wielkie, Polonia. Se nombra esta ciudad como lugar mínimo, poco conocido.
+[2] _N. del T.:_ hoy Podmokle Wielkie, Polonia. Se nombra esta ciudad como lugar mínimo, poco conocido.
 
-\[3\] *N. del T.:* el sustantivo *Bewegung* en alemán puede significar «movimiento» pero también «emoción».
+[3] _N. del T.:_ el sustantivo _Bewegung_ en alemán puede significar «movimiento» pero también «emoción».
 
 Traducción: Enrique Bein
 
 * * *
 
-Texto original publicado con el título «Das Kinobuch. Ernste Einleitung für Vor und Nachdenkliche». Ed. Kurt Pinthus. *Das Kinobuch.* Leipzig: Kurt Wolff Verlag, 1914.
+Texto original publicado con el título «Das Kinobuch. Ernste Einleitung für Vor und Nachdenkliche». Ed. Kurt Pinthus. _Das Kinobuch._ Leipzig: Kurt Wolff Verlag, 1914.
+
+<br>
 
 ## Referencia electrónica
 
-Pinthus, Kurt. «La obra cinematográfica. Introducción para “visionarios” y “reflexivos”». *Hyperborea. Revista de ensayo y creación* 4 (2021): 130-38. [https://www.hyperborea-labtis.org/es/paper/la-obra-cinematografica-introduccion-para-visionarios-y-reflexivos-241](/es/paper/la-obra-cinematografica-introduccion-para-visionarios-y-reflexivos-241)  
+Pinthus, Kurt. «La obra cinematográfica. Introducción para “visionarios” y “reflexivos”». _Hyperborea. Revista de ensayo y creación_ 4 (2021): 130-38. [https://www.hyperborea-labtis.org/es/paper/la-obra-cinematografica-introduccion-para-visionarios-y-reflexivos-241](/es/paper/la-obra-cinematografica-introduccion-para-visionarios-y-reflexivos-241)  
 DOI: [https://doi.org/10.5281/zenodo.5290831](https://doi.org/10.5281/zenodo.5290831)
