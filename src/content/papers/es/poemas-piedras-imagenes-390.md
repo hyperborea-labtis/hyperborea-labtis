@@ -59,4 +59,4 @@ DOI: [https://doi.org/10.5281/zenodo.17664604](https://doi.org/10.5281/zenodo.1
 
 * * *
 
-_John Ruskin. Rocks and torrent, Glenfinlas. 1853, acuarela sobre papel, det._
+_John Ruskin. Rocks and torrent,_ Glenfinlas. _1853, acuarela sobre papel, det._
