@@ -51,7 +51,7 @@ _The «Secret» of Art: Nature and Abstraction in Franz Werfel’s_ Secret of a 
 
 ## Abstract
 
-_Wassily Kandinsky and Paul Klee claimed that a work of art is not a reproduction of nature, it does not reproduce what is visible, but rather makes visible a secret vision or inner vision. Expressionist art arises this way from a_ secret vision. _Franz Werfel's_ Novelle\*,\* Secret of a Man, _situates this new dimension of art, which leaves the work between what we expect to see—nature represented and visible to our senses—and what is shown as a_ blind _space, in which we can only intuit the existence of_ something\*, of the\* figure\*.\*
+_Wassily Kandinsky and Paul Klee claimed that a work of art is not a reproduction of nature, it does not reproduce what is visible, but rather makes visible a secret vision or inner vision. Expressionist art arises this way from a_ secret vision. _Franz Werfel's_ Novelle, Secret of a Man, _situates this new dimension of art, which leaves the work between what we expect to see—nature represented and visible to our senses—and what is shown as a_ blind _space, in which we can only intuit the existence of_ something, _of the_ figure.
 
 ## Keywords
 
