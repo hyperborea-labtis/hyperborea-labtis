@@ -128,7 +128,7 @@ En cierta forma, este azul será también el de la pintura impresionista, no só
 
 Nos centraremos especialmente en la pintura de Cézanne y la admiración que Rainer Maria Rilke le profesaba, ya que encontramos aquí una modulación del azul, que variará no sólo el modo en que el mismo aparece sino también los principios constructivos de la composición poética y pictórica. Cézanne busca modular las formas a través del uso del color, de los planos de color. El azul tendrá la función de modular las sombras, dando a los otros colores sus vibraciones en la armonización de los mismos. Overath (110) cita, a través del libro _Die Kunst Cezzanes_ de Kurt Badt (1956), a Cézanne afirmando que es necesaria una cierta cantidad de azul en el cuadro. Y esto porque en la lógica del colorido del cuadro, el azul funcionaría como «elemento móvil», como _fluidum_ entre los colores. El azul le permite a Cézanne lograr una equiparación entre los elementos, una «objetividad», en el sentido en que el mundo de los objetos habla por sí mismo, más allá de la mirada subjetiva.
 
-<figure><img src="/sites/default/files/inline-images/poenitz-figura-2.jpg" alt="Cézanne"><figcaption>Mont Sainte-Victoire. Paul Cézanne. 1902-04. Óleo sobre tela. 73 x 91.9 cm. Philadelphia Museum of Art</figcaption></figure>
+<figure><img src="/sites/default/files/inline-images/poenitz-figura-2.jpg" alt="Cézanne"><figcaption>_Mont Sainte-Victoire_. Paul Cézanne. 1902-04. Óleo sobre tela. 73 x 91.9 cm. Philadelphia Museum of Art</figcaption></figure>
 
 Según Overath (109-111), la conformidad entre la poesía de Rilke y la pintura de Cézanne estaría en esta armonización técnica que deja olvidada la preferencia por el modelo real.
 
@@ -162,7 +162,7 @@ Cacciari hace referencia a otro cuadro en el que el azul también participa de l
 
 > Incluso a través de la articulación armónica del espacio, (…) el paisaje transfigura su timbre naturalista. La realidad que se abre, a través del telón de los cuatro árboles, ante los ojos del caminante, o de quien comienza a serlo, sobre el umbral de la separación, es el _Abendland_ espiritual. Los colores se suspenden entre el alba y el ocaso: el cielo tiene los colores del «crepúsculo de la mañana», del que habla Heidegger: «_Dämmerung_ es también el nacimiento». El azul se oscurece y tíñese de rosa. Al fondo aparecen las montañas azules, envueltas todavía en el rosáceo resplandor. Ocultos en lo oscuro, claman. La tierra invoca el globo rosa del sol. Son los colores del último verano, tan breve que apenas se recuerda. (145)
 
-<figure><img src="/sites/default/files/inline-images/poenitz-figura-3.jpg" alt="Schiele"><figcaption>Vier Bäume. Egon Schiele. 1917. Óleo sobre tela. 110 x 140, 5 cm. Österreichische Galerie Belvedere</figcaption></figure>
+<figure><img src="/sites/default/files/inline-images/poenitz-figura-3.jpg" alt="Schiele"><figcaption>_Vier Bäume_. Egon Schiele. 1917. Óleo sobre tela. 110 x 140, 5 cm. Österreichische Galerie Belvedere</figcaption></figure>
 
 En «_Dämmernde Stadt_», a diferencia del cuadro al que hace referencia Cacciari, los tonos del crepúsculo se hallan conviviendo en el caserío y en la superficie del agua, no se avista el horizonte sino una luz melancólica que ha sumido el paisaje en tonos grisáceos. En ninguno de estos paisajes aparecen figuras humanas, son ciudades y campiñas «impersonales». Esto nos recuerda una observación de Valtovina con respecto al uso de los sustantivos neutros al leer, entre los poemas trakleanos, versos de «_In ein altes Stammbuch_»:
 
