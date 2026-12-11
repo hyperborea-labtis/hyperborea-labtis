@@ -125,4 +125,4 @@ DOI: [https://doi.org/10.5281/zenodo.17664612](https://doi.org/10.5281/zenodo.17
 
 * * *
 
-Imagen superior: John Ruskin, *Rocks and torrent, Glenfinlas.* 1853.
+Imagen superior: John Ruskin, _Rocks and torrent, Glenfinlas._ 1853.
