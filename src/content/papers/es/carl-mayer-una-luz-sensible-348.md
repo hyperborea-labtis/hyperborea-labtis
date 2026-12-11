@@ -9,7 +9,7 @@ issueOrder: 8
 author: Rubén Guzmán
 email: ''
 affiliation: ''
-abstract: 'El artículo recorre la trayectoria del guionista austríaco Carl Mayer (1894-1944), figura clave del cine expresionista y del Kammerspielfilm alemán. Tras sus guiones para Das Kabinett des Dr. Caligari y Genuine, de Robert Wiene, y su colaboración con F. W. Murnau, se examina el Kammerspielfilm a partir del teatro de cámara de Max Reinhardt: un cine íntimo, centrado en la psicología de los personajes, del que Scherben, de Lupu Pick, que prescinde de los intertítulos, es un temprano exponente. Con apoyo en Lotte Eisner, Paul Rotha y Karl Freund, se destacan su escritura visual, el problema de expresar el tiempo en Sylvester y la liberación de la cámara en Der Letzte Mann. El texto aborda además Sunrise, su desacuerdo con Walther Ruttmann en Berlin, Die Sinfonie der Großstadt, el impacto del montaje soviético y del sonido, y su muerte en Londres en la pobreza y el olvido.'
+abstract: ''
 abstractSource: ''
 keywords:
   - Carl Mayer
@@ -43,12 +43,16 @@ lang: es
 
 * * *
 
-_Carl Mayer da a su película Sylvester el subtítulo «un juego de luces». Esta_  
+<div class="text-align-right">
+
+_Carl Mayer da a su película_ Sylvester _el subtítulo «un juego de luces». Esta_  
 _indicación no es ciertamente una simple alusión a la técnica que utiliza_  
 _transformaciones y movimientos de luz. Con ello ha querido expresar el claroscuro_  
 _que reina en el hombre, en su alma, ese ir y venir eterno de sombra y luz que afecta_  
 _las relaciones psíquicas._  
 _Lupu Pick, prefacio del guion_ Sylvester, _de Carl Mayer (1924)_
+
+</div>
 
 <figure><img src="/sites/default/files/inline-images/2_carl-mayerupscaled.jpg" alt="Retrato de Carl Mayer (fecha y autor desconocidos)"><figcaption>Retrato de Carl Mayer (fecha y autor desconocidos)</figcaption></figure>
 
@@ -110,7 +114,7 @@ Poco después, Mayer otorgó a la cámara, operada por Karl Freund, una libertad
 
 <figure><img src="/sites/default/files/inline-images/6_schloss-vogeloed-german-movie-poster-md.jpg" alt="Figura 3. Scherben [Añicos]. Dir. Lupu Pick, 1921"><figcaption>Figura 4. _Scherben_ [Añicos]. Dir. Lupu Pick, 1921</figcaption></figure>
 
-<figure><img src="/sites/default/files/inline-images/7_letzte_mann.jpeg" alt="Figura 5. Fotograma del filme Der Letzte Mann [El último hombre o La última carcajada]. Dir. Friedrich Wilhelm Murnau, 1924"><figcaption>Figura 5. Fotograma del filme Der Letzte Mann [El último hombre o La última carcajada]. Dir. Friedrich Wilhelm Murnau, 1924</figcaption></figure>
+<figure><img src="/sites/default/files/inline-images/7_letzte_mann.jpeg" alt="Figura 5. Fotograma del filme Der Letzte Mann [El último hombre o La última carcajada]. Dir. Friedrich Wilhelm Murnau, 1924"><figcaption>Figura 5. Fotograma del filme _Der Letzte Mann_ [_El último hombre_ o _La última carcajada_]. Dir. Friedrich Wilhelm Murnau, 1924</figcaption></figure>
 
 De acuerdo al propio Karl Freund, «Un guion de Carl Mayer era ya un film. La apariencia de un guion de Mayer era la de un poema dramático, una relación detallada de todos los planos y del ritmo que habían de seguir y que su imaginación había formado» (citado en Berriatúa vol. 1, 247).
 
@@ -144,7 +148,7 @@ Ya en Londres, Mayer entró en contacto con importantes figuras del cine documen
 
 En 1942, Mayer fue diagnosticado con cáncer y falleció dos años después, el 1 de julio de 1944, en medio de la pobreza y el olvido. Rotha organizó una colecta para financiar su tumba, la cual se encuentra en el cementerio Highgate East de Londres, frente a la tumba de William Friese- Greene.[\[10\]](#10) Al entierro asistieron únicamente el guionista Wilhelm Wolfgang, el editor Kraszna-Kraus, y el director y productor Emeric Pressburger.
 
-\--------------------------------------------------------------------------------------------------
+***
 
 ## Notas
 
