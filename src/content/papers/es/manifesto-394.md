@@ -34,4 +34,4 @@ DOI: [https://doi.org/10.5281/zenodo.17664592](https://doi.org/10.5281/zenodo.17
 
 * * *
 
-_Imagen: fotograma de_ Clouds, _dirigido por Fumiko Klyooka y Scott Hayens, 1985, película en 16 mm._
+_Imagen_: fotograma de _Clouds_, dirigido por Fumiko Klyooka y Scott Hayens, 1985, película en 16 mm.
