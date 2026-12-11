@@ -45,7 +45,7 @@ Representación de la mujer — _fin-de-siècle_ — literatura y fotografía
 
 ## Title
 
-_Focus and Blur at the_ Fin-de-Siècle\*: Representing Women between Villiers and Charcot\*
+_Focus and Blur at the_ Fin-de-Siècle: _Representing Women between Villiers and Charcot_
 
 ## Abstract
 
