@@ -256,4 +256,4 @@ DOI: [https://doi.org/10.5281/zenodo.17664366](https://doi.org/10.5281/zenodo.17
 
 * * *
 
-_Imagen superior: Pablo Picassso._ Frutero, partitura, botella y guitarra frente a una ventana\*. ca. 1920.\*
+_Imagen superior: Pablo Picassso._ Frutero, partitura, botella y guitarra frente a una ventana. _ca. 1920._
