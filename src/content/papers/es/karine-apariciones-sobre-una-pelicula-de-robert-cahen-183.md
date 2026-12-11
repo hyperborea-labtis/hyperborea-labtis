@@ -27,7 +27,7 @@ evaluatedDate: ''
 publishedDate: 2020-11-02
 heroImage: /sites/default/files/ct-paper/karine_fotograma_1.jpg
 heroAlt: ''
-pdf: ''
+pdf: /sites/default/files/Hyperborea_03_Nancy-Karine-apariciones.pdf
 aliases: []
 sourceUrl: https://hyperborea-labtis.org/es/paper/karine-apariciones-sobre-una-pelicula-de-robert-cahen-183
 draft: false
