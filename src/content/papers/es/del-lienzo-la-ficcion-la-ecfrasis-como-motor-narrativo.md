@@ -204,4 +204,4 @@ DOI: [https://doi.org/10.5281/zenodo.17664257](https://doi.org/10.5281/zenodo.17
 
 * * *
 
-_Imagen superior: Théodore Géricault._ La balsa de la Medusa\*. 1818–1819, det.\*
+_Imagen superior: Théodore Géricault._ La balsa de la Medusa. _1818–1819, det._
