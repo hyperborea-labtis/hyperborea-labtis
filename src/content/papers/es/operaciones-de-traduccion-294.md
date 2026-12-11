@@ -97,4 +97,4 @@ Espeche, Ximena. «Operaciones de traducción». _Hyperborea. Revista de ensayo 
 
 DOI: [https://doi.org/10.5281/zenodo.7429936](https://doi.org/10.5281/zenodo.7429936)
 
-_Imagen superior:  detalle de «Dialogue» (1793),_ Collection de Vinck. _Un siècle d'histoire de France par l'estampe,1770-1870_, vol. 31 (Archivos de la BNF)
+_Imagen superior:  detalle de «Dialogue» (1793),_ Collection de Vinck. _Un siècle d'histoire de France par l'estampe, 1770-1870_, vol. 31 (Archivos de la BNF)
