@@ -28,7 +28,8 @@ draft: false
 lang: es
 ---
 
-* * *
+
+***
 
 ## _I.-_ Para una historia del viento
 
@@ -100,8 +101,6 @@ dejar que el viento lo borre
 
 </div>
 
-<br>
-
 ## _II.- Manchas de humedad_
 
 Los matorrales rasguñan el envoltorio del paisaje
@@ -135,8 +134,6 @@ como si recién hubieran nacido
 ⧼⧽
 
 </div>
-
-<br>
 
 Metes tus manos en el abrigo
 
@@ -308,8 +305,6 @@ En ella dos niños corren frente al mar
 
 </div>
 
-<br>
-
 ## _III.-_ Semillas de cardo
 
 Sombras recortadas por la bruma
@@ -352,8 +347,6 @@ humo, poca lumbre y animales muertos
 
 </div>
 
-<br>
-
 La garúa moja las ramas torcidas
 
 no me sé los nombres de los árboles
@@ -380,8 +373,6 @@ mi vecino perdió la voluntad de seguir adelante
 
 </div>
 
-<br>
-
 Medio cubierta por una sábana
 
 me hablabas sobre la forma 
@@ -399,8 +390,6 @@ hasta que pase algo
 ⧼⧽
 
 </div>
-
-<br>
 
 El crepitar de mi aliento
 
@@ -430,9 +419,13 @@ como semillas de cardo, el viento nos esparce
 
 <figure><img src="/sites/default/files/inline-images/reyes_macaya-libro_0.png" alt="Libro_Manchas"><figcaption>Portada del libro _Manchas de humedad_ de Rodolfo Reyes Macaya (Santiago de Chile, 2019)</figcaption></figure>
 
+<div class="text-align-center">
+
 ⧽⧼⧽⧼
 
-* * *
+</div>
+
+***
 
 Selección de Francisca Toledo Candia, extraída de Rodolfo Reyes Macaya, _Manchas de humedad_. Santiago de Chile: Jámpster Libros, 2019.
 
