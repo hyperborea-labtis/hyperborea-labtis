@@ -1,44 +1,52 @@
 ---
-lang: "es"
-translationKey: "183"
-created: "2020-10-30T17:22:55.000Z"
-publishedDate: "2020-11-02"
-slug: "karine-apariciones-sobre-una-pelicula-de-robert-cahen-183"
-title: "Karine. apariciones. Sobre una película de Robert Cahen"
-section: "Kino LabTIS"
+title: Karine. apariciones. Sobre una película de Robert Cahen
+slug: karine-apariciones-sobre-una-pelicula-de-robert-cahen-183
+translationKey: '183'
+created: 2020-10-30T17:22:55.000Z
+section: Kino LabTIS
 issue: 3
 issueOrder: 9
-author: "Jean-Luc Nancy"
-abstract: "Traducción al español, a cargo de Mariano Sverdloff, del ensayo de Jean-Luc Nancy Karine. apparitions, sobre Karine, film de Robert Cahen de unos ocho minutos montado con fotografías antiguas de la infancia de una niña. Nancy piensa la imagen como aparición: no algo que se presenta ante un sujeto, sino una membrana compartida en la que imagen y mirada se engendran mutuamente. Recorre los elementos del film, como la escena animada que vuelve tres veces, en la que una amiga con grandes guantes ciega a Karine junto a una fuente con animales esculpidos, la mirada de una mujer sobre el bebé, el espejo, el ruido del proyector y las Escenas de niños de Schumann. Sostiene que el film, sin contar ninguna historia, muestra cómo Karine aparece y desaparece, y piensa la infancia, lo femenino y la presencia como formas de esa aparición siempre frágil."
-abstractSource: editorial
+author: Jean-Luc Nancy
+email: ''
+affiliation: ''
+abstract: ''
+abstractSource: ''
 keywords:
-  - "Jean-Luc Nancy"
-  - "Robert Cahen"
-  - "Karine. aparitions"
-  - "Ensayo"
-  - "Cine documental"
-  - "Crítica de arte"
-  - "textos e imágenes"
-  - "cine y memoria"
-  - "imagen-tiempo"
-  - "filiaciones"
-heroImage: "/sites/default/files/ct-paper/karine_fotograma_1.jpg"
+  - Jean-Luc Nancy
+  - Robert Cahen
+  - Karine. aparitions
+  - Ensayo
+  - Cine documental
+  - Crítica de arte
+  - textos e imágenes
+  - cine y memoria
+  - imagen-tiempo
+  - filiaciones
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: 2020-11-02
+heroImage: /sites/default/files/ct-paper/karine_fotograma_1.jpg
+heroAlt: ''
+pdf: ''
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/karine-apariciones-sobre-una-pelicula-de-robert-cahen-183
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/karine-apariciones-sobre-una-pelicula-de-robert-cahen-183"
+lang: es
 ---
+
 * * *
 
 ## 1.-
 
-Robert Cahen nos hace ver una aparición. La nombra *Karine*. Es un nombre de persona real, es el título de una obra. Esta obra es un film: *Karine*. «Film» es la película, la piel delgada, la membrana. Es una piel visible y que ve: una piel es una superficie de intercambio, de pasaje, una superficie compartida. Una extensión ofrecida al límite entre dos regiones, que expone la una a la otra. Aquí nuestros ojos, allá las imágenes. Las unas se les aparecen a los otros.
+Robert Cahen nos hace ver una aparición. La nombra _Karine_. Es un nombre de persona real, es el título de una obra. Esta obra es un film: _Karine_. «Film» es la película, la piel delgada, la membrana. Es una piel visible y que ve: una piel es una superficie de intercambio, de pasaje, una superficie compartida. Una extensión ofrecida al límite entre dos regiones, que expone la una a la otra. Aquí nuestros ojos, allá las imágenes. Las unas se les aparecen a los otros.
 
 Una imagen aparece: es la acción que le es propia y su ser. No se le aparece «a» un espectador, ni «delante» de él. Apareciendo suscita una mirada; la hace venir como mirada, excita y configura la membrana visual, que ve, que permite ver. La imagen viene a la mirada y la mirada a la imagen. Cada una por la otra y en la otra.
 
-Todas las imágenes aparecen, es decir que forman ese medio de intercambio, de contacto y de trayecto que se llama «mirada». No se trata de ningún modo de sujeto y objeto, no se trata de perspectiva ni de punto de vista: tampoco de algo visible y de una visión que existirían desde antes por separado y se encontrarían en una correlación, si no de otra forma de dispositivo y que por lo demás es menos un dispositivo que un acto, una acción, es decir un ser. El *film* o como se podría decir, la *pantalla*, la *imagen*, la *visión*, la *vista*: todas estas palabras se convierten en sinónimos de una significación intrínsecamente mezclada e indecisa, en la cual lo que está en juego es salir y entrar al mismo tiempo, pasar sin atravesar el espesor impalpable de lo que un antiguo denominaría lo *diáfano*, eso en lo cual, a partir de lo cual y por lo cual algo que está aparece, algo que está se muestra, algo que está se ofrece para ser visto y algo que está se da, de manera absoluta, para ser visto en el sentido de que sin eso no habría visión.
+Todas las imágenes aparecen, es decir que forman ese medio de intercambio, de contacto y de trayecto que se llama «mirada». No se trata de ningún modo de sujeto y objeto, no se trata de perspectiva ni de punto de vista: tampoco de algo visible y de una visión que existirían desde antes por separado y se encontrarían en una correlación, si no de otra forma de dispositivo y que por lo demás es menos un dispositivo que un acto, una acción, es decir un ser. El _film_ o como se podría decir, la _pantalla_, la _imagen_, la _visión_, la _vista_: todas estas palabras se convierten en sinónimos de una significación intrínsecamente mezclada e indecisa, en la cual lo que está en juego es salir y entrar al mismo tiempo, pasar sin atravesar el espesor impalpable de lo que un antiguo denominaría lo _diáfano_, eso en lo cual, a partir de lo cual y por lo cual algo que está aparece, algo que está se muestra, algo que está se ofrece para ser visto y algo que está se da, de manera absoluta, para ser visto en el sentido de que sin eso no habría visión.
 
-Allí donde la palabra *vista* se desdobla sin poder sin embargo despegar las dos caras de una misma membrana, abriendo una sobre la otra, o abriendo el barrido y la codificación de las tramas luminosas sobre sí mismos.
+Allí donde la palabra _vista_ se desdobla sin poder sin embargo despegar las dos caras de una misma membrana, abriendo una sobre la otra, o abriendo el barrido y la codificación de las tramas luminosas sobre sí mismos.
 
-Allí donde la palabra y la cosa *rostro* se desdoblan en rostro visto y rostro que ve, sin que uno pueda ser aislado del otro. El espectador y la imagen no son dos entidades heterogéneas: se engendran, se proyectan el uno en el otro. Aparecen el uno al otro y el uno por el otro. Desaparecen de la misma forma.
+Allí donde la palabra y la cosa _rostro_ se desdoblan en rostro visto y rostro que ve, sin que uno pueda ser aislado del otro. El espectador y la imagen no son dos entidades heterogéneas: se engendran, se proyectan el uno en el otro. Aparecen el uno al otro y el uno por el otro. Desaparecen de la misma forma.
 
 «Aparecer» no supone salir de un espacio previamente separado, retirado y cerrado. Del mismo modo «ver aparecer» no consiste en situar un ojo delante de una fuente que produce imágenes. Aparecer es una modificación o modulación del ser, el cual siempre es o hace relación, apertura y partición, reenvío, contacto, contagio, frotamiento.
 
@@ -46,19 +54,19 @@ Allí donde la palabra y la cosa *rostro* se desdoblan en rostro visto y rostro 
 
 De una forma o de otra se trata de una comparecencia y de una compenetración. Lo que se llama la «imagen» quiere penetrar y ser penetrada, quiere darse, quiere derramarse, y que se den a ella. Pero, digámoslo otra vez, ni el sujeto imaginado y el sujeto que mira –y hay que agregar, ni el sujeto que mira (aquél que se supone hace, crea las imágenes) preexisten a la imagen. Cada sujeto, cada imagen aparecen compareciendo en un mismo movimiento, en una misma moción, en una misma emoción.
 
-Digamos una misma *magia*. Nada de esotérico ni de oculto: la magia de la imagen es una magia absolutamente clara. Consiste en el juego de potencias por las cuales sucede que no hay solamente percepciones con *órganos* y sus funciones, sino que hay en ellas y más allá de ellas, tomándolas de forma oblicua, lo que debemos llamar sentido, en un *sentido* que ninguna significación agota.
+Digamos una misma _magia_. Nada de esotérico ni de oculto: la magia de la imagen es una magia absolutamente clara. Consiste en el juego de potencias por las cuales sucede que no hay solamente percepciones con _órganos_ y sus funciones, sino que hay en ellas y más allá de ellas, tomándolas de forma oblicua, lo que debemos llamar sentido, en un _sentido_ que ninguna significación agota.
 
 La magia del sentido, restringiéndonos aquí al registro visual, se da cuando el aparecer muestra lo inagotable de lo visible y de la visión. Menos sin duda lo «invisible» como muchas veces se acostumbró a decir, con el riesgo más o menos cierto de caer en las trampas de lo misterioso e incluso de lo místico, que una superabundancia, una infinidad de lo visible en la visión.
 
-De ese modo una imagen poderosa, una imagen cautivadora o bien emocionante es una imagen en la cual la visión se invita a entrar. A penetrar, no ciertamente para pasar detrás, pues no hay «un mundo que está atrás», sino para entrar en el aparecer mismo. Se podría decir: en su «cómo está hecho», en cómo aparece este aparecer, y en el modo en que comparecemos en él, a él y con él. Pero este «cómo» no es una cuestión de fabricación. Todos los parámetros técnicos de la fabricación tienen una importancia considerable, ni hace falta decirlo, dado que solo un agenciamiento técnico consumado, delicado, minucioso permite obtener tal *imagen* y ninguna otra (su luminosidad, su grano, su tono, su duración, su lugar, la sonoridad con la que está ligada, etc.). Pero la meticulosidad y la habilidad técnicas –aquí como en cualquier otra técnica o arte que tiene su fin en sí mismo– existen solamente a partir de otra cosa: de esa cosa otra por excelencia que se llama también, precisamente, el *arte*. Entendida así, esta palabra designa la habilidad de una mano que toma posesión de otras manos, de los ojos y de toda una maquinaria humana (no siempre un solo hombre) en vistas de un designio que solo se revela cuando se penetra en él.
+De ese modo una imagen poderosa, una imagen cautivadora o bien emocionante es una imagen en la cual la visión se invita a entrar. A penetrar, no ciertamente para pasar detrás, pues no hay «un mundo que está atrás», sino para entrar en el aparecer mismo. Se podría decir: en su «cómo está hecho», en cómo aparece este aparecer, y en el modo en que comparecemos en él, a él y con él. Pero este «cómo» no es una cuestión de fabricación. Todos los parámetros técnicos de la fabricación tienen una importancia considerable, ni hace falta decirlo, dado que solo un agenciamiento técnico consumado, delicado, minucioso permite obtener tal _imagen_ y ninguna otra (su luminosidad, su grano, su tono, su duración, su lugar, la sonoridad con la que está ligada, etc.). Pero la meticulosidad y la habilidad técnicas –aquí como en cualquier otra técnica o arte que tiene su fin en sí mismo– existen solamente a partir de otra cosa: de esa cosa otra por excelencia que se llama también, precisamente, el _arte_. Entendida así, esta palabra designa la habilidad de una mano que toma posesión de otras manos, de los ojos y de toda una maquinaria humana (no siempre un solo hombre) en vistas de un designio que solo se revela cuando se penetra en él.
 
 ¿Qué puede querer decir «penetrar en el designio» de una obra –en particular de una obra visual, visiva, visionaria, donde visión y rostro están unidos? La obra misma lo ignora y su designio se reconoce en lo que aflora en todas partes sin declararse en ninguna de ellas.
 
 ## 3.-
 
-*Karine*: un nombre –notemos, un nombre que no deja de tener asonancia con *Cahen*. Karine/Cahen, quizá hay que escuchar ese campanilleo o ese golpe repetido, femenino/masculino, como el ruido seco regular, chasquido al fin de un raspado, que sirve para la cadencia de la sucesión de imágenes, ruido de una cabeza de tocadiscos girando en el vacío sobre el surco apretado de un antiguo 78 rpm.
+_Karine_: un nombre –notemos, un nombre que no deja de tener asonancia con _Cahen_. Karine/Cahen, quizá hay que escuchar ese campanilleo o ese golpe repetido, femenino/masculino, como el ruido seco regular, chasquido al fin de un raspado, que sirve para la cadencia de la sucesión de imágenes, ruido de una cabeza de tocadiscos girando en el vacío sobre el surco apretado de un antiguo 78 rpm.
 
-Escuchar este ruido y algunos otros –la mecánica del viejo proyector cuya metralla explota al inicio, con la escena animada cuyas imágenes saltan, película mal enganchada, o notas de piano (Schumann, *Escenas de niños*) y diversas resonancias o resplandores menos identificados. Sus intensidades varían, se difuminan y luego vuelven, siempre deslizándose hacia la imagen, siempre pegados a la textura polvorienta o granulosa de las fotos, siempre como un conjunto ya antiguo, salido de una gaveta o de un baúl.
+Escuchar este ruido y algunos otros –la mecánica del viejo proyector cuya metralla explota al inicio, con la escena animada cuyas imágenes saltan, película mal enganchada, o notas de piano (Schumann, _Escenas de niños_) y diversas resonancias o resplandores menos identificados. Sus intensidades varían, se difuminan y luego vuelven, siempre deslizándose hacia la imagen, siempre pegados a la textura polvorienta o granulosa de las fotos, siempre como un conjunto ya antiguo, salido de una gaveta o de un baúl.
 
 Escuchar las imágenes, escuchar la imagen de las imágenes que es el film –el desenrollado, la progresión, la secuencia. Con sus ruidos, sus sonidos, sus evocaciones de palabras –las bocas, a veces, o las miradas que, como se dice, «hablan», aunque la palabra nunca se indique y ni siquiera se sugiera. Escuchar, sin hablar en su lugar. Ir hacia la palabra, entrar en ella y tratar de escucharla sin hacerla hablar demasiado.
 
@@ -74,7 +82,7 @@ Es el inicio, escena animada, imagen sacudida, un trozo de film que volverá tre
 
 Un animal salta, una especie de unicornio, un gran guante sobre los ojos de quien que nos mira y a quien miramos. Es a nosotros a los que primero ciega. ¿Primero? Para hacernos ver mejor.
 
-De pronto, ver mejor tiene que surgir de no-ver. No miren. ¿Qué hacer entonces? La escena está cortada. Título de encabezamiento: KARINE. Y luego: *Un film de Robert Cahen*. ¿Una persona de Robert Kahen? ¿una creación? ¿una hija? La hija film aparece. O el film-hija. Filmija, entonces una aparición.
+De pronto, ver mejor tiene que surgir de no-ver. No miren. ¿Qué hacer entonces? La escena está cortada. Título de encabezamiento: KARINE. Y luego: _Un film de Robert Cahen_. ¿Una persona de Robert Kahen? ¿una creación? ¿una hija? La hija film aparece. O el film-hija. Filmija, entonces una aparición.
 
 Luego un bebé, acostado, boca entreabierta, ojos cerrados. Un plano más alejado que muestra una parte del rostro de la mujer que tiene al bebé y que lo mira. Y a nosotros nos convidan a mirar esa mirada.
 
@@ -82,7 +90,7 @@ Luego un bebé, acostado, boca entreabierta, ojos cerrados. Un plano más alejad
 
 Como si se escuchara una frase: se mira a Karine. O bien: Karine es mirada. Y será mirada por muchos. Y todo el tiempo por nosotros. Ella mirará también, a los otros y a nosotros. De principio a fin se trata de la mirada, de ver y de ser visto. De ser vista y de ser una vista. De estar en vista. Hasta tal punto que, sin duda, terminaremos por preguntarnos obedeciendo a qué visión –apuntando a qué mira, designio– este film ha sido montado y mostrado.
 
-Nos lo preguntaremos mucho tiempo después del final. La respuesta sin embargo, está: *Karine*. Un título no puede no decir todo. Un título es siempre un dice-todo. Sabemos todo y, sobre todo, que todo podría decirse. Todo podría ser escuchado desde el silencio ya instalado por el ruido del proyector y por el título del encabezado.
+Nos lo preguntaremos mucho tiempo después del final. La respuesta sin embargo, está: _Karine_. Un título no puede no decir todo. Un título es siempre un dice-todo. Sabemos todo y, sobre todo, que todo podría decirse. Todo podría ser escuchado desde el silencio ya instalado por el ruido del proyector y por el título del encabezado.
 
 Se podría escuchar otra frase. Algo así como «desembalo mis fotos». O bien: «Les voy a mostrar el álbum de Karine.» Desembalaje, recuerdos, evocaciones. A nosotros eso nada nos recuerda pero nos recuerda todo: bebés fotografiados, miradas enternecidas, esperadas, atentas en la espera.
 
@@ -122,7 +130,7 @@ Este film que lleva el nombre de Karine muestra cómo Karine aparece y desaparec
 
 Sería una cosa totalmente distinta que las apariciones de lo que no cesa de desaparecer: ella, Karine.
 
-Su nombre, finalmente, apenas se pronuncia. Nadie dice «es ella», nadie le pregunta «¿cómo te llamás?» *Karine* bien puede ser el verdadero nombre de la pequeña niña: sería un oxímoron, porque tendría el valor de un nombre anónimo. O bien el de un nombre genérico: *carina*, la querida, la cara niña. En italiano este epíteto se usa a menudo para los niños muy pequeños: ¡tan bonito! ¡tan linda!
+Su nombre, finalmente, apenas se pronuncia. Nadie dice «es ella», nadie le pregunta «¿cómo te llamás?» _Karine_ bien puede ser el verdadero nombre de la pequeña niña: sería un oxímoron, porque tendría el valor de un nombre anónimo. O bien el de un nombre genérico: _carina_, la querida, la cara niña. En italiano este epíteto se usa a menudo para los niños muy pequeños: ¡tan bonito! ¡tan linda!
 
 Lo querido no es esta niña sino la infancia. Lo querido es el mundo distinto, preservado, juguetón e inocente de la infancia. Nos apuramos a saludar y celebrar a ese mundo. Y su aparición es por definición fugaz, dado que la infancia va a desaparecer por el hecho mismo de que es infancia.
 
@@ -158,7 +166,7 @@ Karine –el film, la niña, la presencia– está feliz, despreocupada o poco p
 
 ## 10.-
 
-Mostrar siempre tiene un fondo monstruoso. El monstruo es un signo prodigioso. Como las dos bestias fabulosas que señalan la escena de la ceguera. Signos inquietantes, obsesiones de un peligro cuyo asalto sería inminente. *Monstrum* es signo prodigioso. El prodigio es bueno o malo –¿cómo saberlo? ¿la vista vaga para reír o para llorar?
+Mostrar siempre tiene un fondo monstruoso. El monstruo es un signo prodigioso. Como las dos bestias fabulosas que señalan la escena de la ceguera. Signos inquietantes, obsesiones de un peligro cuyo asalto sería inminente. _Monstrum_ es signo prodigioso. El prodigio es bueno o malo –¿cómo saberlo? ¿la vista vaga para reír o para llorar?
 
 Eso que sobre todo muestra Karine y que la muestra casi tanto como su mirada: boca abierta esperando el seno, boca besada por la boca de una madre, boca sorprendida –fundida-encadenada sobre ella misma, sorpresa renovada, boca fundida encadenada aún a la de una madre o a la de alguna otra, boca súbitamente de muchacha, prontamente de mujer, carnosa entre los bucles, reservada, risueña, enfurruñada, indecisa, labios bien arqueados sobre los dientecitos separados, juguetona, pensadora, tentadora, amorosa, graciosa, grácil. Devuelve el eco de sus ojos, o bien son ellos los que la reflejan.
 
@@ -166,9 +174,11 @@ Habla en silencio a nuestros ojos, a nuestras orejas y a nuestras bocas. No son 
 
 * * *
 
-La versión original en francés de este texto se publicó con el título *Karine. apparitions* en *Les Carnets* de Yellow Now (Crisnée, 2019) [http://www.yellownow.be/index.php](http://www.yellownow.be/index.php)
+La versión original en francés de este texto se publicó con el título _Karine. apparitions_ en _Les Carnets_ de Yellow Now (Crisnée, 2019) [http://www.yellownow.be/index.php](http://www.yellownow.be/index.php)
 
 Agradecemos a Guy Jungblut el permiso para su traducción y publicación, que no hubiese sido posible sin la amable disposición del autor Jean-Luc Nancy y de Robert Cahen.
+
+<br>
 
 Traducción: Mariano Sverdloff
 
@@ -176,4 +186,4 @@ Traducción: Mariano Sverdloff
 
 ## Referencia electrónica
 
-Nancy, Jean-Luc. «*Karine*. apariciones. Sobre una película de Robert Cahen». *Hyperborea. Revista de ensayo y creación* 3 (2021): 156-165. [https://www.hyperborea-labtis.org/es/paper/karine-apariciones-sobre-una-pelicula-de-robert-cahen-183](/es/paper/karine-apariciones-sobre-una-pelicula-de-robert-cahen-183)
+Nancy, Jean-Luc. «_Karine_. apariciones. Sobre una película de Robert Cahen». _Hyperborea. Revista de ensayo y creación_ 3 (2021): 156-165. [https://www.hyperborea-labtis.org/es/paper/karine-apariciones-sobre-una-pelicula-de-robert-cahen-183](/es/paper/karine-apariciones-sobre-una-pelicula-de-robert-cahen-183)
