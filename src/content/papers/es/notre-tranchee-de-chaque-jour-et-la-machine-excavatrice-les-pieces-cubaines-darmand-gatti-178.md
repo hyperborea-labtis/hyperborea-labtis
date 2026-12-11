@@ -165,7 +165,7 @@ _La Machine excavatrice_ appartient à un ensemble de quatre pièces intitulé _
 -   \_\_\_.  «La Vie imaginaire de l’éboueur Auguste G.» _Œuvres théâtrales_, T. 1. Lagrasse: Verdier , 1991.
 -   \_\_\_. «Notre tranchée de chaque jour. Les petits combats quotidiens font aussi les révolutions». _Œuvres théâtrales_, T. 1. Lagrasse: Verdier , 1991.
 -   Gozlan, Gérard et Jean-Louis Pays. _Gatti aujourd'hui. Théatre_. Paris : Seuil, 1970.
--   Guevara, Ernesto. _Révolution dans la révolution?_. Trad. France Binard et Fanchita Gonzalez Batlle. Paris: Maspero, 1968.
+-   Guevara, Ernesto. _Révolution dans la révolution?._ Trad. France Binard et Fanchita Gonzalez Batlle. Paris: Maspero, 1968.
 -   Lyotard, François. Paris: Minuit, 1979.
 
 ## Filmographie
