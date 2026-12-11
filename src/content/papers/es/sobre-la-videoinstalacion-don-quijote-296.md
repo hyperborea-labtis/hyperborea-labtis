@@ -9,8 +9,8 @@ issueOrder: 18
 author: Mariana Mussetta
 email: ''
 affiliation: Universidad Nacional de Villa María, Andrés Belfanti, Universidad Nacional de Villa María, Universidad Provincial de Córdoba
-abstract: 'La reseña de Mariana Mussetta y Andrés Belfanti se ocupa de la videoinstalación Don Quijote: Tristes figuras, de Mieke Bal, presentada por primera vez en América Latina en Villa María, Córdoba, en el marco del Congreso de ASAECA. En sintonía con la obra, el texto se organiza como un laberinto de hipervínculos que propone recorridos de lectura no lineales y combina fragmentos del texto curatorial, notas y citas. Se destacan la polifonía, el multilingüismo y el uso productivo del anacronismo en la poética citacional de Bal, así como la referencia a «Pierre Menard, autor del Quijote» de Borges para pensar la relación de la obra con su original. Desde la experiencia de la curaduría, la reseña reflexiona además sobre el carácter situado de esa práctica, el papel del público en la construcción de la narrativa y la figura de Sancha.'
-abstractSource: editorial
+abstract: ''
+abstractSource: ''
 keywords:
   - Mieke Bal
   - ut pictura poesis
@@ -34,11 +34,8 @@ draft: false
 lang: es
 ---
 
-## Videoinstalación Don Quijote: Tristes figuras, de Mieke Bal
 
-© Ebba Sund [1]
-
-* * *
+***
 
 Advertencia: Escribimos este texto, no como una sucesión de párrafos, sino como un laberinto de hipervínculos que no siempre llevan a alguna parte. En sintonía con la obra que reseñamos, proponemos un [espacio polifónico](#04) en el que pueden elegirse recorridos de lecturas no lineales.
 
@@ -107,7 +104,7 @@ Gente en el rincón opuesto [\[3\]](#03) del mundo que interactúa con pantallas
 
 <a id="06"></a><a id="18"></a><a id="43"></a>Pactar con la máscara: [Docente universitario](#44) integra equipo de investigación, ansioso por el resquicio que da lugar al caos creativo, el juego con los símbolos. Nota mental: Recordar que se llama curaduría.
 
-<a id="16"></a><a id="24"></a>Si bien la curaduría propuso un espacio [caótico](#45) para que el público decidiera la construcción de una narrativa a través de su recorrido, fue imposible, por las condiciones materiales, no darle alguna preeminencia a tal o cual escena. En ese proceso, emergió la figura de 'Sancha', escudera de _la_ ficción, pero, sobre todo, la que empatiza y consuela al triste caballero. La que salva al [Quijote de la ficción que lo devora, devolviéndole el gesto.](#46)
+<a id="16"></a><a id="24"></a>Si bien la curaduría propuso un espacio [caótico](#45) para que el público decidiera la construcción de una narrativa a través de su recorrido, fue imposible, por las condiciones materiales, no darle alguna preeminencia a tal o cual escena. En ese proceso, emergió la figura de  «Sancha», escudera de _la_ ficción, pero, sobre todo, la que empatiza y consuela al triste caballero. La que salva al [Quijote de la ficción que lo devora, devolviéndole el gesto.](#46)
 
 <a id="08"></a><a id="44"></a>Del texto curatorial: Dice Slavoj Zizek que en la fantasía postideológica, funcionamos mediante la ilusión de una distancia irónica entre _saber_ y _hacer_. Una [ficción](#47) que opera por sí misma, sostenida a través de los objetos, que creen por nosotros. [Actores, guionistas y técnicos aparecen delante de cámara y muestran esta ficción](#48) última que sostiene al personaje principal, [desentonado y anacrónico](#49). ¿Qué hay detrás?, ¿más ficción?
 
