@@ -61,15 +61,11 @@ _Theater_ — _laboratory_ — _interdiscipline_
 _Nunca tapes la herida que rezuma belleza._  
 Jan Fabre
 
-![plaza ladeuze](/sites/default/files/inline-images/vanmuylem-1_0.jpg)
-
-Plaza Ladeuze, Lovaina, Bélgica
+<figure><img src="/sites/default/files/inline-images/vanmuylem-1_0.jpg" alt="plaza ladeuze"><figcaption>Plaza Ladeuze, Lovaina, Bélgica</figcaption></figure>
 
 En la plaza Ladeuze, en Lovaina, Bélgica, se encuentra una escultura peculiar: un alfiler inmenso, de unos 23 metros de alto, en cuya punta observamos un escarabajo gigante de caparazón tornasolado. La obra es del teatrista y artista plástico belga Jan Fabre (Amberes, 1958). Tanto en su producción teatral como en las obras plásticas abundan los insectos. El expuesto en la plaza es un escarabajo tailandés coprófago, es decir, un elemento activo en los procesos biológicos de descomposición de la materia al alimentarse de cadáveres y excrementos para convertirlos en nueva vida. La metamorfosis y el ciclo de la vida y la muerte son elementos recurrentes en su obra, plasmados en figuras como la oruga, crisálida, mariposa, la mantis religiosa (que, a lo largo de su vida cambia siete veces el exoesqueleto). Propone anular la concepción de linealidad de la historia, ofreciendo como alternativa una circularidad de la _bios_ que interrumpe, e intercepta los discursos. La inversión y el trabajo de los opuestos, a la manera del barroco, es otro elemento frecuente en su producción plástica y teatral. En el caso de los insectos, los expone como imagen invertida del cuerpo humano: si el esqueleto del ser humano está dentro del cuerpo, el insecto posee un exoesqueleto que protege sus órganos blandos, como una armadura medieval, otra figura que retoma en sus obras y que ha encarnado él mismo en puestas y performances, como _Virgin Warrior_, con Marina Abramovic (2003).[\[1\]](#01)
 
-![Virgin/Warrior](/sites/default/files/inline-images/vanmuylem-2_0.jpg)
-
-_Virgin/Warrior_
+<figure><img src="/sites/default/files/inline-images/vanmuylem-2_0.jpg" alt="Virgin/Warrior"><figcaption>_Virgin/Warrior_</figcaption></figure>
 
 Fabre expone su propio cuerpo en escena, y también lo recrea en mármol, bronce, yeso, papel maché, como marionetas de sí mismo. Es parte de su hacer artístico el (re)crear y ficcionalizar su propia vida, y lo hace mediante varios relatos mitologizantes. Comienza su genealogía con el parentesco que dice tener con Jan-Henry Fabre (1823-1915), un francés cuasi homónimo, el padre de la entomología quien, como dice el investigador (y su amigo) Stefan Hertmans, «según el mito tenazmente mantenido por el artista, pertenecía a su familia» (2014), del cual «habría heredado libros y cientos de cajas con miles de escarabajos» (Van den Dries 208) lo cual le habría abierto la puerta al universo de los insectos. Fabre sostiene también, por ejemplo, haber tenido un hermano gemelo que ha muerto y que, entonces, cuando se representa a sí mismo representa también al hermano y _alter ego_ (Bousset 15), generando una tensión entre vida y muerte, ser y apariencia, presencia y ausencia. Tematiza la transición con el escarabajo y la mariposa, las figuras representadas son él y el hermano, vida y muerte, el cuerpo del _performer_ y la obra de arte, coexisten el demiurgo y la marioneta y así, Fabre está siempre adentro y fuera de la escena. También afirma que «vive de prestado»: «Como estuve muchas veces en coma, siento que estoy viviendo en una suerte de estado _post-mortem_ de mi vida, en una suerte de tiempo congelado. Para mí la muerte es algo muy cercano» (Soto 10).
 
@@ -116,9 +112,7 @@ El «campo de lo real» instala otra coexistencia de opuestos y redimensiona lo 
           una pluma  
           sobre el otro plato. (42)
 
-![El emperador de la pérdida](/sites/default/files/inline-images/vanmuylem-3_1.jpg)
-
-_El emperador de la pérdida_
+<figure><img src="/sites/default/files/inline-images/vanmuylem-3_1.jpg" alt="El emperador de la pérdida"><figcaption>_El emperador de la pérdida_</figcaption></figure>
 
 El trabajo con lo real es llevado a la escena, en presencia carnal. El emperador asume muchas voces: la de la tradición teatral; la de la tradición flamenca; las múltiples voces de los habitantes de la ciudad hoy; las voces de artistas de la música _pop_, también aparecen en la obra citas de Andy Warhol, Joseph Beuys, los artistas callejeros: el emperador es un «viejo artista de feria», «mago poeta», que «ha conocido la gloria», pero que es a la vez «siempre un debutante»: un _amateur_ viejo, un payaso de circo decadente.
 
@@ -156,18 +150,31 @@ El corazón ha sido extraído del cuerpo, está fuera de sí, y el entomólogo i
 
 La segunda obra de la trilogía, _El rey del plagio_, presenta el laboratorio de un científico: una gran mesa en el centro sosteniendo enormes recipientes de vidrio con cerebros conservados en formol, y un espejo con aumento. Vemos en lo alto un artefacto redondo que emite una luz roja semejante a una cámara de seguridad enorme, o tal vez sea un ojo gigante del Gran Hermano de Orwell. «¡Ah! Un ojo mecánico» (Fabre 62). La obra comienza con una voz en _off_. No hay nadie en escena.
 
-          Es tan típico de los simios habladores  
-          organizar un encuentro en un teatro.  
-          Perfecto  
-          es la casa  
-          donde los simios habladores  
-          celebran su calidad de simios  
-          y es aquí, donde el arte dramático se siente como en casa,  
-          que debo probar  
-          que estoy listo para la escena  
-          (…)  
-          Sube al escenario y aparece,  
-          pero ten cuidado de no desaparecer. (Fabre, _El rey del plagio_ 61-63)
+Es tan típico de los simios habladores
+
+organizar un encuentro en un teatro.
+
+Perfecto
+
+es la casa
+
+donde los simios habladores
+
+celebran su calidad de simios
+
+y es aquí, donde el arte dramático se siente como en casa,
+
+que debo probar
+
+que estoy listo para la escena
+
+(…)
+
+Sube al escenario y aparece,
+
+pero ten cuidado de no desaparecer.
+
+(Fabre, El rey del plagio 61–63)
 
 Luego se hace presente el actor, vestido de cirujano. Más tarde dirá que es un ángel –¿el de la obra anterior?– que aquí se someterá a una nueva transformación, y se metamorfoseará haciendo realidad «su deseo más grande»: convertirse en el «simio hablador» que somos el público y, a su vez, quienes él observa hace siglos desde su estado inmortal de ángel. En ese proceso también encarnará numerosas voces, antes de perder finalmente las alas y hacerse (de) un cerebro: él mismo se fabrica un cerebro, conseguirá las habilidades del ser humano «del mismo modo en que las ganó el _homo sapiens_, gradualmente, _con el esfuerzo propio_» (plagiando al otro).
 
@@ -197,9 +204,7 @@ A lo largo del monólogo el ángel intentará demostrarle a un tribunal que est�
 
 En esta obra el teatro también es laboratorio, espacio de experimentación donde, por un lado, tanto el actor como los espectadores alternan entre observadores y observados. Y, por el otro lado, sucede el proceso de metamorfosis y materialización. Si en _El emperador de la pérdida_ el eje estaba puesto en el abandono del cuerpo, en la disolución de la materia, el ángel etéreo en _El rey del plagio_ se materializa en el cuerpo del simio charlatán/ser humano. La palabra se materializa en las piedras y en el cuerpo del actor en escena y le permiten al protagonista la reflexión acerca de la actividad del artista y de la convivencia en una comunidad (artística, social, política). Una de esas materializaciones expuestas en la escena es la creación de un cerebro, órgano del cual aparentemente (también) carecen los ángeles, como el sexo. El emperador se obsesiona con el corazón, el rey centra toda su energía creadora en el plagio para hacerse un cerebro tomando para ello partes de otros cerebros, de ancestros electivos citando y plagiando circunvoluciones ajenas.
 
-![El rey del plagio](/sites/default/files/inline-images/vanmuylem-4_0.jpg)
-
-_El rey del plagio_
+<figure><img src="/sites/default/files/inline-images/vanmuylem-4_0.jpg" alt="El rey del plagio"><figcaption>El rey del plagio</figcaption></figure>
 
 El juego se materializa, además, en las piedras que carga en los bolsillos y tiene en los frascos de formol. La palabra _piedra/piedras_ en alemán (_Stein/Steine_), es muy similar a _steen/stenen_, en neerlandés, la lengua en que se representa la obra, y el actor, que parece un aprendiz del juego con el lenguaje, se ejercita en esa pronunciación de lo extraño y similar a la vez, en su proyecto de crear materia gris a partir de cuatro piedras irregulares. En la palabra alemana piedra y en los nombres de los personajes resuena el _steen_ neerlandés, es un término familiar y extraño, las piedras remiten a la forma del cerebro y esas cuatro piedras concretas, a tres figuras históricas y un personaje del siglo XX. Literalmente se materializa, lúdicamente, por el absurdo y el facilismo del juego con el que lo expone, a la ciencia, la filosofía, el arte y la inteligencia artificial: Albert Ein*stein*, Ludwig Wittgen*stein*, Gertrude _Stein_, el Dr. Franken*stein*. Y el cerebro será ensamblado como el experimento de este último, el único personaje ficticio, el «Prometeo moderno», igualando aquí al artista, filósofo, científico y del que retoma los gestos el rey del plagio, en una creación actual que reflexiona acerca de la tarea del artista contemporáneo, con conceptos como plagio, intertextualidad, pastiche, _collage_.
 
@@ -240,9 +245,7 @@ Podemos decir entonces que se «materializan» la tradición y el mundo de las i
 
 En la tercera parte de la trilogía, _El servidor de la belleza_, el protagonista adopta la figura del marionetista, pequeño demiurgo que maneja los hilos y da vida a sus muñecos y es, a su vez, marioneta del autor de la obra, presentado, por su parte, como marioneta. El «servidor» está vestido de mayordomo. Una figura doblemente invisibilizada, el marionetista-mayordomo, en un escenario oscuro, despojado de casi toda escenografía. En el centro, una minúscula mesita oficia de escenario de títeres. En las indicaciones del texto se lee: «lugar: un escenario», «tiempo: durante una función». No se representa, sino que se presenta la acción en la escena. En su monólogo, el servidor de la belleza se dirige al público como comentador. Explica lo que hará, comenta lo que hace, relata lo que hizo. Quiere homenajear a su jefe, el _patron_, a quien «fue a servir nada menos que a Francia a la edad de diez años». El servidor dice que quiere rendir homenaje a su patrón/patrono, «la belleza», y que para ello ha escrito una obra creado sus propias marionetas. Toda la trilogía tiene una fuerte impronta del teatro de marionetas belga, de una larga tradición e importante presencia en la cultura popular en dicho país.[\[9\]](#09)Las referencias a este espectáculo nos posibilitan establecer relaciones estéticas y filosóficas con la tradición flamenca de un arte callejero, muchos recursos propios de este teatro popular son recuperados por Fabre en sus obras.
 
-![El servidor de la belleza](/sites/default/files/inline-images/vanmuylem-5_0.jpg)
-
-_El servidor de la belleza_
+<figure><img src="/sites/default/files/inline-images/vanmuylem-5_0.jpg" alt="El servidor de la belleza"><figcaption>El servidor de la belleza</figcaption></figure>
 
 Los muñecos en esta obra son recreaciones de las clásicas figuras del teatro de títeres, y portan un extrañamiento siniestro. Las marionetas de los pequeños actos con los que el protagonista interrumpe su monólogo son Jean Potage –la variante francesa del Polichinela, emparentado con el Hanswurst y el Eulenspiegel/Uilenspiegel– idéntico al actor. El mismo rostro y la misma vestimenta hacen de la marioneta un perfecto doble o _alter ego_ del protagonista que, a su vez, resulta ser el _alter ego_ del dramaturgo y director. Otro personaje es María, la virgen «una paradoja francesa» como dice Potage: «una virgen con un hijito, nunca vi nada semejante» (13). Marion –diminutivo francés de María– es prostituta: «una clásica comediante francesa» (13). Aparece otra clásica figura de las marionetas: el mono, y Pierlala, o la muerte: un pícaro que se hace pasar por muerto para no ir al ejército, y luego sale de su tumba e interpela a los que se hacían llamar sus amigos. Es un bufón y figura de la muerte (la gran igualadora) a la vez, con muchas similitudes con el Uilenspiegel. La triple _mise en abyme_ es completada con la presencia del «autor» dentro de la obra: Jan Fabre aparece representado por otra marioneta y en persona en el margen de la escena, fumando, es decir, subrayando la corporalidad, lo vital.
 
@@ -340,7 +343,7 @@ La figura deviene insecto y deviene imperceptible, cumple el deseo de ser invisi
 
 [8] Véase, por ejemplo, _Los cuadernos azul y marrón_. Madrid: Tecnos, 1976. pág. 44 y ss.
 
-[9] Para mayor información respecto de la tradición del teatro de marionetas en Bélgica, véase: AA.VV. _Encyclopédie Mondiale des Arts de la Marionette_. Editorial L’Entretemps 2009. En el sitio web de la Unión Internationale de la Marionette, véase la entrada sobre Bélgica y los demás artículos de Jacques Ancion, que incluyen asimismo numerosa bibliografía ampliatoria: [https://wepa.unima.org/es/belgica/](https://wepa.unima.org/es/belgica/).
+[9] Para mayor información respecto de la tradición del teatro de marionetas en Bélgica, véase: AA.VV. \_Encyclopédie Mondiale des Arts de la Marionette\_. Editorial L’Entretemps 2009. En el sitio web de la Unión Internationale de la Marionette, véase la entrada sobre Bélgica y los demás artículos de Jacques Ancion, que incluyen asimismo numerosa bibliografía ampliatoria: [https://wepa.unima.org/es/belgica/](https://wepa.unima.org/es/belgica/).
 
 [10] Todas las traducciones de _El servidor de la belleza (De dienaar van de schoonheid)_, inédita en castellano, son propias.
 
