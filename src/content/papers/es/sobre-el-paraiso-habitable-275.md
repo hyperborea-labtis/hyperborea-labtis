@@ -36,11 +36,7 @@ draft: false
 lang: es
 ---
 
-## 
-
 ***
-
-## Sobre el paraíso habitable Reflexiones sobre la belleza y el arte de los jardines
 
 Partamos de una constatación: en el arte de los jardines contemporáneos, como en otros ámbitos artísticos, desde la pintura hasta la literatura, la idea de belleza parece un poco obsoleta, insustancial, incluso molesta.
 
