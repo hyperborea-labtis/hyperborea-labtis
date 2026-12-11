@@ -119,10 +119,10 @@ pero acaso no.
 
 ## Referencia electrónica
 
-Petrecca, Laura. «Poemas.» *Hyperborea. Revista de ensayo y creación,* no. 8, 2025, pp. 118–24.  
+Petrecca, Laura. «Poemas.» _Hyperborea. Revista de ensayo y creación,_ no. 8, 2025, pp. 118–24.  
 URL: [https://www.hyperborea-labtis.org/es/paper/poemas-391](/es/paper/poemas-391)   
 DOI: [https://doi.org/10.5281/zenodo.17664612](https://doi.org/10.5281/zenodo.17664612)
 
 * * *
 
-Imagen superior: John Ruskin, _Rocks and torrent, Glenfinlas._ 1853.
+_Imagen superior: John Ruskin,_ Rocks and torrent, Glenfinlas*. 1853.*
