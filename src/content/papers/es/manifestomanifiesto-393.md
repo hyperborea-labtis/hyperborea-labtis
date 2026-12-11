@@ -40,14 +40,10 @@ lang: es
 
 **MANIFIESTO OBLIGATORIO**
 
-**.**
-
 **Ceci n'est pas le cinéma.**  
 
 **C’est une pipe.**
 **Et la pipe est un autobus.**
-
-.
 
 El silencio sepulcral, esa característica ausencia del M. O. S., se acabó. R. I. P. Rip.
 «Toda escritura es mierda de cerdo.»
@@ -112,8 +108,6 @@ La consecuencia de: a ) un texto donde escribimos y a la vez somos escritos, b) 
 </div>
 
 <figure><img src="/sites/default/files/inline-images/speed_2.png" alt="speed2" title="Fotografía: Scott Haynes"><figcaption>Fotografía: Scott Haynes</figcaption></figure>
-
-                                                                                                    
 
 <div class="text-align-center">
 
