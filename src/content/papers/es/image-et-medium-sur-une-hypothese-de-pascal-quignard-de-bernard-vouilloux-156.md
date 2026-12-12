@@ -21,7 +21,7 @@ keywords:
 receivedDate: ''
 evaluatedDate: ''
 publishedDate: ''
-heroImage: /sites/default/files/ct-paper/resenia_lenina.jpg
+heroImage: /sites/default/files/Vouilloux_new.webp
 heroAlt: ''
 pdf: /sites/default/files/ct-paper/hyperborea_02-lenina-image_medium_b.vouilloux.pdf
 aliases: []
