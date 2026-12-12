@@ -186,7 +186,7 @@ Con todo, es posible que el legado del expresionismo, aquel movimiento revolucio
 
 [6] Este tema resultaba atractivo al pueblo alemán de la época, que buscaba los orígenes de su raza en el Lejano Oriente.
 
-[7] Extraído de \_Der Kinematograph\_. 911 (1924), disponible en [https://archive.org/details/kinematograph-1924-09/page/n3/mode/2up](https://archive.org/details/kinematograph-1924-09/page/n3/mode/2up); _Der Kinematograph_ fue la primera revista alemana dedicada a la crítica cinematográfica. Entre 1920 y 1935 desempeñó un papel destacado durante los últimos períodos de Wilhelmine y Weimar y sigue siendo una fuente clave para los historiadores del cine en la actualidad.
+[7] Extraído de _Der Kinematograph_. 911 (1924), disponible en [https://archive.org/details/kinematograph-1924-09/page/n3/mode/2up](https://archive.org/details/kinematograph-1924-09/page/n3/mode/2up); _Der Kinematograph_ fue la primera revista alemana dedicada a la crítica cinematográfica. Entre 1920 y 1935 desempeñó un papel destacado durante los últimos períodos de Wilhelmine y Weimar y sigue siendo una fuente clave para los historiadores del cine en la actualidad.
 
 ## Bibliografía
 
