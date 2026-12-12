@@ -62,6 +62,6 @@ Los faros funcionan enfocando un haz de luz en un espejo con forma de parábola,
 
 Cagnolo, Virginia. «Ensoñaciones de la luz: _Pharus II. Paisajes y ficciones fotográficas_ de Matilde Marín.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 203–207.
 
-URL: [https://hyperborea-labtis.org/es/paper/ensonaciones-de-la-luz ](https://hyperborea-labtis.org/es/paper/ensonaciones-de-la-luz)
+URL: [https://hyperborea-labtis.org/es/paper/ensonaciones-de-la-luz ](/es/paper/ensonaciones-de-la-luz)
 
 DOI: [ https://doi.org/10.5281/zenodo.23889806](https://doi.org/10.5281/zenodo.23889806)
