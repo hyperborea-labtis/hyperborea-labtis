@@ -43,7 +43,13 @@ mis manos resbalaron contra el nácar
 el grito hizo eco en la gente que miraba  
 buscaban a un niño que se había perdido.
 
-![star](/sites/default/files/inline-images/petrecca_star.png)
+<br>
+
+<div class="text-align-center">
+
+✴︎
+
+</div>
 
 <br>
 
@@ -67,7 +73,11 @@ yo tengo tanta afición a buscar un lugar entre las piedras.
 
 Un pez, dice, y yo me alejo.
 
-![star](/sites/default/files/inline-images/petrecca_star.png)
+<div class="text-align-center">
+
+✴︎
+
+</div>
 
 <br>
 
@@ -94,7 +104,13 @@ que nadie va a poder recordar
 y luego esa tela se cierre  
 sin dejar una cicatriz.
 
-![star](/sites/default/files/inline-images/petrecca_star.png)
+<br>
+
+<div class="text-align-center">
+
+✴︎
+
+</div>
 
 <br>
 
@@ -109,11 +125,21 @@ algo debo haber aprendido
 o dominado  
 pero acaso no.
 
-![star](/sites/default/files/inline-images/petrecca_star.png)
+<div class="text-align-center">
+
+✴︎
+
+</div>
+
+<br>
 
 ![bio](/sites/default/files/inline-images/petrecca-bio2.png)
 
-![star](/sites/default/files/inline-images/petrecca_star.png)
+<div class="text-align-center">
+
+✴︎
+
+</div>
 
 * * *
 
@@ -125,4 +151,4 @@ DOI: [https://doi.org/10.5281/zenodo.17664612](https://doi.org/10.5281/zenodo.17
 
 * * *
 
-_Imagen superior: John Ruskin,_ Rocks and torrent, Glenfinlas*. 1853.*
+_Imagen superior: John Ruskin,_ Rocks and torrent, Glenfinlas. 1853.
