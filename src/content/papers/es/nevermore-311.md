@@ -207,7 +207,7 @@ Agradecemos la muy generosa cesión de los derechos para hacer posible esta trad
 
 ## Referencia electrónica
 
-Wajsbrot, Cécile. «_Nevermore._ [Interludio y capítulo IV].» \_Hyperborea. Revista de ensayo y creación\_, no. 6, 2023, pp. 162-172. [https://www.hyperborea-labtis.org/es/paper/nevermore-311](/es/paper/nevermore-311)  
+Wajsbrot, Cécile. «_Nevermore._ [Interludio y capítulo IV].» _Hyperborea. Revista de ensayo y creación_, no. 6, 2023, pp. 162-172. [https://www.hyperborea-labtis.org/es/paper/nevermore-311](/es/paper/nevermore-311)  
 DOI: [https://doi.org/10.5281/zenodo.8401046](https://doi.org/10.5281/zenodo.8401046)
 
 <br>
