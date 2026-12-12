@@ -85,8 +85,15 @@ export function isSafeUrl(value, { image = false } = {}) {
   return false;
 }
 
+/**
+ * A bare `&` (a caption written as «Padovanino & estampa» in the CMS) is invalid HTML and fails the HTML
+ * validation; an ampersand that already starts an entity (&amp; &nbsp; &#233; &#xE9;) is kept as it is.
+ * @param {string} text
+ */
+const encodeAmpersands = (text) => text.replace(/&(?!(?:#\d{1,7}|#[xX][0-9a-fA-F]{1,6}|[a-zA-Z][a-zA-Z0-9]{1,31});)/g, "&amp;");
+
 /** @param {string} v */
-const escAttr = (v) => v.replace(/"/g, "&quot;").replace(/</g, "&lt;");
+const escAttr = (v) => encodeAmpersands(v).replace(/"/g, "&quot;").replace(/</g, "&lt;");
 
 /**
  * @param {string} tag
@@ -114,7 +121,7 @@ const ATTR_RE = /([^\s"'<>/=]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>`]+)))
 const BLOCK_RE = new RegExp(`<(${DROP_RE})\\b(?:"[^"]*"|'[^']*'|[^'">])*>[\\s\\S]*?<\\/\\1\\s*>`, "gi");
 
 /** @param {string} text */
-const escText = (text) => text.replace(/</g, "&lt;");
+const escText = (text) => encodeAmpersands(text).replace(/</g, "&lt;");
 
 /**
  * Sanitize a fragment of raw HTML: only allow-listed tags and attributes survive,
@@ -171,7 +178,9 @@ export function sanitizeHtml(input) {
     }
     out += `<${tag}${attrs.map(([n, v]) => (v === null ? ` ${n}` : ` ${n}="${escAttr(v)}"`)).join("")}>`;
   }
-  return out + escText(html.slice(last));
+  // Spaces left at the end of a line (the CMS writes `<div class="text-align-right"> `) are invalid for the
+  // HTML validation and invisible to editors; a space that ends the fragment itself is kept (it separates words).
+  return (out + escText(html.slice(last))).replace(/[ \t]+(?=\r?\n)/g, "");
 }
 
 /**
@@ -182,6 +191,9 @@ const walk = (node, fn) => {
   fn(node);
   if (node.children) for (const c of node.children) walk(c, fn);
 };
+
+/** Elements whose HTML children are blocks, not inline text. */
+const BLOCK_PARENTS = new Set(["blockquote", "div", "li", "section", "figure", "td", "th"]);
 
 const OPEN_DROP_RE = new RegExp(`^<(${DROP_RE})\\b(?:"[^"]*"|'[^']*'|[^'">])*>$`, "i");
 
@@ -208,7 +220,11 @@ export const sanitize = {
             ctx.removeNode(n);
             continue;
           }
-          const clean = sanitizeHtml(n.value);
+          // A block of HTML (a child of the root or of a block element) ends its own line: spaces left after it
+          // are never content. Inline HTML inside a paragraph keeps its last space (it separates two words).
+          const blockLevel = parent.type === "root" || BLOCK_PARENTS.has(parent.tagName);
+          const sanitized = sanitizeHtml(n.value);
+          const clean = blockLevel ? sanitized.replace(/[ \t]+$/, "") : sanitized;
           if (clean === "") ctx.removeNode(n);
           else if (clean !== n.value) ctx.replaceNode(n, { type: "raw", value: clean });
         } else if (n.type === "element") {

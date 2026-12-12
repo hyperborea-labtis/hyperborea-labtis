@@ -90,7 +90,7 @@ El sitio es un Worker (`wrangler.jsonc`): sirve `dist/` como archivos estáticos
 
 ### Contacto (`/es/contact`)
 
-La página de contacto muestra una dirección de correo, no un formulario: `JOURNAL.contactEmail` en `src/data/journal.ts` (hoy `admin@microagencia.com`; se cambia ahí y en los textos de la declaración de accesibilidad, que la nombran). Es lo más simple y no necesita ninguna configuración.
+La página de contacto muestra una dirección de correo, no un formulario: `JOURNAL.contactEmail` en `src/data/journal.ts` (hoy `hyperborea@hyperborea-labtis.org`; se cambia ahí y en los textos de la declaración de accesibilidad, que la nombran). Es lo más simple y no necesita ninguna configuración.
 
 **El formulario quedó guardado, desconectado.** `worker/index.ts` (con sus tests) sigue en el repositorio: envía el correo con Cloudflare Email Service, lo protege con Turnstile, un límite de 5 envíos por minuto por IP, verificación de `Origin`, tope de 16 KB y honeypot, y nada de lo que escribe quien visita controla el destinatario. Ninguna página lo llama. Para volver a usarlo habría que: (1) recuperar el formulario de `src/pages/[lang]/contact.astro` desde el historial de git (versión anterior al cambio «contacto por correo»); (2) permitir `https://challenges.cloudflare.com` otra vez en `script-src`, `connect-src` y `frame-src` en `astro.config.mjs`; (3) habilitar un dominio para envío (`npx wrangler email sending enable <dominio>`, debe estar en Cloudflare); (4) crear el widget de Turnstile y poner la clave del sitio en la variable de compilación `PUBLIC_TURNSTILE_SITEKEY`; (5) crear los secretos del Worker `CONTACT_TO`, `CONTACT_FROM` y `TURNSTILE_SECRET`. Los tipos del Worker se generan con `npm run types`.
 
