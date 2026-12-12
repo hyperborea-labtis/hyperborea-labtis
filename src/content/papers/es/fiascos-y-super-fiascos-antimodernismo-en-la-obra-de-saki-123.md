@@ -1,35 +1,41 @@
 ---
-lang: "es"
-translationKey: "123"
-created: "2019-11-02T11:50:00.000Z"
-receivedDate: "2019-04-26"
-evaluatedDate: "2019-07-28"
-publishedDate: "2019-10-31"
-slug: "fiascos-y-super-fiascos-antimodernismo-en-la-obra-de-saki-123"
-title: "«Fiascos y Super-fiascos»: antimodernismo en la obra de Saki"
-section: "Mare Sugenum"
+title: '«Fiascos y Super-fiascos»: antimodernismo en la obra de Saki'
+slug: fiascos-y-super-fiascos-antimodernismo-en-la-obra-de-saki-123
+translationKey: '123'
+created: 2019-11-02T11:50:00.000Z
+section: Mare Sugenum
 issue: 2
 issueOrder: 3
-author: "Juan Facundo Araujo"
-affiliation: "Facultad de Filosofía y Letras, Universidad de Buenos Aires"
+author: Juan Facundo Araujo
+email: ''
+affiliation: Facultad de Filosofía y Letras / Universidad de Buenos Aires
+abstract: ''
+abstractSource: ''
 keywords:
-  - "literatura y pintura"
-  - "siglo XX"
-  - "Saki"
-  - "Antimodernismo"
-  - "Bloomsbury"
-  - "Fauvismo"
-  - "Vanguardia"
-  - "Colonialismo"
-  - "Max Nordau"
-  - "Grafton Gallery"
-  - "Crítica de arte"
-  - "Roger Fry"
-heroImage: "/sites/default/files/ct-paper/ba20b062-2e90-4da0-be14-97cf9fea481e.jpeg"
-pdf: "/sites/default/files/ct-paper/hyperborea_02-araujo-saki-antimodernista_1.pdf"
+  - literatura y pintura
+  - siglo XX
+  - Saki
+  - Antimodernismo
+  - Bloomsbury
+  - Fauvismo
+  - Vanguardia
+  - Colonialismo
+  - Max Nordau
+  - Grafton Gallery
+  - Crítica de arte
+  - Roger Fry
+receivedDate: 2019-04-26
+evaluatedDate: 2019-07-28
+publishedDate: 2019-10-31
+heroImage: /sites/default/files/ct-paper/ba20b062-2e90-4da0-be14-97cf9fea481e.jpeg
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_02-araujo-saki-antimodernista_1.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/fiascos-y-super-fiascos-antimodernismo-en-la-obra-de-saki-123
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/fiascos-y-super-fiascos-antimodernismo-en-la-obra-de-saki-123"
+lang: es
 ---
+
 ## Resumen
 
 El escritor británico, Hector H. Munro (alias Saki), puede considerarse un antimodernista. En este trabajo analizaremos, por un lado, su desprecio al círculo intelectual de Bloomsbury constituido por Roger Fry, Vanessa Bell y Virginia Woolf. Por otro lado, Saki satiriza en su cuento, «On Approval» (1914), la estética emparentada con el movimiento Fauvista. El mundo del arte se posiciona —según este escritor— como un elemento civilizatorio; en consecuencia, intolerable. Las vanguardias modernistas se sospechan como fiasco según los parámetros reaccionarios con lo que Saki juzga el nuevo mundo del arte de principios de siglo XX.
