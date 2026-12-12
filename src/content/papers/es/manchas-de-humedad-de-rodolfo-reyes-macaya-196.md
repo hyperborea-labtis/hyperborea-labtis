@@ -28,10 +28,11 @@ draft: false
 lang: es
 ---
 
-
 ***
 
 ## _I.-_ Para una historia del viento
+
+<br>
 
 Ella hizo una manda hace veinte inviernos
 
