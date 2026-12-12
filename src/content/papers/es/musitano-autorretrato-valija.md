@@ -162,6 +162,6 @@ Queda una última cuestión que hace a cómo ingresan estas obras al mercado y a
 
 Musitano, Adriana. «Marcello Mercado, del [auto]retrato valija al paisaje ficcional.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 218-234.
 
-URL:  [https://hyperborea-labtis.org/es/paper/musitano-autorretrato-valija](https://hyperborea-labtis.org/es/paper/musitano-autorretrato-valija)
+URL:  [https://hyperborea-labtis.org/es/paper/musitano-autorretrato-valija](/es/paper/musitano-autorretrato-valija)
 
 DOI: [https://doi.org/10.5281/zenodo.24703247](https://doi.org/10.5281/zenodo.24703247)
