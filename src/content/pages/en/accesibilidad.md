@@ -28,7 +28,7 @@ The goal is to meet the [Web Content Accessibility Guidelines (WCAG) 2.2](https:
 
 ## How to tell us about a barrier
 
-If something cannot be read or used, write to us at [admin@microagencia.com](mailto:admin@microagencia.com). Please give the address of the page, describe the problem you found and, if you wish, the assistive technology you use. We will reply as soon as possible and, if the content cannot be fixed right away, offer you an alternative.
+If something cannot be read or used, write to us at [hyperborea@hyperborea-labtis.org](mailto:hyperborea@hyperborea-labtis.org). Please give the address of the page, describe the problem you found and, if you wish, the assistive technology you use. We will reply as soon as possible and, if the content cannot be fixed right away, offer you an alternative.
 
 ## Date and review
 
