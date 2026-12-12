@@ -48,6 +48,6 @@ Premat, Julio. _Borges_. Presses Universitaires de Vincennes, 2018.
 
 Pastoriza, Malena. «El paisaje en Borges. Notas a la traducción de un ensayo de Jean-Philippe Barnabé.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 187–189.
 
-URL: [https://hyperborea-labtis.org/es/paper/pastoriza-notas-traduccion-barnabe](https://hyperborea-labtis.org/es/paper/pastoriza-notas-traduccion-barnabe)
+URL: [https://hyperborea-labtis.org/es/paper/pastoriza-notas-traduccion-barnabe](/es/paper/pastoriza-notas-traduccion-barnabe)
 
 DOI: [https://doi.org/10.5281/zenodo.23889651](https://doi.org/10.5281/zenodo.23889651)
