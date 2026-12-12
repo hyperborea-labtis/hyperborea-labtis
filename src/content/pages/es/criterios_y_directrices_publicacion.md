@@ -158,4 +158,24 @@ v ) Las publicaciones que resultan de la evaluación por pares ciegos quedarán 
 
 ## Política de detección de plagio
 
-_Hyperborea. Revista de ensayo y creación_ procura asegurar ciertos aspectos éticos asociados con la producción y creación de obras del conocimiento, el arte y la cultura en el ámbito de las humanidades. En consecuencia, a sugerencia del comité editor y de los evaluadores externos puede implementar herramientas digitales aptas para examinar documentos en castellano, inglés y francés, como Turnitin.com©, Plag.es©, PlagScan©, PaperRaterde©, a fines de detectar el plagio y al autoplagio, así como la falsificación y la manipulación de datos, la publicación múltiple o redundante, en sus variantes posibles de fraude intelectual. De comprobarse esto último en un trabajo, en una obra, su autor/a será notificado/a de inmediato, a la par que cancelada la publicación de su colaboración.
+#### Ética editorial e integridad intelectual
+
+_Hyperborea. Revista de ensayo y creación_ procura resguardar los principios universales y éticos que conciernen a la producción y circulación del conocimiento en el ámbito de las humanidades y de la creación artística y literaria. En función de lo anterior, prioriza la originalidad de las contribuciones, la fidelidad a las fuentes, el reconocimiento de la autoría intelectual, y la publicación con modalidad abierta y gratuita.
+
+Por iniciativa del comité editor o a instancias de los evaluadores externos, la revista podrá recurrir a herramientas digitales para detectar casos de plagio, autoplagio, falsificación o manipulación de fuentes documentales, citas, referencias bibliográficas e imágenes, así como de publicación redundante y otras formas de fraude intelectual. Los resultados que arrojen tales procedimientos serán serán objeto de examen crítico de parte de dicho comité y evaluadores para arribar a pruebas concluyentes de tales prácticas.
+
+#### Uso de inteligencia artificial
+
+La revista, en principio, distingue dos usos de herramientas de inteligencia artificial (IA): como auxiliares de la investigación, la escritura y la edición, y otro, que supone sustituir el ejercicio del pensamiento crítico y de la imaginación, inherente al trabajo intelectual y creativo.
+
+Es admisible recurrir a dichas herramientas en instancias de carácter instrumental en la medida que los avances y los resultados de los procesos de investigación y creación sean objeto de revisión y elaboración por parte de quienes las utilizan. No es admisible recurrir a las mismas para delegar en ellas la formulación de hipótesis, el desarrollo de argumentaciones, el análisis y la interpretación de obras, la escritura de textos o la generación de imágenes que se pretenda dar a conocer como contribuciones originales de propia autoría.
+
+Cuando el uso de tales tecnologías exceda las tareas convencionales de corrección ortográfica, gramatical y tipográfica deberá dejarse constancia de ello, indicando con qué herramientas, con qué fines y en qué medida se las ha utilizado. También deberá dejarse constancia del uso de IA en la generación y transformación de imágenes y registros audiovisuales en la medida que ese uso sea constitutivo de los resultados difundidos.
+
+En todos los casos, quienes suscriben las contribuciones son responsables de su contenido, de la veracidad de la información y de las implicaciones éticas y jurídicas de su publicación. A la vez, las opiniones, interpretaciones y juicios expresados en las contribuciones publicadas son asimismo responsabilidad de quienes las suscriben y no reflejan necesariamente la posición editorial de _Hyperborea. Revista de ensayo y creación._
+
+#### Confidencialidad y evaluación
+
+El comité editor y los evaluadores externos se comprometen a preservar la confidencialidad de las contribuciones inéditas, absteniéndose de introducirlas en plataformas de IA que no garanticen la protección de dichos materiales. Tanto la elaboración de los dictámenes como las decisiones editoriales son tareas que no cabe en ningún caso delegar en sistemas automatizados.
+
+Ante indicios fundados de transgresión de estos principios, el comité editor solicitará tanto a colaboradores como a evaluadores las aclaraciones pertinentes y, de comprobarse alguna irregularidad, adoptará las medidas que correspondan según su naturaleza y gravedad.
