@@ -173,7 +173,7 @@ De esta manera, Zech elabora un juego rítmico sobre el que se tienden las redes
 *   Sontag, Susan. _Sobre la fotografía._ Trad. Carlos Gardini y Aurelio Major. Barcelona: Edhasa, 1981.
 *   Spitta, Arnold. _Paul Zech im südamerikanischen Exil 1933-1946._ Berlin: Colloquium Verlag, 1978.
 *   Vietta, Silvio. «Expressionismus». _Literaturlexikon. Autoren und Werke deutscher Sprache._ Tomo 13. Ed. Walther Killy. Gütersloh und München: Bertelsmann, 1992. 281-284.
-*   von der Broek, Claire. «How the panther stole the poem: the search for alterity in Rilke’s Dingedichte». **Monatshefte** 105. 2 (2013): 225-246.
+*   von der Broek, Claire. «How the panther stole the poem: the search for alterity in Rilke’s Dingedichte». _Monatshefte_ 105. 2 (2013): 225-246.
 *   Zech, Paul. _Yo soy una vez Yo y una vez Tú. Antología poética._ Trad. Héctor Piccoli. Rosario: Serapis, 2010.
 * * *
 
