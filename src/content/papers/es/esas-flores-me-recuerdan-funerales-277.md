@@ -291,7 +291,7 @@ Al compararlo con el diálogo original, en el film se comprueba que Puig realiz�
 Además pone en boca de Crawford una línea que en realidad dice su amiga Ida. Entre los pre-textos prerredaccionales de la novela hay un dactiloscrito en el que Puig ensaya este epígrafe en inglés y un manuscrito donde lo hace en español. [\[35\]](#35) En la versión en inglés los interlocutores se identifican como «Mildred» (nombre del personaje de Crawford) y «Daughter»:
 
 <figure><img src="/sites/default/files/inline-images/villagarcia-figura4.jpg" alt="Villagarcia-Figura4"><figcaption>Figura 4. (TBAA, ID puig.NTbaa.N.C.13.0179R) </figcaption></figure>
- 
+
 Si bien está bastante cerca del original, no es exactamente igual. La información se sintetiza (se deja de lado una mención del ama de llaves), Puig quita y agrega adjetivos para tensar el drama. La última réplica (atribuida a Mildred) «_Alligators have the right idea_» aparece circulada con lápiz y en la parte superior de la hoja Puig escribe, también circulado con lápiz: «Los cocodrilos tienen razón».
 
 La versión que aparece en el manuscrito en castellano es casi idéntica a la publicada con leves modificaciones. Dice «No te imaginas lo que _es_ ser madre» en lugar de «lo que _significa_ ser madre», por ejemplo, y la última réplica está correctamente atribuida a la amiga, que en la versión édita desaparece:
@@ -890,7 +890,7 @@ La apertura del Archivo Puig significó un nuevo acceso a su producción literar
 
 [3] Todos los reportajes citados en el artículo fueron conservados por Puig en su archivo. La mayoría de ellos fueron compilados por Julia Romero en _Puig por Puig_ y se usa ese volumen como referencia. Los que no fueron compilados llevan como referente el nombre del entrevistador y la publicación en la que fueron editados.
 
-[4] Al respecto, se recomienda la lectura de Daniel Balderston. «"Sexualidad y revolución": en torno a las notas de _El beso de la mujer araña_». _El beso de la mujer araña: Edición crítica._ ALLCA/Archivos. Paris, 2002. 564-573 y Romero, Julia. «Manuel Puig: del delito de la escritura al error gay». _Revista Iberoamericana_ LXV. 187 (1999): 305-325. [http://www.memoria.fahce.unlp.edu.ar/art_revistas/pr.9853/pr.9853](http://www.memoria.fahce.unlp.edu.ar/art_revistas/pr.9853/pr.9853)
+[4] Al respecto, se recomienda la lectura de Daniel Balderston. «"Sexualidad y revolución": en torno a las notas de _El beso de la mujer araña_». _El beso de la mujer araña_: Edición crítica.\_ ALLCA/Archivos. Paris, 2002. 564-573 y Romero, Julia. «Manuel Puig: del delito de la escritura al error gay». _Revista Iberoamericana_ LXV. 187 (1999): 305-325. [http://www.memoria.fahce.unlp.edu.ar/art_revistas/pr.9853/pr.9853](http://www.memoria.fahce.unlp.edu.ar/art_revistas/pr.9853/pr.9853)
 
 [5] En estos términos explica Puig su proyecto literario en la contratapa de la primera edición de _Boquitas pintadas_, publicada por la editorial Sudamericana en 1969.
 
@@ -958,7 +958,7 @@ La apertura del Archivo Puig significó un nuevo acceso a su producción literar
 
 [37] La denuncia supuestamente había sido presentada por la Liga de Madres de familia de la Parroquia de la Merced, quienes desmintieron el dato. Más adelante se corroboró que la responsabilidad había sido íntegramente de la Policía Federal.
 
-[38] Juan Pablo Canala se encuentra desarrollando su tesis de doctorado sobre los manuscritos de _The Buenos Aires Affair_. Un adelanto de su trabajo puede encontrarse en el artículo «_The Buenos Aires Affair_: el comienzo de la obra por venir», incluido en el dossier «¡Viva Puig! » que él, Graciela Goldchluk y Lea Hafter coordinaron y salió publicado en la revista _Orbis Tertius_ XXV. 32 e173 (noviembre 2020-abril 2021) [https://www.orbistertius.unlp.edu.ar/article/view/OTe173/13142](https://www.orbistertius.unlp.edu.ar/article/view/OTe173/13142)
+[38] Juan Pablo Canala se encuentra desarrollando su tesis de doctorado sobre los manuscritos de _The Buenos Aires Affair_ Un adelanto de su trabajo puede encontrarse en el artículo «The Buenos Aires Affair\_: el comienzo de la obra por venir», incluido en el dossier «¡Viva Puig! » que él, Graciela Goldchluk y Lea Hafter coordinaron y salió publicado en la revista _Orbis Tertius_ XXV. 32 e173 (noviembre 2020-abril 2021) [https://www.orbistertius.unlp.edu.ar/article/view/OTe173/13142](https://www.orbistertius.unlp.edu.ar/article/view/OTe173/13142)
 
 ## Bibliografía
 
@@ -977,9 +977,17 @@ La apertura del Archivo Puig significó un nuevo acceso a su producción literar
 -   Sontag, Susan. «Notas sobre lo camp». _Contra la interpretación_. Buenos Aires: Debolsillo, 2008. 351-372.
 -   Speranza, Graciela. _Manuel Puig después del fin de la literatura_. Buenos Aires: Norma, 2000.
 
+<br>
+
+<br>
+
 Las reproducciones de los manuscritos de Manuel Puig están transpuestas de:
 
 ARCAS. Universidad Nacional de La Plata. _Archivo Manuel Puig_. [http://arcas.fahce.unlp.edu.ar/arcas/portada/colecciones/manuel-puig](http://arcas.fahce.unlp.edu.ar/arcas/portada/colecciones/manuel-puig).
+
+## 
+
+***
 
 ## Referencia electrónica
 
