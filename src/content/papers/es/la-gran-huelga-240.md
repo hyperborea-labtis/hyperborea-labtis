@@ -1,31 +1,39 @@
 ---
-lang: "es"
-translationKey: "240"
-created: "2021-10-27T07:00:51.000Z"
-slug: "la-gran-huelga-240"
-title: "La gran huelga"
-section: "Kino LabTIS"
+title: La gran huelga
+slug: la-gran-huelga-240
+translationKey: '240'
+created: 2021-10-27T07:00:51.000Z
+section: Kino LabTIS
 issue: 4
 issueOrder: 9
-author: "Paul Zech"
-abstract: "Traducción al castellano, realizada por Enrique Bein, de «Der große Streik», texto de Paul Zech publicado originalmente en Das Kinobuch, editado por Kurt Pinthus (Leipzig, Kurt Wolff, 1914). En seis secciones numeradas, el texto sigue una huelga minera en una ciudad del carbón: la asamblea de los huelguistas, la taberna donde el canto de la Internacional deriva en una riña, el enfrentamiento con la policía frente a la mina en el que muere un joven de dieciséis años, la llegada de los soldados al barrio polaco y el conflicto del aprendiz Flimp Stumpa, dividido entre su padre, cabecilla de la huelga, y su amor por la hija del inspector de minas. Tras la detención del padre, Flimp Stumpa hace estallar la mina y mueren cien personas; el inspector logra entonces que la administración atienda las pretensiones de los obreros."
-abstractSource: editorial
+author: Paul Zech
+email: ''
+affiliation: ''
+abstract: ''
+abstractSource: ''
 keywords:
-  - "Paul Zech"
-  - "Kurt Pinthus"
-  - "Das Kinobuch"
-  - "Europa"
-  - "Alemania"
-  - "cine de autor"
-  - "historia del cine"
-  - "ficción"
-  - "Documental"
-  - "literatura alemana"
-heroImage: "/sites/default/files/ct-paper/hyp.4_kinopinthus_3.png"
-pdf: "/sites/default/files/ct-paper/hyperborea_04_p.zech-la_gran_huelga.pdf"
+  - Paul Zech
+  - Kurt Pinthus
+  - Das Kinobuch
+  - Europa
+  - Alemania
+  - cine de autor
+  - historia del cine
+  - ficción
+  - Documental
+  - literatura alemana
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/hyp.4_kinopinthus_3.png
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_04_p.zech-la_gran_huelga.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/la-gran-huelga-240
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/la-gran-huelga-240"
+lang: es
 ---
+
 * * *
 
 ## I.-
@@ -34,7 +42,7 @@ Afuera, donde los andamios de las galerías y los túneles de extracción se ele
 
 ## II.-
 
-La taberna más poblada por los mineros en huelga, el hospedaje «zum alten Schacht» \[A la vieja galería\], está situada en una de las múltiples callejuelas del suburbio. Una construcción común de ladrillo. Cuatro grandes ventanales visiblemente iluminadas arrojan su luz amarillenta sobre la calzada negra sucia. En el extenso recinto las personas están sentadas cabeza a cabeza. En general hombres jóvenes. Germanos rubios y robustos, eslavos y romanos morochos, todos mezclados al azar. Entre ellos, cual manchas coloridas, algunas mujeres. Con la iluminación blancuzca de las lámparas de gas las caras producen una impresión fantasmal rara. Solo sus ojos irritados centellean como brasas. En el salón, las paredes pintadas al óleo están tapizadas con carteles agresivos. El piso, manchado de restos de comida, de tabaco escupido y de mugre pisada de la calle. Contra la pared, a la derecha, está ubicado el aparato de música. El aire está denso, producto de las emanaciones de los tan numerosos cuerpos y de la cerveza en barriles. El calor emanado de las llamas de gas, hace vibrar el aire sofocante y lleno de humo. Todo ello acompañado del tintineo de los vasos de cerveza y el revuelo de voces. Alguien introduce ahora una moneda en el aparato de música, que comienza a emitir una canción de opereta ligera. Vacilante, se larga una voz, tenue e insegura. Estas voces emiten un sonido metálico raro. Los vasos continúan golpeteando infatigablemente. Hay fuentes de carne sobre las mesas sin manteles. Repentinamente uno cualquiera, sentado en la esquina, comienza a cantar la Internacional. Eso cae como chispa en un matorral de pasto seco. Inmediatamente se elevan unas treinta, cuarenta, cien voces. Los puños golpetean pesadamente sobre las mesas y marcan el ritmo que redoblan con los pies. Tiembla el piso y las ventanas vibran levemente. Esto es como un canto de guerra que despierta los sentidos opacados y los catapulta hacia un entusiasmo extático. La masa misma: en el canto, la masa en camino hacia aquella tierra lejana que perciben a través de la neblina de la sórdida cotidianidad como una luz triplemente irradiante. Las voces prácticamente se desgañitan. Repiten dos, tres veces el himno, hasta que uno tras otro deja de hacerlo y se acalambra en una expectoración que rasga su garganta y le produce fuerte tos. Alzan con ímpetu los vasos y vacían inmensas cantidades en sus gargueros. Los mozos, con sus sucios sacos blancos, corren de un lado al otro. Todos levantan sus vasos y brindan unos con otros. Beben por la fraternidad y se abrazan hasta que, de repente, la hermandad generalizada se convierte en su contrario. Alguien profirió un improperio, quién sabe por qué. Los primeros en levantarse fueron los de las mesas centrales. Un lío de hombres se revuelca ásperamente por el piso. Se rompen vasos. Hay palos que se parten. Caen mesas y sillas y se enciman como bolos. Y en un abrir y cerrar de ojos todo el mundo se está peleando. Sabe Dios por qué. Profiriendo alaridos, las mujeres se precipitan hacia la salida. El tabernero grosero y sus mozos fornidos se esfuerzan en vano. Pero en un santiamén aparece la policía, que «corta por lo sano». Un par de manotazos en el montón que se revuelca y ya quedan tres o cuatro jóvenes prendidos por esposas. Se levantan cuerpos maltrechos y llenos de moretones. Tambaleándose salen dando pisotones. En los cruces de calles el viento fuerte del Oeste silba como por tubos de órgano. A lo lejos se divisa un fuego rojo. Es la llama gigante de los altos hornos. Y por encima de ella se yergue un escorial imponente. Es más negro que la noche y su espalda curva sostiene la mitad del horizonte.
+La taberna más poblada por los mineros en huelga, el hospedaje «zum alten Schacht» [A la vieja galería], está situada en una de las múltiples callejuelas del suburbio. Una construcción común de ladrillo. Cuatro grandes ventanales visiblemente iluminadas arrojan su luz amarillenta sobre la calzada negra sucia. En el extenso recinto las personas están sentadas cabeza a cabeza. En general hombres jóvenes. Germanos rubios y robustos, eslavos y romanos morochos, todos mezclados al azar. Entre ellos, cual manchas coloridas, algunas mujeres. Con la iluminación blancuzca de las lámparas de gas las caras producen una impresión fantasmal rara. Solo sus ojos irritados centellean como brasas. En el salón, las paredes pintadas al óleo están tapizadas con carteles agresivos. El piso, manchado de restos de comida, de tabaco escupido y de mugre pisada de la calle. Contra la pared, a la derecha, está ubicado el aparato de música. El aire está denso, producto de las emanaciones de los tan numerosos cuerpos y de la cerveza en barriles. El calor emanado de las llamas de gas, hace vibrar el aire sofocante y lleno de humo. Todo ello acompañado del tintineo de los vasos de cerveza y el revuelo de voces. Alguien introduce ahora una moneda en el aparato de música, que comienza a emitir una canción de opereta ligera. Vacilante, se larga una voz, tenue e insegura. Estas voces emiten un sonido metálico raro. Los vasos continúan golpeteando infatigablemente. Hay fuentes de carne sobre las mesas sin manteles. Repentinamente uno cualquiera, sentado en la esquina, comienza a cantar la Internacional. Eso cae como chispa en un matorral de pasto seco. Inmediatamente se elevan unas treinta, cuarenta, cien voces. Los puños golpetean pesadamente sobre las mesas y marcan el ritmo que redoblan con los pies. Tiembla el piso y las ventanas vibran levemente. Esto es como un canto de guerra que despierta los sentidos opacados y los catapulta hacia un entusiasmo extático. La masa misma: en el canto, la masa en camino hacia aquella tierra lejana que perciben a través de la neblina de la sórdida cotidianidad como una luz triplemente irradiante. Las voces prácticamente se desgañitan. Repiten dos, tres veces el himno, hasta que uno tras otro deja de hacerlo y se acalambra en una expectoración que rasga su garganta y le produce fuerte tos. Alzan con ímpetu los vasos y vacían inmensas cantidades en sus gargueros. Los mozos, con sus sucios sacos blancos, corren de un lado al otro. Todos levantan sus vasos y brindan unos con otros. Beben por la fraternidad y se abrazan hasta que, de repente, la hermandad generalizada se convierte en su contrario. Alguien profirió un improperio, quién sabe por qué. Los primeros en levantarse fueron los de las mesas centrales. Un lío de hombres se revuelca ásperamente por el piso. Se rompen vasos. Hay palos que se parten. Caen mesas y sillas y se enciman como bolos. Y en un abrir y cerrar de ojos todo el mundo se está peleando. Sabe Dios por qué. Profiriendo alaridos, las mujeres se precipitan hacia la salida. El tabernero grosero y sus mozos fornidos se esfuerzan en vano. Pero en un santiamén aparece la policía, que «corta por lo sano». Un par de manotazos en el montón que se revuelca y ya quedan tres o cuatro jóvenes prendidos por esposas. Se levantan cuerpos maltrechos y llenos de moretones. Tambaleándose salen dando pisotones. En los cruces de calles el viento fuerte del Oeste silba como por tubos de órgano. A lo lejos se divisa un fuego rojo. Es la llama gigante de los altos hornos. Y por encima de ella se yergue un escorial imponente. Es más negro que la noche y su espalda curva sostiene la mitad del horizonte.
 
 ## III.-
 
@@ -86,13 +94,19 @@ Y demoró catorce días hasta que pudieron llegar al lugar de la desgracia. Y pa
 
 El inspector de minas, quien contemplaba este hecho, cuya causa no podía desentrañar, como un mal presagio, logró hacer valer en la administración las pretensiones de los obreros. Los soldados se retiraron a sus cuarteles, se enterró a los muertos. En el asentamiento volvió a escucharse la diversión inocente de los niños.
 
+<br>
+
+<br>
+
 Traducción: Enrique Bein
 
 * * *
 
-Texto original publicado con el título «*Der große Streik*». Ed. Kurt Pinthus. *Das Kinobuch.* Leipzig: Kurt Wolff Verlag, 1914.
+Texto original publicado con el título «_Der große Streik_». Ed. Kurt Pinthus. _Das Kinobuch._ Leipzig: Kurt Wolff Verlag, 1914.
+
+<br>
 
 ## Referencia electrónica
 
-Zech, Paul. «La gran huelga». *Hyperborea. Revista de ensayo y creación.* 4 (2021): 142-150. [https://www.hyperborea-labtis.org/es/paper/la-gran-huelga-240](/es/paper/la-gran-huelga-240)  
+Zech, Paul. «La gran huelga». _Hyperborea. Revista de ensayo y creación._ 4 (2021): 142-150. [https://www.hyperborea-labtis.org/es/paper/la-gran-huelga-240](/es/paper/la-gran-huelga-240)  
 DOI: [https://doi.org/10.5281/zenodo.5596954](https://doi.org/10.5281/zenodo.5596954)

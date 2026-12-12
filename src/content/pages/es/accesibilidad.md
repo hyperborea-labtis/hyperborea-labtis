@@ -28,7 +28,7 @@ El objetivo es cumplir las [Pautas de Accesibilidad para el Contenido Web (WCAG)
 
 ## Cómo avisarnos de una barrera
 
-Si algo no se puede leer o usar, escríbanos a [admin@microagencia.com](mailto:admin@microagencia.com). Indique la dirección de la página, qué problema encontró y, si lo desea, qué tecnología de apoyo usa. Responderemos lo antes posible y, si el contenido no se puede arreglar de inmediato, le ofreceremos una alternativa.
+Si algo no se puede leer o usar, escríbanos a [hyperborea@hyperborea-labtis.org](mailto:hyperborea@hyperborea-labtis.org). Indique la dirección de la página, qué problema encontró y, si lo desea, qué tecnología de apoyo usa. Responderemos lo antes posible y, si el contenido no se puede arreglar de inmediato, le ofreceremos una alternativa.
 
 ## Fecha y revisión
 
