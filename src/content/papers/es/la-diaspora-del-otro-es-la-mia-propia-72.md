@@ -116,9 +116,9 @@ También, ver la tesis de maestría: Rodolfo Reyes. _Nada para ver: relaciones e
 ## Bibliografía
 
 -   Bellos, David. _Georges Perec, une vie dans les mots_. Paris: Seuil, 1994.
--   Candau, Joël. _Antropolog\*\*ía de la memoria_. Buenos Aires: Nueva Visión, 2006.
--   Camarero, Jesús (comp.). _Georges Perec. Poética narrativa y teoría literaria: La experimentació\*\*n oulipiana._ _Suplementos Anthropos._ 34 (1992).
--   Georges Perec. _Una teor\*\*ía potencial de la escritura, de la configuración del mundo. Literatura y vida. Anthropos._ 134-135 (1992).
+-   Candau, Joël. _Antropolog\**ía de la memoria_. Buenos Aires: Nueva Visión, 2006.
+-   Camarero, Jesús (comp.). _Georges Perec. Poética narrativa y teoría literaria: La experimentació**n oulipiana._ _Suplementos Anthropos._ 34 (1992).
+-   Georges Perec. _Una teor**ía potencial de la escritura, de la configuración del mundo. Literatura y vida. Anthropos._ 134-135 (1992).
 -   Cunningham, John T. _Ellis Island: Inmigration’s Shining Center._ San Francisco: Arcadia, 2003.
 -   Guillén, Claudio. _El sol de los desterrados: literatura y exilio._ Barcelona: Quaderns Crema, 1995.
 -   Halbwachs, Maurice. _La memoria colectiva_. Zaragoza: Prensas Universitarias de Zaragoza, 2004.  
@@ -132,7 +132,7 @@ También, ver la tesis de maestría: Rodolfo Reyes. _Nada para ver: relaciones e
 -   \_\_; _Tentativa de agotar un lugar parisino._ Jorge Fondebrider. Buenos Aires: Beatriz Viterbo, 1992.
 -   \_\_; _Ellis Island._ Buenos Aires: Zorzal, 2004.
 -   \_\_; _La Boutique obscure: 124 rêves_. Paris: Gallimard, 2010.
--   \_\_; _Nac\*\*í_. Trad. Jorge Fondebrider. Buenos Aires: Eterna Cadencia, 2012.
+-   \_\_; _Nac*\*í_. Trad. Jorge Fondebrider. Buenos Aires: Eterna Cadencia, 2012.
 -   \_\_; _Lo infraordinario._ Jorge Fondebrider. Buenos Aires: Eterna Cadencia, 2013.
 -   Piglia, Ricardo. _Prisión Perpetua_. Buenos Aires: Debolsillo, 2014.
 -   Ricœur, Paul. _La memoria, la historia, el olvido_. Buenos Aires: FCE, 2004.
