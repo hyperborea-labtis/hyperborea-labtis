@@ -1,237 +1,347 @@
 ---
-lang: "es"
-translationKey: "74"
-created: "2018-10-30T23:37:55.000Z"
-slug: "deshechos-por-la-sal-poemas-de-juan-santander-leal-74"
-title: "Deshechos por la sal. Poemas de Juan Santander Leal"
-section: "Manet et manebit"
+title: Deshechos por la sal. Poemas de Juan Santander Leal
+slug: deshechos-por-la-sal-poemas-de-juan-santander-leal-74
+translationKey: '74'
+created: 2018-10-30T23:37:55.000Z
+section: Manet et manebit
 issue: 1
 issueOrder: 11
-abstract: "Selección de poemas de Juan Santander Leal (Copiapó, Chile, 1984) tomados de sus libros Cuarzo (2012) e Hijos únicos (2016), precedida de una introducción de Rodolfo Reyes M. La introducción caracteriza ambos libros por un lirismo que entrelaza la imagen visual y la narración de acontecimientos mínimos, señales de un relato secreto, y los contrapone: al verso elástico de Cuarzo, con un espacio dinámico y una identidad difuminada por la observación y la degradación de los objetos, se opone el fraseo comedido de Hijos únicos, donde prima lo escenográfico, la memoria se mueve en espiral y la tentativa autobiográfica se tensa con la segunda persona y la figura del doble. Propone leer la selección como un interrogante acerca de la manera en que el individuo se cristaliza en el mundo. Los poemas recorren escenas domésticas, familiares y de infancia, la enfermedad y el paisaje. Se incluye una nota biobibliográfica del autor."
-abstractSource: editorial
+author: Juan Santander Leal
+email: ''
+affiliation: ''
+abstract: ''
+abstractSource: ''
 keywords:
-  - "Juan Santander Leal"
-  - "Antología"
-  - "Poesía"
-  - "Literatura contemporánea"
-  - "Deshechos por la sal"
-  - "Hijos únicos"
-  - "Cuarzo"
-heroImage: "/sites/default/files/ct-paper/hyperborea_manet_leal_poemas_intro_12x.jpg"
-pdf: "/sites/default/files/ct-paper/Hyperborea-01-Santander_Leal_poemas_Intro_R.Macaya.pdf"
+  - Juan Santander Leal
+  - Antología
+  - Poesía
+  - Literatura contemporánea
+  - Deshechos por la sal
+  - Hijos únicos
+  - Cuarzo
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/hyperborea_manet_leal_poemas_intro_12x.jpg
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/Hyperborea-01-Santander_Leal_poemas_Intro_R.Macaya.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/deshechos-por-la-sal-poemas-de-juan-santander-leal-74
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/deshechos-por-la-sal-poemas-de-juan-santander-leal-74"
+lang: es
 ---
+
 ## Introducción
 
-Los poemas que aquí presentamos pertenecen a los libros *Cuarzo e Hijos únicos*. Ambos dan lugar a un lirismo «engañosamente transparente» (Hernández), cuya escritura «tiene dos tesituras al menos, la de la observación y la de la figura de la imagen» (Bustos). Por un lado, predomina la fanopeia, el tratamiento de las imágenes visuales: «Hay pestañas en la taza/ y nudos que la sal deshace» (2015b 51). Por otra parte, las acciones narradas con precisión que conforman un catálogo de acontecimientos mínimos, señales de un relato secreto, en negativo.
+Los poemas que aquí presentamos pertenecen a los libros _Cuarzo e Hijos únicos_. Ambos dan lugar a un lirismo «engañosamente transparente» (Hernández), cuya escritura «tiene dos tesituras al menos, la de la observación y la de la figura de la imagen» (Bustos). Por un lado, predomina la fanopeia, el tratamiento de las imágenes visuales: «Hay pestañas en la taza/ y nudos que la sal deshace» (2015b 51). Por otra parte, las acciones narradas con precisión que conforman un catálogo de acontecimientos mínimos, señales de un relato secreto, en negativo.
 
-En ambos, imagen y narración se entrelazan y operan en deriva. Sin embargo, al verso elástico in crescendo de Cuarzo se contrapone el comedido fraseo de *Hijos únicos*, constituyendo maneras diferentes de concebir el espacio y su relación con el hablante. Si en el primero el espacio es dinámico, abierto y cualitativo, en el segundo prima lo escenográfico y lo mensurable, donde la memoria y sus efectos de montaje adquieren un movimiento en espiral «que no se petrifica como ícono de una nostalgia» (Torres). Mientras que en *Cuarzo* la identidad es difuminada por la observación y la degradación de los objetos, en Hijos únicos la tentativa autobiográfica se tensa mediante la irrupción de la segunda persona, la figura del doble y los efectos de despersonalización: «La luz del día empieza a coagular/ en todas las camas donde has dormido, / lo que te separa de ti mismo/ se sienta a la mesa y come» (47).
+En ambos, imagen y narración se entrelazan y operan en deriva. Sin embargo, al verso elástico in crescendo de Cuarzo se contrapone el comedido fraseo de _Hijos únicos_, constituyendo maneras diferentes de concebir el espacio y su relación con el hablante. Si en el primero el espacio es dinámico, abierto y cualitativo, en el segundo prima lo escenográfico y lo mensurable, donde la memoria y sus efectos de montaje adquieren un movimiento en espiral «que no se petrifica como ícono de una nostalgia» (Torres). Mientras que en _Cuarzo_ la identidad es difuminada por la observación y la degradación de los objetos, en Hijos únicos la tentativa autobiográfica se tensa mediante la irrupción de la segunda persona, la figura del doble y los efectos de despersonalización: «La luz del día empieza a coagular/ en todas las camas donde has dormido, / lo que te separa de ti mismo/ se sienta a la mesa y come» (47).
 
 Indicios de un relato secreto y de un paisaje formativo, esta selección de poemas de Juan Santander se propone como un interrogante acerca de la manera en que el individuo, un repositorio de elementos disímiles, se cristaliza en el mundo. La narración y la imagen interrumpen el sentido y lo pliegan, evidenciando que tanto la persona, como el texto y el ambiente son cúmulos de nudos desechos por la sal.
 
+<div class="text-align-right">
+
 Rodolfo Reyes M.
+
+</div>
+
+<br>
 
 ## Bibliografía
 
--   Santander Leal, Juan. *Allí estás.* Santiago de Chile: Marea baja, 2009.
--   ——; *Cuarzo.* Santiago de Chile: Marea baja, 2012.
--   ——; *Agujas.* (2015a) Santiago de Chile: El trueno, 2015.
--   ——; (2015b) *La destrucción del mundo interior.* Santiago de Chile: Overol, 2015. Hijos únicos. Santiago de Chile: Overol, 2016.
--   Hernández, Leandro. «Mirar a través de la jaqueca». *Dos disparos Online Magazine.* (2016). http://dosdisparos.com/2016/06/29/mirar- traves-la-jaqueca-la-destruccion-del-mundo-interior-juan-santander-leandro-hernandez-gomez/#.WUnnwBOGP6A (14/02/18).
--   Bustos, David. «"La destrucción del mundo interior", de Juan Santander Leal». *Letras en línea. Departamento de literatura.* Universidad Alberto Hurtado. (2016). http://www.letrasenlinea.cl/?p=7505 (14/02/18)
--   Torres, Antonia. «Mirada, pertenencia e infancia en ‘Hijos únicos’ de Juan Santander». *Letras en línea. Departamento de literatura.* Universidad Alberto Hurtado. (2017). http://www.letrasenlinea.cl/?p=7833 (22/11/17).
-
+*   Santander Leal, Juan. _Allí estás._ Santiago de Chile: Marea baja, 2009.
+*  \_\_\_ ; _Cuarzo._ Santiago de Chile: Marea baja, 2012.
+*  \_\_\_ ; _Agujas._ (2015a) Santiago de Chile: El trueno, 2015.
+*  \_\_\_ ; (2015b) _La destrucción del mundo interior._ Santiago de Chile: Overol, 2015. Hijos únicos. Santiago de Chile: Overol, 2016.
+*   Hernández, Leandro. «Mirar a través de la jaqueca». _Dos disparos Online Magazine._ (2016). [http://dosdisparos.com/2016/06/29/mirar- traves-la-jaqueca-la-destruccion-del-mundo-interior-juan-santander-leandro-hernandez-gomez/#.WUnnwBOGP6A](<http://dosdisparos.com/2016/06/29/mirar- traves-la-jaqueca-la-destruccion-del-mundo-interior-juan-santander-leandro-hernandez-gomez/#.WUnnwBOGP6A>) (14/02/18).
+*   Bustos, David. «"La destrucción del mundo interior", de Juan Santander Leal». _Letras en línea. Departamento de literatura._ Universidad Alberto Hurtado. (2016). http://www.letrasenlinea.cl/?p=7505 (14/02/18)
+*   Torres, Antonia. «Mirada, pertenencia e infancia en "Hijos únicos" de Juan Santander». _Letras en línea. Departamento de literatura._ Universidad Alberto Hurtado. (2017). [http://www.letrasenlinea.cl/?p=7833](http://www.letrasenlinea.cl/?p=7833) (22/11/17).
 * * *
 
 ## **POEMAS**
 
-### Selección de *Cuarzo*
+### Selección de _Cuarzo_
 
-            Cuando llega el otoño  
-            me detengo a mirar  
-            a través de la jaqueca.  
-            Hay pestañas en la taza  
-            y nudos que la sal deshace. El gato quiere lamer  
-            las cáscaras del techo.  
-            El aire de la madrugada cubre los dormitorios  
-            con su gasa interminable.  
-            Si durmiera un poco menos, no podría entrar en la vigilia.
+<br>
 
-                                                                                                          ⋊ ・ ・ ⋉
+Cuando llega el otoño  
+me detengo a mirar  
+a través de la jaqueca.  
+Hay pestañas en la taza  
+y nudos que la sal deshace. El gato quiere lamer  
+las cáscaras del techo.  
+El aire de la madrugada cubre los dormitorios  
+con su gasa interminable.  
+Si durmiera un poco menos, no podría entrar en la vigilia.
 
-            Una somera orden,  
-            algunos fósiles,  
-            la miel está contaminada,  
-            los árboles han dejado de regarse. Por exceso de calcio  
-            la hija es enviada al sanatorio  
-            con su ortografía de arenisca.  
-            La narrativa debe continuar  
-            como una enfermedad y su remedio.
+<br>
 
-                                                                                                         ⋊ ・ ・ ⋉
+<div class="text-align-center">
 
-            La piel está despoblada al amanecer,   
-            se abre la boca de los peatonales,  
-            las clavículas son caminos cortados,   
-            el pelo negro tapa los derrumbes,  
-            la dentadura es tan difícil de olvidar.   
-            Detrás de la persiana alguien muestra   
-            el cuarzo por primera vez a un niño.   
-            La prosa golpea los muros,  
-            en la mesa hay una negra coliflor   
-            que todavía parece comestible.   
-            Cada siesta es un ejemplo,  
-            Cada hora de trabajo es un ejemplo.   
-            El carpintero espera que su oficio   
-            sea necesario nuevamente  
-            y dos ancianos comparan sus manos  
-            como si fuesen de un metal rayado.
+⋊ ・ ・ ⋉
 
-                                                                                                          ⋊ ・ ・ ⋉
+</div>
 
-            La saliva se mezcla con el viento que dobla los árboles.  
-            La familia perdona a la hija por tragar arena.  
-            Ella promete no hablar más de las dunas con desconocidos.  
-            Alguien escribe para que las coreografías no endurezcan sus heridas.  
-            Algo quiere decirle la luz cuando alumbra su rostro maquillado.  
-            El invierno llega como un pariente de rodillas frías y hay miedo a las palabras que trae.
+<br>
 
-                                                                                                          ⋊ ・ ・ ⋉
+Una somera orden,  
+algunos fósiles,  
+la miel está contaminada,  
+los árboles han dejado de regarse. Por exceso de calcio  
+la hija es enviada al sanatorio  
+con su ortografía de arenisca.  
+La narrativa debe continuar  
+como una enfermedad y su remedio.
 
-            Es agosto y la luz que entra por la ventana es falsa.  
-            Una mujer me enseña geometría con la mano izquierda.  
-            Con lápices grafito dibujo las playas que no alcanzo a ver desde aquí.  
-            Me dirijo a los estacionamientos que con mis amigos usamos como cancha de fútbol.   
-            Los bailarines dejan la televisión y comienzan a perder su tiempo en las hemerotecas  
+<br>
+
+<div class="text-align-center">
+
+⋊ ・ ・ ⋉
+
+</div>
+
+<br>
+
+La piel está despoblada al amanecer,  
+se abre la boca de los peatonales,  
+las clavículas son caminos cortados,  
+el pelo negro tapa los derrumbes,  
+la dentadura es tan difícil de olvidar.  
+Detrás de la persiana alguien muestra  
+el cuarzo por primera vez a un niño.  
+La prosa golpea los muros  
+en la mesa hay una negra coliflor  
+que todavía parece comestible.  
+Cada siesta es un ejemplo,  
+Cada hora de trabajo es un ejemplo.  
+el carpintero espera que su oficio  
+sea necesario nuevamente  
+y dos ancianos comparan sus manos  
+como si fuesen de un metal rayado.
+
+<br>
+
+<div class="text-align-center">
+
+⋊ ・ ・ ⋉
+
+</div>
+
+<br>
+
+La saliva se mezcla con el viento que dobla los árboles.  
+La familia perdona a la hija por tragar arena.  
+Ella promete no hablar más de las dunas con desconocidos.  
+Alguien escribe para que las coreografías no endurezcan sus heridas.  
+Algo quiere decirle la luz cuando alumbra su rostro maquillado.  
+El invierno llega como un pariente de rodillas frías y hay miedo a las palabras que trae.
+
+<br>
+
+<div class="text-align-center">
+
+⋊ ・ ・ ⋉
+
+</div>
+
+<br>
+
+Es agosto y la luz que entra por la ventana es falsa.  
+Una mujer me enseña geometría con la mano izquierda.  
+Con lápices grafito dibujo las playas que no alcanzo a ver desde aquí.  
+Me dirijo a los estacionamientos que con mis amigos usamos como cancha de fútbol.   
+Los bailarines dejan la televisión y comienzan a perder su tiempo en las hemerotecas  
                                                                     / y en las salas de fotocopiado.
 
-                                                                                                           ⋊ ・ ・ ⋉
+<br>
 
-            El perro duerme en el living de su amo y las esquinas se limpian con la llovizna.  
-            Después de fumar busco palabras aplastadas por la luz, como una paloma su comida  
-            en la basura.  
-            La fiebre y la tos llegan puntualmente y siento juguetes de madera en los zapatos.  
-            El sol abriga los pasajes y hay espacios en blanco para que los niños soplen humo sobre ellos.  
-            Los profesores se agrupan a la entrada del museo como una colección de minerales.
+<div class="text-align-center">
 
-                                                                                                          ⋊ ・ ・ ⋉
+⋊ ・ ・ ⋉
 
-            Ella me pregunta si sé cocinar, si quiero ir de viaje.  
-            Me habla de los balnearios que dan forma al ceceo que calma su cerebro.  
-            Ella me indica la maleza llamándola mostaza, llamándola vida conyugal bajo un techo de   
-            zinc.  
-            Yo hago lo posible por parecer un empleado de banco, una cría de animal atrapado en los  
+</div>
+
+<br>
+
+El perro duerme en el living de su amo y las esquinas se limpian con la llovizna.  
+Después de fumar busco palabras aplastadas por la luz, como una paloma su comida  
+en la basura.  
+La fiebre y la tos llegan puntualmente y siento juguetes de madera en los zapatos.  
+El sol abriga los pasajes y hay espacios en blanco para que los niños soplen humo sobre ellos.
+Los profesores se agrupan a la entrada del museo como una colección de minerales. 
+
+<div class="text-align-center">
+
+⋊ ・ ・ ⋉
+
+</div>
+
+<br>
+
+Ella me pregunta si sé cocinar, si quiero ir de viaje.  
+Me habla de los balnearios que dan forma al ceceo que calma su cerebro.  
+Ella me indica la maleza llamándola mostaza, llamándola vida conyugal bajo un techo de   
+zinc.  
+Yo hago lo posible por parecer un empleado de banco, una cría de animal atrapado en los  
                                                                     / alambres del antejardín.   
-            Ella me regala unos lápices de arquitecto como si yo supiera dibujar.  
-            Cuando llega tarde escribe una novela llena de lugares comunes: los grillos, los nísperos, la  
+Ella me regala unos lápices de arquitecto como si yo supiera dibujar.  
+Cuando llega tarde escribe una novela llena de lugares comunes: los grillos, los nísperos, la  
                                                                     / luna llena, los embalses que se han vaciado en su tierra natal.
 
-*Cuarzo.* Santiago de Chile: Marea Baja, 2012.  
-Reeditado en *La destrucción del mundo interior.* Santiago de Chile: Overol, 2015.
+<br>
+
+<br>
+
+<div class="text-align-center">
+
+_Cuarzo._ Santiago de Chile: Marea Baja, 2012.
+
+Reeditado en _La destrucción del mundo interior._ Santiago de Chile: Overol, 2015.
+
+</div>
+
+<br>
+
+<br>
 
 * * *
 
-### Selección de *Hijos Únicos*
+### Selección de _Hijos Únicos_
 
-  
-            LENTE DE CONTACTO
+####           _Lente de contacto_
 
-            Duermo siesta en la boca de un gato.   
-            El aire caliente no muerde, pero   
-            tiene dientes con los que me acaricia,   
-            un pájaro picotea el ventanal.
+Duermo siesta en la boca de un gato.   
+El aire caliente no muerde, pero   
+tiene dientes con los que me acaricia,   
+un pájaro picotea el ventanal.
 
-            Estaba soñando con un esqueleto   
-            de ballena expuesto en un museo   
-            y soñé después con tus brazos,   
-            armas blancas encima de la cama.
+<br>
 
-            Me cuentas que la puerta de un auto   
-            te apretó los dedos al bajarte,  
-            que estás cansada de tanto trabajo,   
-            y de almorzar frente al computador.
+Estaba soñando con un esqueleto   
+de ballena expuesto en un museo   
+y soñé después con tus brazos,   
+armas blancas encima de la cama.
 
-            Y después los acertijos de siempre:   
-            me dices que empecemos a juntar  
-            a la gente que más nos importa  
-            en pequeños grupos, para olvidarlos.
+<br>
 
-            Yo me quedo todo el día en la casa   
-            tratando de entender lo que dices,   
-            y tú pones un lente de contacto  
-            en la yema de tu índice derecho.
+Me cuentas que la puerta de un auto   
+te apretó los dedos al bajarte,  
+que estás cansada de tanto trabajo,   
+y de almorzar frente al computador.
 
-            Al otro día te despiertas a las seis,   
-            te vistes para ir a trabajar  
-            y ya no quieres seguir durmiendo   
-            en una cama que no sea tuya.
+<br>
 
-  
-            HIJO ÚNICO
+Y después los acertijos de siempre:   
+me dices que empecemos a juntar  
+a la gente que más nos importa  
+en pequeños grupos, para olvidarlos.
 
-            Aunque hoy esté despejado   
-            agudas gotas caen del cielo,   
-            aunque hoy esté nublado  
-            el sol hace su mímica.
+<br>
 
-            Acumulas discos y libros,  
-            te vas a vivir un tiempo en ellos   
-            como un viejo que se cree joven,   
-            o un joven que se cree viejo.
+Yo me quedo todo el día en la casa   
+tratando de entender lo que dices,   
+y tú pones un lente de contacto  
+en la yema de tu índice derecho.
 
-            Tus vecinos juegan ping pong   
-            hasta altas horas de la noche,   
-            sueñas que pierdes algo,   
-            sueñas que te roban todo.
+<br>
 
-            Hablas mucho, hablas de lo obsoleta   
-            que está la soledad, no hablas,  
-            los tomates del supermercado  
-            son gigantes pero insípidos.
+Al otro día te despiertas a las seis,   
+te vistes para ir a trabajar  
+y ya no quieres seguir durmiendo   
+en una cama que no sea tuya.
 
-            La luz del día empieza a coagular  
-            en todas las camas donde has dormido,   
-            lo que te separa de ti mismo  
-            se sienta a la mesa y come.
+<br>
 
-  
-            CUENTO
+####            _Hijo único_
 
-            La niñez tiene los brazos abiertos   
-            como una rama de apio en la cocina.   
-            Cuéntala bien, no la decepciones   
-            cuéntalo todo tal y como fue.
+Aunque hoy esté despejado   
+agudas gotas caen del cielo,   
+aunque hoy esté nublado  
+el sol hace su mímica.
 
-            Río sin agua, invierno sin lluvia,   
-            lentejas a la hora del almuerzo.   
-            Otoño sin hojas, verano sin playa,   
-            y la extirpación de las amígdalas.
+<br>
 
-            Los pimientos deformes de la plaza,   
-            los tableros de ajedrez, los jugadores.   
-            El mensaje de la oruga en las hojas   
-            del rosal, los hermanos sucedáneos.
+Acumulas discos y libros,  
+te vas a vivir un tiempo en ellos   
+como un viejo que se cree joven,   
+o un joven que se cree viejo.
 
-            Las estrías del cielo en primavera,   
-            el colibrí que no encontraba flores,   
-            la máquina para fumigar plantas,   
-            la curva en el ánimo del padre.
+<br>
 
-*Hijos únicos.* Santiago de Chile: Overol, 2016.
+Tus vecinos juegan ping pong   
+hasta altas horas de la noche,   
+sueñas que pierdes algo,   
+sueñas que te roban todo.
+
+<br>
+
+Hablas mucho, hablas de lo obsoleta   
+que está la soledad, no hablas,  
+los tomates del supermercado  
+son gigantes pero insípidos.
+
+<br>
+
+La luz del día empieza a coagular  
+en todas las camas donde has dormido,   
+lo que te separa de ti mismo  
+se sienta a la mesa y come.
+
+<br>
+
+####             _Cuento_
+
+La niñez tiene los brazos abiertos   
+como una rama de apio en la cocina.   
+Cuéntala bien, no la decepciones   
+cuéntalo todo tal y como fue.
+
+<br>
+
+Río sin agua, invierno sin lluvia,   
+lentejas a la hora del almuerzo.   
+Otoño sin hojas, verano sin playa,   
+y la extirpación de las amígdalas.
+
+<br>
+
+Los pimientos deformes de la plaza,   
+los tableros de ajedrez, los jugadores.   
+El mensaje de la oruga en las hojas   
+del rosal, los hermanos sucedáneos.
+
+<br>
+
+Las estrías del cielo en primavera,   
+el colibrí que no encontraba flores,   
+la máquina para fumigar plantas,   
+la curva en el ánimo del padre.
+
+<div class="text-align-right">
+
+_Hijos únicos._ Santiago de Chile: Overol, 2016.
+
+</div>
 
 * * *
 
 ## Juan Santander Leal (Copiapó, Chile, 1984).
 
-![Juan Santander Leal\_P. Flores (fotografía)](/sites/default/files/inline-images/Juan%20Santander%20Leal.%20Fotograf%C3%ADa%20de%20Paulina%20Flores.JPG)
+<br>
 
-Ha publicado *Allí estás* (Marea Baja, 2009), *Cuarzo* (Marea Baja, 2012) y *Agujas* (El trueno, 2015), todos ellos reunidos en versiones revisadas en *La destrucción del mundo interior* (Overol, 2015). Además, textos suyos aparecen en el libro *Memoria poética.* *Reescrituras de La Araucana* (Cuarto propio, 2010). En el 2016 se publicó *Hijos únicos* (Overol), libro ganador del premio Mejores Obras Literarias del Consejo Nacional de la Cultura y de las Artes (CNCA). Su publicación más reciente es la *plaquette* *nueve lugares* (Cuadro de Tiza, 2017).
+<figure><img src="/sites/default/files/inline-images/Juan%20Santander%20Leal.%20Fotograf%C3%ADa%20de%20Paulina%20Flores.JPG" alt="Juan Santander Leal_P. Flores (fotografía)"><figcaption>© Paulina Flores</figcaption></figure>
 
-© Fotografía: Paulina Flores
+<br>
 
-* * *
+Ha publicado _Allí estás_ (Marea Baja, 2009), _Cuarzo_ (Marea Baja, 2012) y _Agujas_ (El trueno, 2015), todos ellos reunidos en versiones revisadas en _La destrucción del mundo interior_ (Overol, 2015). Además, textos suyos aparecen en el libro _Memoria poética._ _Reescrituras de La Araucana_ (Cuarto propio, 2010). En el 2016 se publicó _Hijos únicos_ (Overol), libro ganador del premio Mejores Obras Literarias del Consejo Nacional de la Cultura y de las Artes (CNCA). Su publicación más reciente es la _plaquette_ _nueve lugares_ (Cuadro de Tiza, 2017).
+
+<br>
+
+## 
+
+***
 
 ## Referencia electrónica
 
-Santander Leal, Juan. «Deshechos por la sal. Poemas de Juan Santander Leal*.* Introducción de Rodolfo R. Macaya». *Hyperborea. Revista de ensayo y creación.* 1 (2018): 150-167. [http://www.hyperborea-labtis.org/es/paper/deshechos-por-la-sal-poemas-de-juan-santander-leal-74](/es/paper/deshechos-por-la-sal-poemas-de-juan-santander-leal-74)
+Santander Leal, Juan. «_Deshechos por la sal_. Poemas de Juan Santander Leal. Introducción de Rodolfo R. Macaya». _Hyperborea. Revista de ensayo y creación._ 1 (2018): 150-167. [http://www.hyperborea-labtis.org/es/paper/deshechos-por-la-sal-poemas-de-juan-santander-leal-74](/es/paper/deshechos-por-la-sal-poemas-de-juan-santander-leal-74)
