@@ -126,7 +126,7 @@ Parafraseando la cita decimos: ¿Qué son, por tanto, estas sombras sino la mani
 
 [02] Sostenemos, como ya lo hiciera el grupo experimental Judson Church Theater, surgido a comienzos de los 60 en la Judson Memorial Church, un acercamiento democrático a la danza, alejándonos de una posición jerárquica sobre quién puede o no puede danzar. En esta búsqueda, el colectivo experimentó con acciones cotidianas, como caminar, y compartió el espacio escénico con personas no sometidas a los criterios tradicionales de virtuosismo. Véase Sally Banes 105–121 y Marie Bardet 63–89. 
 
-[03] \_Acontece\_ fue puesta en escena por María Eugenia Porcel de Peralta, Rut Pellerano, Carolina Iglesias y Virginia Brauchli, bajo la dirección de Violeta Rueda. El tráiler de la obra puede verse en: [https://www.youtube.com/watch?v=8X_u00bGaQI](https://www.youtube.com/watch?v=8X_u00bGaQI)
+[03] _Acontece_ fue puesta en escena por María Eugenia Porcel de Peralta, Rut Pellerano, Carolina Iglesias y Virginia Brauchli, bajo la dirección de Violeta Rueda. El tráiler de la obra puede verse en: [https://www.youtube.com/watch?v=8X_u00bGaQI](https://www.youtube.com/watch?v=8X_u00bGaQI)
 
 ## Bibliografía
 
