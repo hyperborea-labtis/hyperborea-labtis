@@ -223,6 +223,6 @@ Como muestra de ese cambio pueden observarse dos grabados de la edición de 1874
 
 Bernini, Emilio. «Hacia una imagen realista. _Teresa filósofa_ y las estampas libertinas.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 1–32.
 
-URL: [https://hyperborea-labtis.org/es/paper/hacia-una-imagen-realista](https://hyperborea-labtis.org/es/paper/hacia-una-imagen-realista)
+URL: [https://hyperborea-labtis.org/es/paper/hacia-una-imagen-realista](/es/paper/hacia-una-imagen-realista)
 
 DOI: [https://doi.org/10.5281/zenodo.23021378](https://doi.org/10.5281/zenodo.23021378)
