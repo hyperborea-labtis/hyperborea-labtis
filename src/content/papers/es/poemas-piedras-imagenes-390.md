@@ -30,9 +30,9 @@ draft: false
 lang: es
 ---
 
-* * *
+***
 
-<div class="text-align-right">
+<div class="text-align-center">
 
 _«La piedra es un diario impresionista del clima, acumulado durante millones de desastres»_
 _Ósip Mandelstam, sobre Dante[1]_
