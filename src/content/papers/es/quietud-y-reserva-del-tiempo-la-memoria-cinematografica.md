@@ -8,7 +8,7 @@ issue: 8
 issueOrder: 6
 author: Florencia Llarrull
 email: mfllarrull@unrn.edu.ar
-affiliation: Universidad de Río Negro / Sede Andina, CONICET
+affiliation: Universidad de Río Negro / Sede Andina – CONICET
 abstract: 'El artículo examina la cita que Chris Marker realiza de L’Année dernière à Marienbad (Alain Resnais, 1961) en Le Mystère Koumiko (1965), donde convoca Marienbad a través de la materialidad fotográfica de uno de sus planos, privilegiando la fijación espacial sobre el flujo temporal, y convirtiendo esa detención en figura de quietud y de reserva del tiempo. En dicho gesto electivo, el realizador interpela a Marienbad —y, por extensión, a quien mira—, abriendo una zona crítica donde la imagen interroga su destino y supervivencia. Se propone así que el cine ensayo no cita solo para referir: la imagen se detiene, el tiempo se condensa y se ensaya como memoria del propio medio. En Marker, la detención suscita contemplación reflexiva: el cine recuerda —y al recordar, piensa su espesor poético-temporal.'
 abstractSource: ''
 keywords:
