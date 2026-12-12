@@ -194,7 +194,7 @@ Este artículo es una traducción de Jean-Philippe Barnabé, «“La anchura de 
 
 Barnabé, Jean-Philippe. «”La anchura de su visión será el universo”: el paisaje en la obra del primer Borges.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 190–206.
 
-URL: [barnabe-paisaje-en-primer-borges](https://hyperborea-labtis.org/es/paper/paisaje-en-primer-borges)
+URL: [barnabe-paisaje-en-primer-borges](/es/paper/paisaje-en-primer-borges)
 
 DOI: [https://doi.org/10.5281/zenodo.23889702](https://doi.org/10.5281/zenodo.23889702)
 
