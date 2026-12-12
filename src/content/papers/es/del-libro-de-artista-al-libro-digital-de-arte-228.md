@@ -8,7 +8,7 @@ issue: 4
 issueOrder: 17
 author: Adriana Musitano
 email: ''
-affiliation: Editora - Bosquemadura, Córdoba, Argentina
+affiliation: Editora - Bosquemadura, Córdoba
 abstract: ''
 abstractSource: ''
 keywords:
