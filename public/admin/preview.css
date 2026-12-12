@@ -1,0 +1,126 @@
+/* Reading styles for the Sveltia CMS entry preview (registered in admin/cms.js). The preview renders
+   in an iframe with plain tags, so these are the `.hb-article` rules of src/styles/hyperborea.css
+   ("Node / article" and "Markdown-rendered article") without the wrapper: keep them in step. */
+
+body {
+  font-family: "Lato", "Helvetica Neue", Arial, sans-serif;
+  color: #2e3436; /* --hb-ink */
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+  text-align: justify;
+  /* Journal typesetting: no space between paragraphs; only a paragraph that follows another one is
+     indented, and so is one after a figure or the first of a body that opens with text (also behind a
+     leading line); not the first after a heading or a line inside the text. */
+  margin: 0;
+  text-indent: 0;
+}
+
+/* :where() keeps this at the weight of a plain `p`, so quotes, list items and aligned blocks still win. */
+p:where(:first-child),
+:where(hr:first-child) + p,
+p + p,
+figure + p,
+blockquote + p {
+  text-indent: 1.5em;
+}
+
+blockquote p,
+li p {
+  text-indent: 0;
+}
+
+h2,
+h3 {
+  font-size: 1.2em;
+  font-weight: 700;
+  color: #595959; /* --hb-muted */
+  margin: 1.6em 0 0.5em;
+}
+
+h2 {
+  font-style: italic;
+}
+
+a {
+  color: #7a6200; /* --hb-yellow-text */
+  text-decoration: underline;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 1.4em auto;
+}
+
+figure {
+  width: fit-content;
+  max-width: 100%;
+  margin: 1.5em auto;
+}
+
+figure img {
+  margin: 0 auto;
+}
+
+figcaption {
+  contain: inline-size;
+  margin-top: 8px;
+  font-size: 0.85em;
+  line-height: 1.45;
+  color: #595959; /* --hb-muted */
+  text-align: left;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #e3e3e3;
+  margin: 2em 0;
+}
+
+blockquote {
+  margin: 40px 0 50px 60px;
+  padding: 0 0 0 30px;
+  font-size: 0.85em;
+  border-left: 3px solid rgba(216, 178, 0, 0.25); /* --hb-yellow at 25% */
+}
+
+blockquote p {
+  font-size: inherit;
+  line-height: 1.4;
+}
+
+/* «Alinear a la derecha» / «Centrar» blocks (cms.js): the same as .hb-article .text-align-right|center. */
+.text-align-right,
+.text-align-center {
+  margin: 1.2em 0;
+}
+
+.text-align-right p {
+  text-align: right;
+  text-indent: 0;
+}
+
+.text-align-center p {
+  text-align: center;
+  text-indent: 0;
+}
+
+.text-align-right + p,
+.text-align-center + p {
+  text-indent: 1.5em;
+}
+
+/* Verse lines shifted with spaces: Markdown reads 4+ spaces as a code block. The journal has no code, so
+   they read as text and keep their spaces. Keep in step with src/styles/hyperborea.css. */
+pre,
+pre code {
+  margin: 0;
+  padding: 0;
+  background: none;
+  font: inherit;
+  white-space: pre-wrap;
+}
