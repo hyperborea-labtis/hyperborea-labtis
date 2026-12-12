@@ -8,7 +8,7 @@ issue: 6
 issueOrder: 5
 author: Neemias Araújo
 email: ''
-affiliation: Universidad de Buenos Aires, Universidad Católica de Brasília
+affiliation: Universidad de Buenos Aires / Universidad Católica de Brasília
 abstract: ''
 abstractSource: ''
 keywords:
