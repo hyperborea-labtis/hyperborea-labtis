@@ -431,8 +431,6 @@ Este artículo fue publicado originalmente bajo el título «La Conquête de l�
 
 <br>
 
-## 
-
 ***
 
 ## Referencia electrónica
