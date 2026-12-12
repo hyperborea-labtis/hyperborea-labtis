@@ -121,3 +121,13 @@ test("pipeline: a standalone <br> between paragraphs (the CMS «Espacio» button
   const out = await render("Uno\n\n<br>\n\nDos\n");
   assert.match(out, /<\/p>\s*<br>\s*<p>/, out);
 });
+
+test("a stray & in the text of raw HTML (a figure caption: «Padovanino & estampa») is encoded, entities stay", () => {
+  assert.equal(sanitizeHtml("<figcaption>Il Padovanino & estampa</figcaption>"), "<figcaption>Il Padovanino &amp; estampa</figcaption>");
+  assert.equal(sanitizeHtml("<p>A&B y C &amp; D &nbsp;&#233;&#xE9;&eacute;</p>"), "<p>A&amp;B y C &amp; D &nbsp;&#233;&#xE9;&eacute;</p>");
+});
+
+test("a stray & in an attribute value is encoded too, and none is encoded twice", () => {
+  assert.equal(sanitizeHtml('<a href="/x?a=1&b=2" title="A & B">x</a>'), '<a href="/x?a=1&amp;b=2" title="A &amp; B">x</a>');
+  assert.equal(sanitizeHtml('<a href="/x?a=1&amp;b=2">x</a>'), '<a href="/x?a=1&amp;b=2">x</a>');
+});
