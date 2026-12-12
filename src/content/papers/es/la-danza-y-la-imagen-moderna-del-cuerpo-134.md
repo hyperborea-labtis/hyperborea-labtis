@@ -27,7 +27,7 @@ keywords:
 receivedDate: 2019-04-29
 evaluatedDate: 2019-06-22
 publishedDate: 2019-11-01
-heroImage: /sites/default/files/ct-paper/138419d5-9d53-46a2-a0d8-5560c58e4d11.jpeg
+heroImage: /sites/default/files/Vignolo_new.webp
 heroAlt: ''
 pdf: /sites/default/files/ct-paper/hyperborea_02-vignolo-solo_danza_weimar__1.pdf
 aliases: []
