@@ -1,34 +1,41 @@
 ---
-lang: "es"
-translationKey: "149"
-created: "2019-10-22T22:05:23.000Z"
-slug: "octavio-paz-en-los-anos-treinta-reconstruccion-de-una-vanguardia-mexicana-149"
-title: "Octavio Paz en los años treinta: reconstrucción de una vanguardia mexicana"
-section: "41º 9’ S 71º 8’ W"
+title: 'Octavio Paz en los años treinta: reconstrucción de una vanguardia mexicana'
+slug: octavio-paz-en-los-anos-treinta-reconstruccion-de-una-vanguardia-mexicana-149
+translationKey: '149'
+created: 2019-10-22T22:05:23.000Z
+section: 41º 9’ S 71º 8’ W
 issue: 2
 issueOrder: 18
-author: "Klaus Meyer-Minnemann[1]"
-affiliation: "Institut für Romanistik, Universität Hamburg"
-abstract: "El artículo, traducido del alemán por Sergio Danilo Acosta, reconstruye la posición literaria de Octavio Paz en los años treinta a partir de «Ética del artista», publicado en Barandal en 1931, donde Paz opta por un arte de tesis frente al arte puro. Examina las dos posturas que hacia 1930 se disputaban la modernidad en México: la de la revista Contemporáneos, defendida por Ortiz de Montellano, y la del agorismo y la revista Crisol, que concebían el arte como vehículo de la acción revolucionaria. Sostiene que Paz y el grupo de Barandal rechazan una definición funcional del arte y mantienen una actitud estética que los acerca a los Contemporáneos, cuya vanguardia buscan relevar. Sigue su evolución hasta los poemas sobre la Guerra Civil española y «Razón de ser» (Taller, 1939), donde Paz concibe la nueva poesía como continuadora y superadora de los Contemporáneos."
-abstractSource: editorial
+author: Klaus Meyer-Minnemann[1]
+email: ''
+affiliation: Institut für Romanistik, Universität Hamburg
+abstract: ''
+abstractSource: ''
 keywords:
-  - "literatura latinoamericana"
-  - "América y Europa"
-  - "México"
-  - "Octavio Paz"
-  - "Contemporáneos"
-  - "Vanguardia"
-  - "Revolución"
-  - "Ortiz Montellano"
-  - "Estridentismo"
-  - "Luna Silvestre"
-  - "Barandal"
-  - "arte por el arte"
-heroImage: "/sites/default/files/ct-paper/img-0504.jpg"
-pdf: "/sites/default/files/ct-paper/hyperborea_02-meyer_minnemann_paz_vanguardia_mexicana_0.pdf"
+  - literatura latinoamericana
+  - América y Europa
+  - México
+  - Octavio Paz
+  - Contemporáneos
+  - Vanguardia
+  - Revolución
+  - Ortiz Montellano
+  - Estridentismo
+  - Luna Silvestre
+  - Barandal
+  - arte por el arte
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/img-0504.jpg
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_02-meyer_minnemann_paz_vanguardia_mexicana_0.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/octavio-paz-en-los-anos-treinta-reconstruccion-de-una-vanguardia-mexicana-149
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/octavio-paz-en-los-anos-treinta-reconstruccion-de-una-vanguardia-mexicana-149"
+lang: es
 ---
+
 * * *
 
 A comienzos de los años treinta, en la ciudad de México, Octavio Paz funda, con algunos amigos, la revista literaria mensual *Barandal*.[\[2\]](#02) Entre agosto de 1931 y marzo de 1932 llega a un total de siete números, con poesías, prosa narrativa, ensayos, recensiones y crítica (un tanto irrespetuosa) sobre la actualidad y el quehacer literarios de México. En el número cinco de la revista, de diciembre de 1931, Paz publica un artículo titulado «Ética del artista», donde expone una concepción de literatura con pretensiones de programa.[\[3\]](#03)
