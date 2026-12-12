@@ -90,3 +90,24 @@ test("plain underscores and asterisks (italics, URLs, lists) raise nothing", () 
   const after = md(FM, "Ver _El beso_, *Otro* y http://x.org/art_revistas/pr_1.\n\n* uno\n* dos\n");
   assert.deepEqual(contentChanges(md(FM), after).errors, []);
 });
+
+test("a run of escaped underscores (the bibliography dash) shows as plain underscores and raises nothing", () => {
+  const before = md(FM, "-   ____ ; _Obras_. Madrid, 2010.\n");
+  const after = md(FM, "-   \\_\\_\\_\\_ ; _Obras_. Madrid, 2010.\n");
+  assert.deepEqual(contentChanges(before, after).errors, []);
+  assert.deepEqual(contentChanges(null, after).errors, []);
+});
+
+test("an escaped asterisk used as a footnote marker raises nothing, even in a new file", () => {
+  const body = "Ver la nota[\\[\\*\\]](#*) y otra[\\[\\*\\*\\]](#**).\n\n\\[\\*\\] Primera nota.\n\n\\[\\*\\*\\] Segunda nota.\n";
+  assert.deepEqual(contentChanges(null, md(FM, body)).errors, []);
+});
+
+test("escaped italics that run over several lines of a verse are still an error", () => {
+  const after = md(FM, "Dice:\n   \\*(Hoy nuestras hijas juegan,  \n   pero otras son violadas.)\\*  \n");
+  assert.match(contentChanges(null, after).errors.join(), /escaped/i);
+});
+
+test("a single escaped underscore inside a word raises nothing", () => {
+  assert.deepEqual(contentChanges(null, md(FM, "La URL es art\\_revistas.\n")).errors, []);
+});
