@@ -198,6 +198,6 @@ Interferir o desviar esa distribución en los órdenes de representación —cre
 
 Percia, Violeta. «Reescribir las imágenes: tres intervenciones desde el arte sobre el archivo fotográfico de los pueblos originarios producido por el Estado argentino entre los años 1880–1920.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 56–77.
 
-URL: [https://hyperborea-labtis.org/es/paper/reescribir-las-imagenes](https://hyperborea-labtis.org/es/paper/reescribir-las-imagenes)
+URL: [https://hyperborea-labtis.org/es/paper/reescribir-las-imagenes](/es/paper/reescribir-las-imagenes)
 
 DOI: [https://doi.org/10.5281/zenodo.23022247](https://doi.org/10.5281/zenodo.23022247)
