@@ -46,7 +46,7 @@ const path = page === 1 ? `/${section.path}` : `/${section.path}/${page}`;
               image={p.data.heroImage}
               columns={2}
               titleLang={langIfDifferent(p, lang)}
-              eager={n === 0}
+              eager={n < 2}
               priority={n === 0}
             />
           ))

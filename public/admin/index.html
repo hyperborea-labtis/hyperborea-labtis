@@ -5,15 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex" />
     <title>Hyperborea — Content Manager</title>
+    <style>
+      /* Sveltia CMS 5.1.0 bug: on the Editorial Workflow page, .columns is a flex item without
+         min-height: 0, so it grows to the height of its longest column and .board (overflow:
+         hidden) cuts off the cards below the window: the column's own scrollbar never appears.
+         On a phone the same happens to each stacked .column. Remove once fixed upstream. */
+      .board > .columns,
+      .board > .columns > .column {
+        min-height: 0;
+      }
+    </style>
   </head>
   <body>
     <!-- Sveltia CMS (successor to Netlify/Decap CMS). Version pinned + SRI hash:
          when upgrading, re-generate the hash:
          curl -s URL | openssl dgst -sha384 -binary | openssl base64 -A -->
     <script
-      src="https://unpkg.com/@sveltia/cms@0.265.1/dist/sveltia-cms.js"
-      integrity="sha384-Rs76zb0N6jGnlNeY5H9UOm/U4X0xaxs76p99e7k97kIMkItv185KqUqGC+exMqRA"
+      src="https://unpkg.com/@sveltia/cms@5.1.0/dist/sveltia-cms.js"
+      integrity="sha384-ABYSjwcPwqnkTLOW7g8zM9++akr2UKjRPbp07+Mv3+iEBgWu+PDdbyfCPr9QPdRx"
       crossorigin="anonymous"
     ></script>
+    <!-- Our own customizations (preview styles); must load after the CMS script. -->
+    <script src="/admin/cms.js"></script>
   </body>
 </html>

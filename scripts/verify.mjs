@@ -74,7 +74,10 @@ function readEntry(file) {
   const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
   if (!m) return { file, error: "no frontmatter" };
   try {
-    return { file, data: YAML.parse(m[1]) ?? {}, body: m[2] };
+    const data = YAML.parse(m[1]) ?? {};
+    // Same rule as the content loader (src/content.config.ts): an empty slug is the file name.
+    if (typeof data.slug !== "string" || !data.slug.trim()) data.slug = path.basename(file, ".md");
+    return { file, data, body: m[2] };
   } catch (e) {
     return { file, error: "invalid YAML: " + e.message.split("\n")[0] };
   }
