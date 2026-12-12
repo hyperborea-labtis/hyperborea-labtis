@@ -170,10 +170,10 @@ Como vemos, el fenómeno de tránsito del mundo visible de la ruina al de las re
 *   Cruz A., Roberto. «Medio». _Vocabulario Crítico para los Estudios Intermediales. Hacia el estudio de las literaturas extendidas._ Eds. Susana González Aktories, Roberto Cruz Arzabal y Marisol García Walls. México: Facultad de Filosofía y Letras-UNAM, 2021. 23-36.
 *   Gell, Alfred. _Art and Agency: an Anthropological Theory._ Oxford: Clarendon Press, 1998.
 *   Gumbrecht, Hans Ulrich. _Producción de presencia: lo que el significado no puede transmitir._ Trad. Aldo Maazzucchelli. México: Universidad Iberoamericana, 2005.
-*   Hoch, Theresa. \*Rilkes Dinggedicht «Archaischer Torso Apollos». Formale und inhaltliche Analyse.\*München: Grin Verlag, 2015.
+*   Hoch, Theresa. *Rilkes Dinggedicht «Archaischer Torso Apollos». Formale und inhaltliche Analyse.*München: Grin Verlag, 2015.
 *   López, Osvaldo. _Qué es la escultura._ Buenos Aires: Colección Esquemas, 1967.
 *   Miller, Peter N. «The Culture of the Hand». _Cultural Histories of the Material World._ Ed. Peter N. Miller. Michigan: University of Michigan Press, 2013. 1-29.
-*   Rilke, Rainer. \*Nuevos poemas II. –1908– (La otra parte de los nuevos poemas).\*Trad. Federico Bermúdez-Cataño. Madrid: Hiperión, 1999.
+*   Rilke, Rainer. *Nuevos poemas II. –1908– (La otra parte de los nuevos poemas).*Trad. Federico Bermúdez-Cataño. Madrid: Hiperión, 1999.
 *   Thon, Jan-Noël. «Mediality». _The Johns Hopkins Guide to Digital Media._ Ed. Lori Emerson, Marie-Laure Ryan y Benjamin J. Robertson. Baltimore: The Johns Hopkins University Press. 2014.
 * * *
 
