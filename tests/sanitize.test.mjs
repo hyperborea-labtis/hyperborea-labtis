@@ -131,3 +131,12 @@ test("a stray & in an attribute value is encoded too, and none is encoded twice"
   assert.equal(sanitizeHtml('<a href="/x?a=1&b=2" title="A & B">x</a>'), '<a href="/x?a=1&amp;b=2" title="A &amp; B">x</a>');
   assert.equal(sanitizeHtml('<a href="/x?a=1&amp;b=2">x</a>'), '<a href="/x?a=1&amp;b=2">x</a>');
 });
+
+test("trailing spaces at the end of a line of raw HTML (the aligned block the CMS writes) are dropped", () => {
+  assert.equal(sanitizeHtml('<div class="text-align-right"> \n<p>uno</p>\n</div>'), '<div class="text-align-right">\n<p>uno</p>\n</div>');
+  assert.equal(sanitizeHtml("<p>uno  \ndos\t\n</p>"), "<p>uno\ndos\n</p>");
+});
+
+test("a space that ends an inline fragment is kept: it separates two words", () => {
+  assert.equal(sanitizeHtml("<em>uno</em> "), "<em>uno</em> ");
+});

@@ -178,7 +178,9 @@ export function sanitizeHtml(input) {
     }
     out += `<${tag}${attrs.map(([n, v]) => (v === null ? ` ${n}` : ` ${n}="${escAttr(v)}"`)).join("")}>`;
   }
-  return out + escText(html.slice(last));
+  // Spaces left at the end of a line (the CMS writes `<div class="text-align-right"> `) are invalid for the
+  // HTML validation and invisible to editors; a space that ends the fragment itself is kept (it separates words).
+  return (out + escText(html.slice(last))).replace(/[ \t]+(?=\r?\n)/g, "");
 }
 
 /**
