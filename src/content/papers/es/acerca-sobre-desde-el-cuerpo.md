@@ -1,29 +1,35 @@
 ---
-lang: "es"
-translationKey: "395"
-created: "2025-11-29T02:38:00.000Z"
-slug: "acerca-sobre-desde-el-cuerpo"
-title: "Acerca/sobre/desde el cuerpo a cuerpo con el territorio que habitamos: lecturas, alianzas y arte en Hilda Zagaglia. De lo inasible a lo visible"
-section: "Afinidades electivas"
+title: 'Acerca/sobre/desde el cuerpo a cuerpo con el territorio que habitamos: lecturas, alianzas y arte en Hilda Zagaglia. De lo inasible a lo visible'
+slug: acerca-sobre-desde-el-cuerpo
+translationKey: '395'
+created: 2025-11-29T02:38:00.000Z
+section: Afinidades electivas
 issue: 8
 issueOrder: 12
-author: "Guadalupe Garione"
-email: "guadalupegarione@mi.unc.edu.ar"
-affiliation: "Facultad de Filosofía y Humanidades, Universidad Nacional de Córdoba"
-abstract: "La reseña presenta el libro digital Hilda Zagaglia. De lo inasible a lo visible (Bosquemadura E-DITORIAL DE ARTE), que reúne fotografías, tres ensayos de especialistas, una introducción de Adriana Musitano y un texto de la artista sobre más de cuarenta años de trayectoria. A partir de la triple preposición acerca/sobre/desde con que Alejandra Ciriza caracteriza su pintura política, la autora lee la obra de Zagaglia como un modo de hacer ligado al cuerpo a cuerpo con el territorio: la dictadura, la africanidad olvidada de Alta Gracia, la violencia sobre los cuerpos femeninos, la conquista de América. Recurre a Las tretas del débil de Josefina Ludmer para pensar las travesuras que señala Natalia Encinas y el cruce entre lo personal y lo político que destaca Renato Miracco. Desde los Nuevos Materialismos, se detiene en materiales como arena, semillas, plumas y huesos como alianza entre lo humano y lo no humano."
-abstractSource: editorial
+author: Guadalupe Garione
+email: guadalupegarione@mi.unc.edu.ar
+affiliation: Facultad de Filosofía y Humanidades, Universidad Nacional de Córdoba
+abstract: ''
+abstractSource: ''
 keywords:
-  - "arte contemporáneo"
-  - "Argentina"
-  - "Hilda Zagaglia"
-  - "libros de arte"
-  - "De lo inasible a lo visible"
-  - "E-Bosquemadura"
-heroImage: "/sites/default/files/ct-paper/hilda5_1.png"
-pdf: "/sites/default/files/ct-paper/hyperborea_08_garione-acerca-sobre-desde-zagaglia.pdf"
+  - arte contemporáneo
+  - Argentina
+  - Hilda Zagaglia
+  - libros de arte
+  - De lo inasible a lo visible
+  - E-Bosquemadura
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/hilda5_1.png
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_08_garione-acerca-sobre-desde-zagaglia.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/acerca-sobre-desde-el-cuerpo
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/acerca-sobre-desde-el-cuerpo"
+lang: es
 ---
+
 * * *
 
 En el ensayo «Hilda Zagaglia: mapas, cajas, semillas y bolsas. Cartografiar el tiempo y el cuerpo», Alejandra Ciriza escribe que «Zagaglia afirma su pintura como pintura política, como una pintura movida por el deseo de pensar, sentir y producir imágenes complejas acerca/sobre/desde el cuerpo a cuerpo con el territorio que habita» (28). Llama particularmente la atención este uso de las preposiciones, este «acerca/sobre/desde» como una toma de posición, una temática y a la vez una forma de crear con la que Hilda trabaja su arte. Así como Alejandra propone que esto sucede en relación con el cuerpo, los cuerpos (de mujeres, de africanes esclavizades, de América como territorio, de la misma artista), podemos rastrear esa triple preposición en su propuesta de manera mayor, como un modo de hacer-artístico que nos permite, o al menos a mí me permitió, con ayuda de les diferentes ensayistas del libro, pensar la obra de Hilda Zagaglia.

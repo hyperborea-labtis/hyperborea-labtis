@@ -991,7 +991,7 @@ if (OFFLINE) {
     }
     const page = path.join(DIST, l, "accesibilidad.html");
     if (!fs.existsSync(page)) problems.push(`/${l}/accesibilidad does not exist`);
-    else if (!fs.readFileSync(page, "utf8").includes("mailto:admin@microagencia.com")) problems.push(`/${l}/accesibilidad does not name the contact address`);
+    else if (!fs.readFileSync(page, "utf8").includes("mailto:hyperborea@hyperborea-labtis.org")) problems.push(`/${l}/accesibilidad does not name the contact address`);
   }
   record("24. llms.txt, web manifest and accessibility statement", problems.length ? "fail" : "pass", `${links} llms.txt links, ${problems.length} problems`, problems);
 }

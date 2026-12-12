@@ -28,7 +28,7 @@ L’objectif est de respecter les [Règles pour l’accessibilité des contenus 
 
 ## Comment nous signaler un obstacle
 
-Si quelque chose ne peut pas être lu ou utilisé, écrivez-nous à [admin@microagencia.com](mailto:admin@microagencia.com). Indiquez l’adresse de la page, le problème rencontré et, si vous le souhaitez, la technologie d’assistance que vous utilisez. Nous répondrons dans les meilleurs délais et, si le contenu ne peut pas être corrigé immédiatement, nous vous proposerons une solution alternative.
+Si quelque chose ne peut pas être lu ou utilisé, écrivez-nous à [hyperborea@hyperborea-labtis.org](mailto:hyperborea@hyperborea-labtis.org). Indiquez l’adresse de la page, le problème rencontré et, si vous le souhaitez, la technologie d’assistance que vous utilisez. Nous répondrons dans les meilleurs délais et, si le contenu ne peut pas être corrigé immédiatement, nous vous proposerons une solution alternative.
 
 ## Date et révision
 
