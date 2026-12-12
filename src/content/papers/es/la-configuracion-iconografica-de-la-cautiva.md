@@ -8,7 +8,7 @@ issue: 8
 issueOrder: 1
 author: Verónica Pérez
 email: perezvl@gmail.com
-affiliation: Facultad de Filosofía y letras, Universidad de Buenos Aires
+affiliation: Facultad de Filosofía y Letras, Universidad de Buenos Aires
 abstract: Este artículo abordará la configuración iconográfica de la cautiva en el imaginario argentino del siglo XIX. El objetivo principal es establecer un diálogo entre la representación literaria, centrada en el poema «La Cautiva» (1837) de Esteban Echeverría, y las producciones pictóricas de Johann Moritz Rugendas, Juan Manuel de Blanes y Ángel Della Valle. Mediante el análisis de la transposición de este motivo central, el trabajo pretende mostrar cómo la figura de la cautiva trascendió el esteticismo romántico para operar como un instrumento clave en la construcción ideológica de la identidad nacional, revelando las tensiones sociopolíticas entre civilización y barbarie. Carta
 abstractSource: ''
 keywords:
@@ -110,7 +110,7 @@ Blanes produjo dos iconografías vinculadas con este tópico, ambas tituladas _L
 
 <figure><img src="/sites/default/files/inline-images/perez-sotelo-4-blanes.figura-4.jpg" alt="Blanes_Cautiva_1880" title="Juan Manuel Blanes. _La Cautiva_. 1880. Colección privada de Amalia Lacroze de Fortabat, Museo Fortabat, Ciudad de Buenos Aires"><figcaption>Juan Manuel Blanes. _La Cautiva_. 1880. Colección privada de Amalia Lacroze de Fortabat, Museo Fortabat, Ciudad de Buenos Aires</figcaption></figure>
 
-> La otra tela muestra a una mujer en primer plano, con las vestiduras desgarradas. Aquí, el rostro se oculta, la mujer mira hacia abajo, avergonzada, sugiriendo deshonra. Al fondo de la imagen se vislumbra una toldería.[\[9\]](#09)
+ La otra tela muestra a una mujer en primer plano, con las vestiduras desgarradas. Aquí, el rostro se oculta, la mujer mira hacia abajo, avergonzada, sugiriendo deshonra. Al fondo de la imagen se vislumbra una toldería.[\[9\]](#09)
 
 <figure><img src="/sites/default/files/inline-images/perez-sotelo-5-blanes.-figura-5.jpg" alt="Blanes_2_1880" title="Juan Manuel Blanes. _La Cautiva_. 1880. Colección privada de Amalia Lacroze de Fortabat, Museo Fortabat, Ciudad de Buenos Aires"><figcaption>Juan Manuel Blanes. _La Cautiva_. 1880. Colección privada de Amalia Lacroze de Fortabat, Museo Fortabat, Ciudad de Buenos Aires</figcaption></figure>
 
@@ -118,7 +118,7 @@ En ambas imágenes, el cuerpo de la cautiva funciona como un soporte de inscripc
 
 Las dos representaciones de Blanes tituladas _La Cautiva_, presumiblemente realizadas entre 1870–1880, leídas en el contexto de la Conquista del Desierto, parecen funcionar como una estrategia visual de instrumentalización del cuerpo femenino para justificar moral y filosóficamente el Estado-Nación moderno. Con todo, la vitalidad de esta temática de las cautivas no se agotó en las producciones iconográficas de Rugendas y Blanes. En las últimas décadas del siglo XIX, dentro del mismo registro, el canon iconográfico exhibe la figura de _la_ cautiva a través de la obra de Ángel Della Valle.
 
-## La vuelta del malón _(1892)_: la cautiva como símbolo permanente en el imaginario nacional\*\*
+## La vuelta del malón _(1892)_: la cautiva como símbolo permanente en el imaginario nacional
 
 Concebida con el propósito de ser exhibida en la Exposición Universal de Chicago (Lazzari-Lenton), en el año 1892 apareció una de las pinturas más emblemáticas del arte nacional: _La vuelta del malón_ de Ángel Della Valle.[\[10\]](#10) La pintura no solo operó como una justificación visual de la Conquista del Desierto (Malosetti, _Rapto de cautivas blancas_), sino que logró consolidarse como una pieza singular y distintiva dentro de la vasta red de textos e imágenes que, a lo largo del siglo XIX, estructuró un imaginario nacional. En este sentido, la transposición de Della Valle estuvo en consonancia con la de Blanes.
 
