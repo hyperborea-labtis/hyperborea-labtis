@@ -24,9 +24,9 @@ keywords:
 receivedDate: ''
 evaluatedDate: ''
 publishedDate: 2020-11-02
-heroImage: /sites/default/files/ct-paper/ferris_accossano.jpg
+heroImage: /sites/default/files/accossano_new.webp
 heroAlt: ''
-pdf: /sites/default/files/accossano_monstruos_new.webp
+pdf: /sites/default/files/hyperborea_03_accossano-perez_lo-que-mas-me-gusta-son-los-monstruos-de-emil-ferris.pdf
 aliases: []
 sourceUrl: https://hyperborea-labtis.org/es/paper/de-dragones-lobizones-y-calaveras-entre-lo-real-y-lo-monstruoso
 draft: false
