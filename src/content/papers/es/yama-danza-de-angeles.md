@@ -76,6 +76,6 @@ Los derechos de _Yama_ pertenecen al Dr. Alberto Honik, un derviche cuyo oasis n
 
 Guzmán, Rubén. «_Yama_, una danza de ángeles.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 165–169.
 
-URL: [https://hyperborea-labtis.org/es/paper/yama-una-danza-de-angeles](https://hyperborea-labtis.org/es/paper/yama-una-danza-de-angeles)
+URL: [https://hyperborea-labtis.org/es/paper/yama-una-danza-de-angeles](/es/paper/yama-una-danza-de-angeles)
 
 DOI: [https://doi.org/10.5281/zenodo.23888971](https://doi.org/10.5281/zenodo.23888971)
