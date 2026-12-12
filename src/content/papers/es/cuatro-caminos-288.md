@@ -47,6 +47,10 @@ Miguel Abuelo
 
 </div>
 
+<br>
+
+<br>
+
 ## 1
 
 Árbol del pájaro perdido:  
@@ -499,8 +503,8 @@ buscando el cuerno mustio del amanecer.
 ¿No volveremos al nogal de Carolina,  
 a la ribera de brazos imprecisos?  
 
-                          *(Hoy nuestras hijas juegan con el viento,  
-                          pero otras son violadas y enterradas.)*  
+                          \*(Hoy nuestras hijas juegan con el viento,  
+                          pero otras son violadas y enterradas.)\*  
 
 Visiones van, visiones vienen.  
 
@@ -663,5 +667,7 @@ La soledad es un estado, una decisión o una fortuna. Surge y alimenta espacios 
 Referencia electrónica || Stein, Tadeo P. «Cuatro caminos». _Hyperborea. Revista de ensayo y creación_. 5 (2022): 163-186. [https://www.hyperborea-labtis.org/es/paper/cuatro-caminos-288](/es/paper/cuatro-caminos-288)
 
 DOI: [https://doi.org/10.5281/zenodo.7020079](https://doi.org/10.5281/zenodo.7020079)
+
+<br>
 
 _Imagen superior: © Helmut Corcova_
