@@ -1,30 +1,44 @@
 ---
-lang: "es"
-translationKey: "352"
-created: "2024-11-05T19:21:00.000Z"
-slug: "noche-de-reyes-poemas-352"
-title: "Noche de Reyes. Poemas"
-section: "Manet et manebit"
+title: Noche de Reyes. Poemas
+slug: noche-de-reyes-poemas-352
+translationKey: '352'
+created: 2024-11-05T19:21:00.000Z
+section: Manet et manebit
 issue: 7
 issueOrder: 11
-author: "Jorge Luis Arcos La Rosa"
-abstract: "Selección de tres poemas de Jorge Luis Arcos La Rosa titulados Noche de Reyes, con epígrafe de Fina García-Marruz. El primero enumera visiones de una noche antigua y onírica y culmina en el canto de José el carpintero. El segundo, fechado en 2006, evoca a alguien que huye a España, entre bares, sombras de la infancia, la Divina Comedia ilustrada por Doré y referencias a Casal y Gorostiza. El tercero, con epígrafe de Lezama Lima, presenta a un dios sin rostro que regala el insomnio y ordena cantar la noche."
-abstractSource: editorial
+author: Jorge Luis Arcos La Rosa
+email: ''
+affiliation: ''
+abstract: ''
+abstractSource: ''
 keywords:
-  - "Jorge Arcos La Rosa"
-  - "Noche de Reyes"
-  - "Poesía latinoamericana"
-  - "Literatura contemporánea"
-  - "Fina García-Marruz"
-heroImage: "/sites/default/files/ct-paper/arcos_munch.png"
-pdf: "/sites/default/files/ct-paper/hyperborea_07_arcos-noche_de_reyes.pdf"
+  - Jorge Arcos La Rosa
+  - Noche de Reyes
+  - Poesía latinoamericana
+  - Literatura contemporánea
+  - Fina García-Marruz
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/arcos_munch.png
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_07_arcos-noche_de_reyes.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/noche-de-reyes-poemas-352
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/noche-de-reyes-poemas-352"
+lang: es
 ---
+
 * * *
 
-*(es el rastro de los reyes en la arena lo que hemos perdido)  
-Fina García-Marruz*
+<div class="text-align-right">
+
+_(es el rastro de los reyes en la arena lo que hemos perdido)_  
+_Fina García-Marruz_
+
+</div>
+
+<br>
 
 ## Noche de Reyes
 
@@ -37,17 +51,25 @@ abrir la puerta hacia el prado donde relincha el unicornio
 cerrar las puertas del reino, las altas puertas de cuerno  
 porque en la antigua noche de reyes no rodean al niño las ofrendas  
 y José el carpintero canta, suavemente inclinado, como un pobre:  
-*Quiero la espada más blanca, el toro blanco, la noche blanca  
-Quiero el rostro que soporte la luna  
-Quiero el pájaro, la hoguera, el crepúsculo, la estrella  
-Quiero hacerme transparente en el valle de las ofrendas  
-Quiero el bosque donde vuelva a ser niño  
-Quiero escuchar el murmullo de las piedras  
-Quiero soñar melancólicos jardines inacabables  
-¡Oh niño oscuro y remoto, oh reyes bellos y lentos!  
-¡Oh criaturas de arena, dadme ese conocimiento!*
+_Quiero la espada más blanca, el toro blanco, la noche blanca_  
+_Quiero el rostro que soporte la luna_  
+_Quiero el pájaro, la hoguera, el crepúsculo, la estrella_  
+_Quiero hacerme transparente en el valle de las ofrendas_  
+_Quiero el bosque donde vuelva a ser niño_  
+_Quiero escuchar el murmullo de las piedras_  
+_Quiero soñar melancólicos jardines inacabables_  
+_¡Oh niño oscuro y remoto, oh reyes bellos y lentos!_  
+_¡Oh criaturas de arena, dadme ese conocimiento!_
+
+<br>
+
+<div class="text-align-center">
 
 ⧽⧼⧽⧼
+
+</div>
+
+<br>
 
 ## Noche de Reyes
 
@@ -74,22 +96,32 @@ Los gatos que naufragaban en tu patio antes de poder abrir los ojos a la luz
 Y el eco de los caracoles que anhelaban regresar al mar  
 Pero llegaste con los pulmones llenos de una baba sombría  
 Pero llegaste como un réprobo al castillo que no reconoce tu niñez  
-*Lo sombrío, lo sombrío*, todo el mundo veía en tus ojos lo sombrío  
-Por eso reposaba sobre la mesita de tu infancia *La Divina Comedia*  
+_Lo sombrío, lo sombrío_, todo el mundo veía en tus ojos lo sombrío  
+Por eso reposaba sobre la mesita de tu infancia _La Divina Comedia_  
 El niño se comía las imágenes eróticas de Gustavo Doré  
 Esas sombras dolientes te avasallaron  
 Ahora solo copulas con esas sombras en una noche pánica  
 (La noche de las noches, imposible, secreta)  
 Y te sientas en la barra de un bar y eludes los licores fuertes
 
-*19 de julio, 2006*
+<div class="text-align-right">
+
+19 de julio, 2006
+
+</div>
+
+<div class="text-align-center">
 
 ⧽⧼⧽⧼
 
+</div>
+
+<br>
+
 ## Noche de Reyes da capo
 
-*Luz en lo infuso, luz con el daimon,  
-Para descifrar la sangre y la noche de las empalizadas.*  
+_Luz en lo infuso, luz con el daimon,_  
+_Para descifrar la sangre y la noche de las empalizadas._  
 José Lezama Lima, «Himno para la luz nuestra», Dador
 
 Él es el dios sin rostro  
@@ -121,7 +153,7 @@ Epístolas suicidas
 Las letras como nadas
 
 Hay que cantar  
-*(da capo)*  
+_(da capo)_  
 La noche de las noches  
 La imposible  
 Secreta  
@@ -139,26 +171,28 @@ De las letras errantes
 Me abandonó en el mar  
 Dilatado y furioso  
 Frente a la absorta playa  
-La de *mental orilla*  
+La de _mental orilla_  
 Arena ensangrentada  
 De cangrejos translúcidos
 
 La playa de las noches  
 La de las soledades
 
+<br>
+
 * * *
 
 ## Sobre el autor
 
-**Jorge Luis Arcos La Rosa** (La Habana, 1956) es una de las voces más destacadas de la poesía y el ensayo de nuestros días. Exiliado en España entre 2004 y 2010, obtuvo el título de Doctor en Letras por la Universidad Complutense de Madrid. Anteriormente, desarrolló una extensa carrera académica y literaria en Cuba, donde se graduó en Lengua y Literatura Hispánicas en la Universidad de La Habana. Allí fue profesor en la misma universidad y el Instituto Superior de Arte e investigador en el Instituto de Literatura y Lingüística. Director de la revista *Unión*, órgano de la Unión Nacional de Escritores y Artistas de Cuba (UNEAC), también presidió la Cátedra de Estudios Iberoamericanos José Lezama Lima en la Fundación Pablo Milanés. Ha publicado varios libros de ensayos que han merecido numerosos premios, como: *En torno a la obra poética de Fina García Marruz* (La Habana, 1990), *La solución unitiva. Sobre el pensamiento poético de José Lezama Lima* (La Habana, 1990), *Kaleidoscopio. La poética de Lorenzo García Vega* (Madrid, 2012) y «El castigo \[Relato caleidoscópico\]» (Premio Franz Kafka de Ensayo/Testimonio, 2023). Su obra poética también ha recibido importantes premios y distinciones, como: *Conversación con un rostro nevado* (1993) (Premio Luis Rogelio Nogueras), *De los ínferos* (1999) (Premio Internacional de Poesía Rafael Pocaterra) y La avidez del halcón (2002) (Premio Internacional de Poesía Centenario de Rafael Alberti). Desde el año 2010 reside en la ciudad de S. C. de Bariloche en la Patagonia argentina, donde es profesor e investigador en la Sede Andina de la Universidad Nacional de Río Negro.
+**Jorge Luis Arcos La Rosa** (La Habana, 1956) es una de las voces más destacadas de la poesía y el ensayo de nuestros días. Exiliado en España entre 2004 y 2010, obtuvo el título de Doctor en Letras por la Universidad Complutense de Madrid. Anteriormente, desarrolló una extensa carrera académica y literaria en Cuba, donde se graduó en Lengua y Literatura Hispánicas en la Universidad de La Habana. Allí fue profesor en la misma universidad y el Instituto Superior de Arte e investigador en el Instituto de Literatura y Lingüística. Director de la revista _Unión_, órgano de la Unión Nacional de Escritores y Artistas de Cuba (UNEAC), también presidió la Cátedra de Estudios Iberoamericanos José Lezama Lima en la Fundación Pablo Milanés. Ha publicado varios libros de ensayos que han merecido numerosos premios, como: _En torno a la obra poética de Fina García Marruz_ (La Habana, 1990), _La solución unitiva. Sobre el pensamiento poético de José Lezama Lima_ (La Habana, 1990), _Kaleidoscopio. La poética de Lorenzo García Vega_ (Madrid, 2012) y «El castigo [Relato caleidoscópico]» (Premio Franz Kafka de Ensayo/Testimonio, 2023). Su obra poética también ha recibido importantes premios y distinciones, como: _Conversación con un rostro nevado_ (1993) (Premio Luis Rogelio Nogueras), _De los ínferos_ (1999) (Premio Internacional de Poesía Rafael Pocaterra) y La avidez del halcón (2002) (Premio Internacional de Poesía Centenario de Rafael Alberti). Desde el año 2010 reside en la ciudad de S. C. de Bariloche en la Patagonia argentina, donde es profesor e investigador en la Sede Andina de la Universidad Nacional de Río Negro.
 
 * * *
 
 ## Referencia electrónica
 
-Arcos La Rosa, Jorge Luis. «Noche de Reyes.» *Hyperborea. Revista de ensayo y creación*, no 7, 2024, pp. 146-152, [https://www.hyperborea-labtis.org/es/paper/noche-de-reyes-poemas-352](/es/paper/noche-de-reyes-poemas-352)  
+Arcos La Rosa, Jorge Luis. «Noche de Reyes.» _Hyperborea. Revista de ensayo y creación_, no 7, 2024, pp. 146-152, [https://www.hyperborea-labtis.org/es/paper/noche-de-reyes-poemas-352](/es/paper/noche-de-reyes-poemas-352)  
 DOI: [https://doi.org/10.5281/zenodo.13916473](https://doi.org/10.5281/zenodo.13916473)
 
 * * *
 
-*Imagen superior: detalle de* Noche estrellada *de Edvard Munch*, 1893.
+_Imagen superior: detalle de_ Noche estrellada _de Edvard Munch_, 1893.

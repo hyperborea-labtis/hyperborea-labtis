@@ -1,28 +1,36 @@
 ---
-lang: "es"
-translationKey: "290"
-created: "2022-12-12T16:00:00.000Z"
-slug: "apostilla-la-traduccion-290"
-title: "Apostilla a la traducción de \"The Tribute to Everyday Reality in José Lezama Lima's Fragmentos a su imán\" de Robyn R. Lutz"
-section: "41º 9’ S 71º 8’ W"
+title: Apostilla a la traducción de "The Tribute to Everyday Reality in José Lezama Lima's Fragmentos a su imán" de Robyn R. Lutz
+slug: apostilla-la-traduccion-290
+translationKey: '290'
+created: 2022-12-12T16:00:00.000Z
+section: 41º 9’ S 71º 8’ W
 issue: 5
 issueOrder: 12
-author: "Daniela Chazarreta"
-abstract: "Apostilla de Daniela Chazarreta a la traducción de «The Tribute to Everyday Reality in José Lezama Lima's Fragmentos a su imán», de Robyn R. Lutz. Según Lutz, el poemario póstumo indaga los lazos entre lo sobrenatural y lo cotidiano desde imaginarios católicos y orientales. La apostilla destaca la casa, recinto de la intimidad y el auto-exilio, como espacio mágico que habilita una nueva modalidad del repliegue barroco, y vincula esa prioridad del espacio privado con la transformación del espacio público tras la Revolución de 1959, que en Lezama deriva en un exilio interior."
-abstractSource: editorial
+author: Daniela Chazarreta
+email: ''
+affiliation: ''
+abstract: ''
+abstractSource: ''
 keywords:
-  - "literatura hispanoamericana"
-  - "Daniela Chazarreta"
-  - "José Lezama Lima"
-  - "Fragmentos a su imán"
-  - "Robyn R. Lutz"
-  - "Poesía"
-  - "Traducción"
-heroImage: "/sites/default/files/ct-paper/chazarreta_helmut.jpg"
-pdf: "/sites/default/files/ct-paper/hyperborea_05_chazarreta-apostilla-a-traduccion.pdf"
+  - literatura hispanoamericana
+  - Daniela Chazarreta
+  - José Lezama Lima
+  - Fragmentos a su imán
+  - Robyn R. Lutz
+  - Poesía
+  - Traducción
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/chazarreta_helmut.jpg
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_05_chazarreta-apostilla-a-traduccion.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/apostilla-la-traduccion-290
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/apostilla-la-traduccion-290"
+lang: es
 ---
+
 * * *
 
 La traducción de «The Tribute to Everyday Reality in José Lezama Lima's *Fragmentos a su imán*», de Robyn R. Lutz, constituye un aporte sustantivo a la crítica de este gran poeta cubano, José Lezama Lima. El poemario, póstumo, evoca según Lutz una indagación en lo concerniente a los lazos entre lo sobrenatural y lo cotidiano: en este contexto, la poesía enhebra diversas propuestas estéticas que buscan responder y configurar los enlaces mencionados a partir de imaginarios que se erigen desde lo católico y lo oriental, tamizados por la hibridación propia de la estética del poeta.

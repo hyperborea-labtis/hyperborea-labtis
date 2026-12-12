@@ -1,34 +1,42 @@
 ---
-lang: "es"
-translationKey: "159"
-created: "2019-10-21T05:43:54.000Z"
-slug: "historia-natural-y-mitica-de-los-elefantes-de-jose-emilio-burucua-y-nicolas-kwiatkowski-159"
-title: "Historia natural y mítica de los elefantes de José Emilio Burucúa y Nicolás Kwiatkowski"
-section: "Afinidades electivas"
+title: Historia natural y mítica de los elefantes de José Emilio Burucúa y Nicolás Kwiatkowski
+slug: historia-natural-y-mitica-de-los-elefantes-de-jose-emilio-burucua-y-nicolas-kwiatkowski-159
+translationKey: '159'
+created: 2019-10-21T05:43:54.000Z
+section: Afinidades electivas
 issue: 2
 issueOrder: 19
-author: "Ana Lía Gabrieloni"
-abstract: "La reseña presenta Historia natural y mítica de los elefantes de José Emilio Burucúa y Nicolás Kwiatkowski (Ampersand, 2019), que reúne fuentes textuales y un amplio repertorio iconográfico para reconstruir la historia natural y simbólica de estos animales desde la Antigüedad hasta el siglo XIX, a través de Europa, América, África, la India y el lejano Oriente. Según la reseña, los autores buscan en esa cultura pasada fuentes para una relación menos destructiva con estos animales, amenazados de extinción. Se recorren los capítulos del libro: los elefantes de Roma y del Renacimiento, como Hanno, obsequiado al papa León X; los autores griegos y latinos; la identificación del elefante con Cristo; su presencia en Montaigne y Burton; los testimonios de exploradores; el giro empírico de la Ilustración, y un excursus sobre la ciencia y las mitologías de la India. La reseña valora los recursos editoriales del volumen y lo considera un manifiesto a favor de la vida."
-abstractSource: editorial
+author: Ana Lía Gabrieloni
+email: ''
+affiliation: ''
+abstract: ''
+abstractSource: ''
 keywords:
-  - "Historia natural y mítica de los elefantes"
-  - "José Emilio Burucúa"
-  - "Nicolás  Kiatkowski"
-  - "Ampersand"
-  - "historia cultural"
-  - "écfrasis"
-  - "textos e imágenes"
-  - "América y Europa"
-  - "Asia y África"
-  - "biodiversidad"
-  - "Renacimiento"
-  - "siglo XVIII"
-  - "Nachbelen"
-heroImage: "/sites/default/files/ct-paper/resenia_to_be_gabrieloni.jpg"
-pdf: "/sites/default/files/ct-paper/hyperborea_02-gabrieloni-historia_natural_mitica_elefantes_4.pdf"
+  - Historia natural y mítica de los elefantes
+  - José Emilio Burucúa
+  - Nicolás  Kiatkowski
+  - Ampersand
+  - historia cultural
+  - écfrasis
+  - textos e imágenes
+  - América y Europa
+  - Asia y África
+  - biodiversidad
+  - Renacimiento
+  - siglo XVIII
+  - Nachbelen
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/resenia_to_be_gabrieloni.jpg
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_02-gabrieloni-historia_natural_mitica_elefantes_4.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/historia-natural-y-mitica-de-los-elefantes-de-jose-emilio-burucua-y-nicolas-kwiatkowski-159
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/historia-natural-y-mitica-de-los-elefantes-de-jose-emilio-burucua-y-nicolas-kwiatkowski-159"
+lang: es
 ---
+
 * * *
 
 ## *El elefante como «símbolo de lo bueno de la humanidad»* [\[1\]](#01) 
