@@ -52,7 +52,11 @@ El camino errado y la decadencia del cine comenzaron en el momento en que el cin
 
 El cine sería miserable y quedaría demostrada su esterilidad, si no fuera capaz de generar por sí mismo sus obras. Entonces, antes de quitar las capas que rodean la esencia de la obra cinematográfica, habrá que recapacitar sobre la casi olvidada esencia original del cine.
 
-![separador](/sites/default/files/inline-images/ddfa70c96a98f63f12cca83e58abdd3d.png)
+<div class="text-align-center">
+
+✴︎✴︎
+
+</div>
 
 Cuando el hombre verdaderamente quiere ver obras de teatro pues entonces va al teatro, no al cine. Entonces, ¿qué es lo que quiere en el cine?
 
@@ -68,7 +72,12 @@ El hombre ve pasar todos los días a toda velocidad al rico en su auto; pero có
 
 Y quizá deban resignarse los amigos serios del arte con el penoso reconocimiento de que el individuo que va al cine busca en él lo extraordinario, lo exagerado, más allá de lo exacto real busca lo grotesco, sobre todo aquello que se ha dado en llamar _Kitsch_. Uno debe acostumbrarse a la idea de que nunca podrá ser erradicado el Kitsch de la humanidad. Después de habernos esforzado durante decenios en alejarlo del teatro ahora renace en el cine. Debemos convencernos de que si no hubiera surgido el cine, el pueblo habría vuelto a encontrar el Kitsch expulsado de la escena teatral en otro lugar (de hecho, en la opereta) —así como otras manifestaciones del arte expulsadas del escenario encontraron su lugar en la _variété_. Incluso podrá ser ventajoso para un reflorecimiento del arte dramático serio que aquellos que antaño buscaban el Kitsch en el teatro ahora vayan al cine: la vuelta al mundo en 80 días, obras de transformación y dramas policiales ya nadie querrá verlos en el teatro sino sólo en el cine.
 
-![separador](/sites/default/files/inline-images/ddfa70c96a98f63f12cca83e58abdd3d.png)
+<div class="text-align-center">
+
+✴︎✴︎
+
+</div>
+
 
 Ahora bien, quienes se oponen al cine tengan a bien pensar en esto: ¿no es acaso algo extraordinario si pequeños comerciantes u operarios que día tras día están parados en sus tiendas o, respectivamente, detrás de sus máquinas, si señoras de edad, aplastadas y desgastadas por una vida insatisfecha, si delicadas empleadas y gruesas niñeras, colmadas de una vida que no pueden vivir plenamente, si personas ricas y poetas casi ahogados por la vida vivida —son arrancados repentinamente de la monotonía de sus horas gracias a una película? —ellas creen (mientras se hunde el mundo cotidiano) que sus corazones son llevados por ángeles al cielo o que los diablos estrangulan sus almas en el purgatorio, tal que brotan lágrimas de los ojos que en otros momentos parecen indiferentes o solo curiosos y su ánimo conturbado halla recién la paz ante un paisaje marino apacible de arbustos movidos por la brisa y olas suaves y pacíficas que se acercan rodando lentamente.
 
@@ -80,7 +89,12 @@ O sea, lo que desea alcanzar el arte más encumbrado (¡oh Aristóteles, Lessing
 
 Y no será culpa del hombre que, desde siempre, la mayor parte de la humanidad —incluso en culturas muy evolucionadas— reaccione más rápidamente a esas estimulaciones groseras que al arte más encumbrado.
 
-![separador](/sites/default/files/inline-images/ddfa70c96a98f63f12cca83e58abdd3d.png)
+<div class="text-align-center">
+
+✴︎✴︎
+
+</div>
+
 
 Entonces, si un espectador desea ver otra cosa que no sea algo documental-real, ¿cómo han de estar configuradas estas otras obras? Habrá que saciar el ansia de conocimiento, unido a aquello que le provoca conmoción o diversión por cuestiones del destino humano. Aquello que atrae nuestros sentidos: bellos y extraños paisajes, cultura social, ambientes vistosos y raros, situaciones grotescas, instituciones y pueblos desconocidos —lo maravilloso debe ser entrelazado y vivificado por aquello que despierta nuestros corazones: el destino humano, la acción del hombre, historias de amor, traición, sacrificio, intrigas, una visión alegre de mundo, una tristeza que cala profundo, tensiones, aventuras y tranquilidad.
 
@@ -94,7 +108,12 @@ El tercer medio de expresión que usa el cine es la situación, el truco. Nos pr
 
 Y lo que aglutina estos tres medios de expresión es el hombre y su destino. El hombre activo, el destino del hombre, anuda la obra cinematográfica a partir del medio, el movimiento y la situación. Su participación y emoción en relación a la película recién se maximiza cuando encuentra a su congénere, amado u odiado, en los paisajes, en los cuartos o en situaciones o movimientos peligrosos y grotescos. Pues las aventuras del hombre en la película pasan a ser las propias. Y así es como la obra cinematográfica debe impulsar y tratar de saciar la avidez negada en todo hombre de experimentar la vida, de abarcar todos los destinos del ser humano y del mundo…
 
-![separador](/sites/default/files/inline-images/ddfa70c96a98f63f12cca83e58abdd3d.png)
+<div class="text-align-center">
+
+✴︎✴︎
+
+</div>
+
 
 Estas opiniones representan las reflexiones de un sujeto individual. No surgieron de los debates compartidos entre los diferentes autores de este Libro del Cine ni tampoco les fueron distribuidas como prescripción programática básica. A pesar de ello, las obras cinematográficas de los autores de este libro, que residen en lugares muy heterogéneos de Europa, confirman los resultados de esta Introducción.
 
@@ -117,6 +136,10 @@ Por eso, en realidad, da lo mismo si estas obras han de centellear alguna vez en
 [2] _N. del T.:_ hoy Podmokle Wielkie, Polonia. Se nombra esta ciudad como lugar mínimo, poco conocido.
 
 [3] _N. del T.:_ el sustantivo _Bewegung_ en alemán puede significar «movimiento» pero también «emoción».
+
+<br>
+
+<br>
 
 Traducción: Enrique Bein
 
