@@ -61,6 +61,6 @@ Reyes Macaya, Rodolfo. _Yanacona._ Cuadro de Tiza, 2019.
 
 Labarca, Nicolás. «"Deja contártelo como si deslizara / otra lengua por tu piel". Sobre _Yanacona_ de Rodolfo Reyes Macaya.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 170–173.
 
-URL: [https://hyperborea-labtis.org/es/paper/deja-contartelo-como-si-deslizara](https://hyperborea-labtis.org/es/paper/deja-contartelo-como-si-deslizara)
+URL: [https://hyperborea-labtis.org/es/paper/deja-contartelo-como-si-deslizara](/es/paper/deja-contartelo-como-si-deslizara)
 
 DOI: [https://doi.org/10.5281/zenodo.23889444](https://doi.org/10.5281/zenodo.23889444)
