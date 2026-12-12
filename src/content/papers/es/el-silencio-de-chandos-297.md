@@ -1,28 +1,36 @@
 ---
-lang: "es"
-translationKey: "297"
-created: "2022-12-12T12:30:00.000Z"
-slug: "el-silencio-de-chandos-297"
-title: "El silencio de Chandos"
-section: "Afinidades electivas"
+title: El silencio de Chandos
+slug: el-silencio-de-chandos-297
+translationKey: '297'
+created: 2022-12-12T12:30:00.000Z
+section: Afinidades electivas
 issue: 5
 issueOrder: 16
-author: "Rodolfo Reyes Macaya"
-abstract: "La reseña presenta la nueva traducción de la Carta de Lord Chandos (1902) de Hugo von Hofmannsthal, realizada por Nicolás Trujillo Osorio y publicada en 2021 por Cuadro de tiza ediciones en Santiago de Chile, e incorpora informaciones del traductor. Sitúa la Carta, en la que un poeta renuncia a la actividad literaria ante la insuficiencia de la palabra, en la Viena finisecular de los Habsburgo y en la crisis de la representación que atraviesa a Musil, Kafka o Wittgenstein, y la vincula con los silencios de Hölderlin y Rimbaud y con su anacronismo. Expone luego, según Trujillo, la afinidad del texto con los giros lingüístico, pragmático e icónico de la filosofía y los problemas de traducirlo: el tiempo, las peculiaridades del alemán y del castellano y la contradicción de escribir sobre la imposibilidad de escribir. Concluye que la Carta es una puerta de entrada al trabajo del pensar."
-abstractSource: editorial
+author: Rodolfo Reyes Macaya
+email: ''
+affiliation: ''
+abstract: ''
+abstractSource: ''
 keywords:
-  - "Hugo von Hofmannsthal"
-  - "Carta de Lord Chandos"
-  - "Nicolás Trujillo Osorio"
-  - "Traducción"
-  - "Rodolfo Reyes Macaya"
-  - "Viena fin-de-siècle"
-  - "Ensayo"
-heroImage: "/sites/default/files/ct-paper/reyes_imagen-2.png"
-pdf: "/sites/default/files/ct-paper/hyperborea_05_reyes-el_silencio_de_chandos.pdf"
+  - Hugo von Hofmannsthal
+  - Carta de Lord Chandos
+  - Nicolás Trujillo Osorio
+  - Traducción
+  - Rodolfo Reyes Macaya
+  - Viena fin-de-siècle
+  - Ensayo
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/reyes_imagen-2.png
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_05_reyes-el_silencio_de_chandos.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/el-silencio-de-chandos-297
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/el-silencio-de-chandos-297"
+lang: es
 ---
+
 * * *
 
 ### *Nueva edición de Hugo von Hofmannsthal,* Carta de Lord Chandos *(Santiago de Chile, 2021) y conversaciones con el traductor, Nicolás Trujillo Osorio*
