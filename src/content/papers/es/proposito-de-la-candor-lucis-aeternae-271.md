@@ -96,7 +96,13 @@ A decir verdad, fueron la pintura y el dibujo del siglo XV las prácticas artís
 
 2) Los dibujos de Sandro Botticelli para cada canto del poema, trazados alrededor de 1485, donde fueron representados: el recinto laberíntico del Limbo en la gran escena de la topografía infernal (fig. 2); el perfil de las murallas de Dite en la ilustración correspondiente al canto VIII del _Infierno_ (fig. 3); [\[1\]](#01) la puerta del Purgatorio y su ángel portero en el dibujo para el canto IX del _Purgatorio_ (fig. 4); los relieves en el flanco marmóreo de la montaña del _Purgatorio_, que figuran las escenas de la Anunciación, el Transporte del Arca de la Alianza y la humildad de Trajano, relatadas en el canto X (fig. 5); la aparición de Matilde en el Paraíso terrestre, desplegada en el canto XXVIII del _Purgatorio_ (fig. 6); seguida por la escena de la aparición de Beatriz en el carro triunfal tirado por el grifo, tal cual se describe en el canto XXX (fig. 7); el descubrimiento de las chispas de las almas en el cielo de Venus, narrado en el canto VIII del _Paraíso_ (fig. 8) ; y el gran coro de ángeles cuyas miradas y cantos se dirigen hacia el Punto inmóvil, señalado por Beatriz en el canto XXVIII del _Paraíso_ (fig. 9).
 
-<figure><img src="/sites/default/files/Burucua1_new.webp" alt=""><figcaption>Figs. 1 y 2 (detalle)</figcaption></figure>
+<figure><img src="/sites/default/files/Burucua1_new.webp" alt=""><figcaption>Figura 1 (y detalle)</figcaption></figure>
+
+<br>
+
+<figure><img src="/sites/default/files/burucua2_new.webp" alt=""><figcaption>Figura 2 (y detalle)</figcaption></figure>
+
+<br>
 
 <table align="center" border="0" cellpadding="1" cellspacing="1" style="width: 1100px;"><tbody><tr><td><figure role="group" class="caption caption-img align-left"><img alt="figura3" data-entity-type="file" data-entity-uuid="944c6ef1-c1af-41d7-ade4-dc5a739394ca" src="/sites/default/files/inline-images/fig.-03-botticelli_inferno_8.jpg"><figcaption>Figura 3</figcaption></figure><p>&nbsp;</p></td><td><figure role="group" class="caption caption-img align-right"><img alt="figura4" data-entity-type="file" data-entity-uuid="357721de-c999-420c-87cf-7a308caad14a" src="/sites/default/files/inline-images/fig.-04-botticelli_purgatorio_9.jpg"><figcaption>Figura 4</figcaption></figure><p>&nbsp;</p></td></tr><tr><td><figure role="group" class="caption caption-img align-center"><img alt="Figura5" data-entity-type="file" data-entity-uuid="404110e1-4e8e-477d-94a8-6a29ef8d882a" src="/sites/default/files/inline-images/fig.-05-sandro_botticelli_-_purgatory_x_-berlin.jpg"><figcaption>Figura 5</figcaption></figure><p>&nbsp;</p></td><td><figure role="group" class="caption caption-img align-center"><img alt="Figura 6" data-entity-type="file" data-entity-uuid="bb225359-e889-4209-8099-cc864e065863" src="/sites/default/files/inline-images/fig.-06-botticelli_purgatorio_28.jpg"><figcaption>Figura 6</figcaption></figure><p>&nbsp;</p></td></tr><tr><td><figure role="group" class="caption caption-img align-center"><img alt="figura7" data-entity-type="file" data-entity-uuid="a38b1690-2b85-4681-bbab-cef3452c66d9" src="/sites/default/files/inline-images/fig.-07-botticelli_purgatorio_30.jpg"><figcaption>Figura 7</figcaption></figure><p>&nbsp;</p></td><td><figure role="group" class="caption caption-img align-center"><img alt="figura8" data-entity-type="file" data-entity-uuid="e1740ba9-9218-4858-856c-8cbafb618231" height="353" src="/sites/default/files/inline-images/fig.-08-botticelli_paradiso_8.jpg" width="511"><figcaption>Figura 8</figcaption></figure><p>&nbsp;</p></td></tr><tr><td colspan="2"><figure role="group" class="caption caption-img align-center"><img alt="Figura9" data-entity-type="file" data-entity-uuid="ae6d6517-cb17-40d1-b8cd-c459657ba5a1" height="377" src="/sites/default/files/inline-images/fig.-09-botticelli_paradiso_28.jpg" width="550"><figcaption>Figura 9</figcaption></figure><p>&nbsp;</p></td></tr></tbody></table>
 
@@ -169,5 +175,7 @@ No me llegó a tiempo la versión de Fernández Speier para tomar de ella las ci
 
 Burucúa, José Emilio. «A propósito de la _Candor lucis aeternae_. Una aproximación iconográfica». _Hyperborea. Revista de ensayo y creación._ 5 (2022): 12-30. [https://www.hyperborea-labtis.org/es/paper/proposito-de-la-candor-lucis-aeternae-271](/es/paper/proposito-de-la-candor-lucis-aeternae-271)  
 DOI: [https://doi.org/10.5281/zenodo.7019947](https://doi.org/10.5281/zenodo.7019947)
+
+<br>
 
 _Imagen superior: detalle de la estatua del Dante, Enrico Pazzi (1865)_
