@@ -210,7 +210,9 @@ Mar del Plata, noviembre de 1997
 
 [3] Aparente confusión entre _La Maison de rendez-vous_ (1965) publicado por Barral (Barcelona, 1970) en traducción de Fernando Arévalo y, más tarde, por Anagrama (Barcelona, 1990) en traducción de Josep Escué y _Dans le labyrinthe_ (1959), que había sido traducido por Miguel Ángel Asturias y Blanca de Asturias y publicado en Argentina por la editorial Losada (Buenos Aires, 1962). Rigurosamente hablando, tal vez todas estas traducciones podían encontrarse en Argentina, la confusión concierne exclusivamente a los nombres de los traductores.
 
-* * *
+<br>
+
+<br>
 
 Transcripción y revisión general: Rubén Guzmán 
 
@@ -230,4 +232,4 @@ DOI: [https://doi.org/10.5281/zenodo.8401037](https://doi.org/10.5281/zenodo.840
 
 <br>
 
-_Fotografía superior: Rubén Guzmán © 1997_
+_Fotografía de Alain Robbe-Grillet: Rubén Guzmán © 1997_
