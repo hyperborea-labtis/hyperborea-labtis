@@ -72,9 +72,9 @@ _Acontece_ se desarrolló en un universo espacial particular, con pocas líneas 
 
 Esta puesta en escena nace del movimiento puro, no hay una intención narrativa, el movimiento construye la propuesta al vincularse con la profundidad metafórica que propone la fisicalidad de la estructura espacial, dejando en evidencia, por un lado, imposibilidades y potencias; por otro, el registro del tiempo hecho cuerpo.
 
-![Dos intérpretes sobre el borde de una rampa oscura frente a un muro gris iluminado con luz violeta y verde, proyectando sombras de colores: a la izquierda una figura agachada con un brazo alzado y a la derecha otra sentada en postura abierta con los brazos extendidos.](/sites/default/files/Pellerano%20fig%202.webp "Pellerano fig 1")
+![Dos intérpretes sobre el borde de una rampa oscura frente a un muro gris iluminado con luz violeta y verde, proyectando sombras de colores: a la izquierda una figura agachada con un brazo alzado y a la derecha otra sentada en postura abierta con los brazos extendidos.](/sites/default/files/Pellerano%20fig%202.webp)
 
-![Escena escénica con iluminación violeta y verde sobre una rampa oscura frente a un muro gris: una persona cuelga invertida sostenida por otra, y una tercera permanece sentada al borde con los brazos extendidos entre sombras proyectadas.](/sites/default/files/Pellerano%20fig%201.webp "Pellerano fig 2")
+![Escena escénica con iluminación violeta y verde sobre una rampa oscura frente a un muro gris: una persona cuelga invertida sostenida por otra, y una tercera permanece sentada al borde con los brazos extendidos entre sombras proyectadas.](/sites/default/files/Pellerano%20fig%201.webp)
 
 Las creadoras afirman haberse propuesto abordar la noción de tiempo desde lo físico. Y, en este sentido, enfatizaron no un análisis de tipo intelectual sobre aquello que el tiempo _sea_, sino el fluir del tiempo en la sensibilidad, en un presente —continuo— donde la única realidad sea el cuerpo. El tiempo se convierte en materia maleable, elástica, flexible. Ya no está, en su estado poético, sometido a las leyes físicas.
 
@@ -110,7 +110,7 @@ De la argumentación benjaminiana nos interesa rescatar para nuestro análisis l
 
 La palabra «virtual» puede provocar múltiples interpretaciones, pero en este caso, lo virtual no designa una aparición de interpretación unívoca, sino algo que permanece en «suspenso». No se trata de un sentido unívoco de la lectura, sino de un despliegue múltiple. Lo virtual debe comprenderse, entonces, como un pasaje en la percepción, propicio para activar otros sentidos. Además, las semejanzas creadas por las sombras son captadas fugazmente e implican por ello la indicada detención del tiempo: se ofrecen fugaz y pasajeramente a la mirada, como amarradas a un momento en el tiempo.
 
-![Toma cenital en penumbra con luz azul intensa sobre una rampa curva oscura: dos siluetas permanecen suspendidas o sujetas en el plano inclinado junto a un foco luminoso azul, con sombras proyectadas y público sentado a la izquierda.](/sites/default/files/Pellerano%20fig%203.webp "Pellerano fig 3")
+![Toma cenital en penumbra con luz azul intensa sobre una rampa curva oscura: dos siluetas permanecen suspendidas o sujetas en el plano inclinado junto a un foco luminoso azul, con sombras proyectadas y público sentado a la izquierda.](/sites/default/files/Pellerano%20fig%203.webp)
 
 El juego de sombras que esta obra propone crea una semejanza que se manifiesta en la relación entre cuerpo real y cuerpo virtual, y que aparece en un instante. La percepción de lo semejante ocurre en un instante: no se deja fijar como sucede con otras percepciones, se ofrece fugazmente a la mirada. Afirma Benjamin que «la imitación, en su estadio más antiguo, conoce una única materia sobre la que trabaja: el cuerpo mismo de aquél que imita. Danza y lenguaje, gestos del cuerpo y movimientos de los labios son las manifestaciones primitivas de la mímesis» (Benjamin, _Obras_ 368–369). Por tanto, la percepción incipiente del juego virtual creado por las sombras, percibido, como dijéramos, de manera furtiva, nos permite comprender que captamos este movimiento en el umbral de su actualidad. Así, concebir el movimiento en el umbral de su actualidad puede comprenderse también como concebido en su devenir. El movimiento en devenir de las sombras es el que se está produciendo, aparece en un instante y juega con la semejanza del cuerpo danzante que lo produjo.
 
@@ -126,7 +126,7 @@ Parafraseando la cita decimos: ¿Qué son, por tanto, estas sombras sino la mani
 
 [02] Sostenemos, como ya lo hiciera el grupo experimental Judson Church Theater, surgido a comienzos de los 60 en la Judson Memorial Church, un acercamiento democrático a la danza, alejándonos de una posición jerárquica sobre quién puede o no puede danzar. En esta búsqueda, el colectivo experimentó con acciones cotidianas, como caminar, y compartió el espacio escénico con personas no sometidas a los criterios tradicionales de virtuosismo. Véase Sally Banes 105–121 y Marie Bardet 63–89. 
 
-[03] _Acontece_ fue puesta en escena por María Eugenia Porcel de Peralta, Rut Pellerano, Carolina Iglesias y Virginia Brauchli, bajo la dirección de Violeta Rueda. El tráiler de la obra puede verse en: [https://www.youtube.com/watch?v=8X_u00bGaQI](https://www.youtube.com/watch?v=8X_u00bGaQI)
+[03] \_Acontece\_ fue puesta en escena por María Eugenia Porcel de Peralta, Rut Pellerano, Carolina Iglesias y Virginia Brauchli, bajo la dirección de Violeta Rueda. El tráiler de la obra puede verse en: [https://www.youtube.com/watch?v=8X_u00bGaQI](https://www.youtube.com/watch?v=8X_u00bGaQI)
 
 ## Bibliografía
 
