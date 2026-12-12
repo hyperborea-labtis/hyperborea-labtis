@@ -70,6 +70,6 @@ Poenitz, Paula. _Para una poética del color. Hölderlin, Trakl, Celan._ Nube 
 
 Mattoni, Silvio. «_Para una poética del color._ _Hölderlin, Trakl, Celan,_ de Paula Poenitz, Rosario: Nube Negra, 2025, 332 p.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 244–250.
 
-URL: [https://hyperborea-labtis.org/es/paper/mattoni-poetica-color](https://hyperborea-labtis.org/es/paper/mattoni-poetica-color)
+URL: [https://hyperborea-labtis.org/es/paper/mattoni-poetica-color](/es/paper/mattoni-poetica-color)
 
 DOI: [https://doi.org/10.5281/zenodo.23889928](https://doi.org/10.5281/zenodo.23889928)
