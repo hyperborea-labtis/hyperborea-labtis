@@ -8,7 +8,7 @@ issue: 8
 issueOrder: 1
 author: Verónica Pérez
 email: perezvl@gmail.com
-affiliation: Facultad de Filosofía y Letras, Universidad de Buenos Aires
+affiliation: Facultad de Filosofía y Letras – Universidad de Buenos Aires
 abstract: Este artículo abordará la configuración iconográfica de la cautiva en el imaginario argentino del siglo XIX. El objetivo principal es establecer un diálogo entre la representación literaria, centrada en el poema «La Cautiva» (1837) de Esteban Echeverría, y las producciones pictóricas de Johann Moritz Rugendas, Juan Manuel de Blanes y Ángel Della Valle. Mediante el análisis de la transposición de este motivo central, el trabajo pretende mostrar cómo la figura de la cautiva trascendió el esteticismo romántico para operar como un instrumento clave en la construcción ideológica de la identidad nacional, revelando las tensiones sociopolíticas entre civilización y barbarie. Carta
 abstractSource: ''
 keywords:
