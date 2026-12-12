@@ -26,7 +26,7 @@ keywords:
 receivedDate: ''
 evaluatedDate: ''
 publishedDate: ''
-heroImage: /sites/default/files/ct-paper/guzman_ferrari.jpg
+heroImage: /sites/default/files/Gabrieloni_new2.webp
 heroAlt: ''
 pdf: /sites/default/files/ct-paper/hyperborea_02-gabrieloni-civilisation_musees_impossibles.pdf
 aliases: []
