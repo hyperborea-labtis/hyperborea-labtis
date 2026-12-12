@@ -499,8 +499,8 @@ buscando el cuerno mustio del amanecer.
 ¿No volveremos al nogal de Carolina,  
 a la ribera de brazos imprecisos?  
 
-                          \*(Hoy nuestras hijas juegan con el viento,  
-                          pero otras son violadas y enterradas.)\*  
+                          *(Hoy nuestras hijas juegan con el viento,  
+                          pero otras son violadas y enterradas.)*  
 
 Visiones van, visiones vienen.  
 
