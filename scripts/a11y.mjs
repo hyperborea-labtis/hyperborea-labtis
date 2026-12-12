@@ -241,6 +241,19 @@ try {
   }
 
   {
+    // the header's magnifier puts the caret in the search box (a direct visit to /es/buscar keeps
+    // the skip link as the first Tab stop: the walk above checks that)
+    const ctx = await context();
+    const { page } = await open(ctx, "/es");
+    await Promise.all([page.waitForURL("**/es/buscar"), page.locator(".hb-search-link").click()]);
+    await page.waitForLoadState("load");
+    const id = await page.evaluate(() => document.activeElement?.id);
+    if (id !== "hb-q") fail("/es/buscar", `the magnifier does not put the focus in the search box (focus on "${id}")`);
+    else console.log("   ✓ the magnifier puts the focus in the search box");
+    await ctx.close();
+  }
+
+  {
     // focus never lands under the fixed (scrolled) header: focus the in-text links of a long paper
     const ctx = await context();
     const { page } = await open(ctx, "/es/paper/ceguera-vegetal-ecologia-oscura-y-la-novela-aberrant-273");

@@ -40,6 +40,7 @@ Aun en la contemplación de la arcaica figura de la pastora de las Fuentes Brota
 
 De la misma forma, la voz del extranjero que dialoga con su origen, sus ancestros y sus detracciones de frente a la tradición que hoy habita, busca su naturaleza, mas solo encuentra senderos abiertos —por momentos revelados— de antiguos olores, colores y cantos que brindan un remanso en *la tierra del pedernal y el jade*. El poema nos brinda una reconciliación temporal, una raíz, que Stein retrotrae a lo elemental. ¿Dónde está mi tierra, si no en *el otro*, en quien siembro el amor y la vida? Únicamente en el amor la extranjería es soportable y fructífera, pero en él también se nos despoja de nuestro original carácter animal, para tornarnos en la figura civilizatoria por excelencia, el abridor de caminos, el sembrador:
 
+
 > Hemos crecido y hemos sembrado en la distancia,  
 > en la soledad que da el amor.  
 > «¿Qué nos pertenece?, ¿qué dejamos?»,  

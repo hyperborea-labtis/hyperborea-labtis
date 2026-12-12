@@ -1,34 +1,40 @@
 ---
-lang: "es"
-translationKey: "277"
-created: "2022-12-12T23:00:00.000Z"
-receivedDate: "2022-02-14"
-evaluatedDate: "2022-04-10"
-publishedDate: "2022-12-22"
-slug: "esas-flores-me-recuerdan-funerales-277"
-title: "\"Esas flores me recuerdan funerales\": un estudio  crítico-genético de los epígrafes de The Buenos Aires Affair en el Archivo Manuel Puig"
-section: "Mare Sugenum"
+translationKey: '277'
+title: '"Esas flores me recuerdan funerales": un estudio  crítico-genético de los epígrafes de The Buenos Aires Affair en el Archivo Manuel Puig'
+slug: esas-flores-me-recuerdan-funerales-277
+created: 2022-12-12T23:00:00.000Z
+section: Mare Sugenum
 issue: 5
 issueOrder: 5
-author: "Martín Villargarcía"
-affiliation: "Universidad de Buenos Aires, Universidad Nacional de La Plata"
+author: Martín Villargarcía
+email: ''
+affiliation: Universidad de Buenos Aires, Universidad Nacional de La Plata
+abstract: ''
+abstractSource: ''
 keywords:
-  - "Literatura argentina contemporánea"
-  - "Literatura y cine"
-  - "Martín Villagarcía"
-  - "Manuel Puig"
-  - "The Buenos Aires Affair"
-  - "crítica genética"
-  - "epígrafes"
-  - "Gérard Genette"
-  - "Louis Hay"
-  - "Élida Lois"
-  - "ARCAS Archivo Manuel Puig"
-heroImage: "/sites/default/files/ct-paper/villagarcia_greta.jpg"
-pdf: "/sites/default/files/ct-paper/hyperborea_05_villagarcia-esas_rosas_me_recuerdan.pdf"
+  - Literatura argentina contemporánea
+  - Literatura y cine
+  - Martín Villagarcía
+  - Manuel Puig
+  - The Buenos Aires Affair
+  - crítica genética
+  - epígrafes
+  - Gérard Genette
+  - Louis Hay
+  - Élida Lois
+  - ARCAS Archivo Manuel Puig
+receivedDate: 2022-02-14
+evaluatedDate: 2022-04-10
+publishedDate: 2022-12-22
+heroImage: /sites/default/files/ct-paper/villagarcia_greta.jpg
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_05_villagarcia-esas_rosas_me_recuerdan.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/esas-flores-me-recuerdan-funerales-277
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/esas-flores-me-recuerdan-funerales-277"
+lang: es
 ---
+
 ## Resumen
 
 Solamente dos de las ocho novelas de Manuel Puig contienen epígrafes. Mientras *Boquitas pintadas* utiliza citas de letras de tangos y boleros para encabezar cada una de sus «entregas», *The Buenos Aires Affair* presenta al comienzo de cada capítulo un diálogo de cine clásico. Aunque aparentemente se presentan como transcripciones fieles, el estudio crítico-genético de comparación con los films citados, la traducción al inglés de la novela y los manuscritos donde Puig ensayó la escritura de esos epígrafes, revelan un trabajo extensivo de la palabra para manipular los diálogos y adaptarlos a la novela.
@@ -141,7 +147,7 @@ Haciendo uso de los postulados de la crítica genética, tal como la entienden L
 
 Como ya fue mencionado con anterioridad, entre los muchos pre-textos prerredaccionales de *The Buenos Aires Affair* se encuentran varios manuscritos donde Puig escribe borradores de los epígrafes que luego encabezarán los capítulos de la novela. Estos papeles pueden clasificarse principalmente en dos categorías: ensayos de los diálogos, por un lado, y esquemas de los epígrafes, por el otro. Los esquemas resultan de especial interés porque permiten comprobar lo metódico que era Puig a la hora de escribir. Si bien muchas veces esos esquemas guardan poca relación con la obra «terminada», está claro que Puig escribía de manera estructurada y continuamente hacía planes que modificaba una y otra vez. Lo más llamativo de los esquemas son los diferentes órdenes que se le dan a los epígrafes y las alternativas de actrices y películas descartadas. En cuanto al orden, a excepción de *Gilda* de Rita Hayworth, que se mantiene firme en todos los esquemas en el lugar del capítulo dieciséis, las demás películas fueron cambiando de posición.
 
-Con respecto a alternativas descartadas, hay varias. La inclusión de Mecha Ortiz es tardía ya que a lo largo de varios esquemas su lugar lo ocupa Marilyn Monroe, a quien se le iba a asignar la letra de la canción «That Old Black Magic», perteneciente al film *Bus Stop*. [\[20\]](#20) Finalmente fue reemplazada por Mecha Ortiz, de quien en un momento se consideró incluir un parlamento de la película *Safo, historia de una pasión*, [\[11\]](#21) pero Puig terminó optando por un diálogo de *El canto del cisne*. Otra actriz que aparece en los esquemas es Vivien Leigh, [\[22\]](#22) a quien se le iba a asignar un parlamento de *Gone with the Wind*. [\[23\]](#23) La presencia de Greta Garbo se mantiene firme desde el comienzo y, además de *La dama de las camelias* y *Grand Hotel*, también se consideran *Queen Christina* [\[24\]](#24) y *Mata-Hari*. [\[25\]](#25) De Bette Davis, además de *La loba*, también se considera un diálogo de *All About Eve*. [\[26\]](#26) Como alternativa a *Gilda*, se considera incluir un diálogo de Rita Hayworth en *Blood and Sand*, [\[27\]](#27) referida extensamente en la novela *La traición de Rita Hayworth*. De Jean Harlow se considera un diálogo de *Red Dust*, [\[28\]](#28) que pasa a reemplazar el de *Cena a las ocho* en la traducción al inglés del libro. De Lana Turner se considera un diálogo de *The Postman Always Rings Twice* [\[29\]](#29) como alternativa al de *Las Follies de Ziegfeld*. De Greer Garson se considera un diálogo de *Random Harvest*, [\[30\]](#30) que es reemplazado por el de *De corazón a corazón* en el libro publicado. Otras actrices consideradas en los esquemas son Ava Gardner, a quien se le iba a asignar un diálogo de *Mogambo* [\[31\]](#31) o *Night of the Iguana*, [\[32\]](#32) y Brigitte Bardot, a quien se le iba a asignar un diálogo de *Et Dieu... créa la femme*. [\[33\]](#33) Una vez que los esquemas se ajustan a la selección de actrices y filmes que aparecerán en la novela, Puig pasa a identificar cada capítulo con una frase representativa del epígrafe.
+Con respecto a alternativas descartadas, hay varias. La inclusión de Mecha Ortiz es tardía ya que a lo largo de varios esquemas su lugar lo ocupa Marilyn Monroe, a quien se le iba a asignar la letra de la canción «That Old Black Magic», perteneciente al film *Bus Stop*. [\[20\]](#20) Finalmente fue reemplazada por Mecha Ortiz, de quien en un momento se consideró incluir un parlamento de la película *Safo, historia de una pasión*, [\[21\]](#21) pero Puig terminó optando por un diálogo de *El canto del cisne*. Otra actriz que aparece en los esquemas es Vivien Leigh, [\[22\]](#22) a quien se le iba a asignar un parlamento de *Gone with the Wind*. [\[23\]](#23) La presencia de Greta Garbo se mantiene firme desde el comienzo y, además de *La dama de las camelias* y *Grand Hotel*, también se consideran *Queen Christina* [\[24\]](#24) y *Mata-Hari*. [\[25\]](#25) De Bette Davis, además de *La loba*, también se considera un diálogo de *All About Eve*. [\[26\]](#26) Como alternativa a *Gilda*, se considera incluir un diálogo de Rita Hayworth en *Blood and Sand*, [\[27\]](#27) referida extensamente en la novela *La traición de Rita Hayworth*. De Jean Harlow se considera un diálogo de *Red Dust*, [\[28\]](#28) que pasa a reemplazar el de *Cena a las ocho* en la traducción al inglés del libro. De Lana Turner se considera un diálogo de *The Postman Always Rings Twice* [\[29\]](#29) como alternativa al de *Las Follies de Ziegfeld*. De Greer Garson se considera un diálogo de *Random Harvest*, [\[30\]](#30) que es reemplazado por el de *De corazón a corazón* en el libro publicado. Otras actrices consideradas en los esquemas son Ava Gardner, a quien se le iba a asignar un diálogo de *Mogambo* [\[31\]](#31) o *Night of the Iguana*, [\[32\]](#32) y Brigitte Bardot, a quien se le iba a asignar un diálogo de *Et Dieu... créa la femme*. [\[33\]](#33) Una vez que los esquemas se ajustan a la selección de actrices y filmes que aparecerán en la novela, Puig pasa a identificar cada capítulo con una frase representativa del epígrafe.
 
 Con respecto a los manuscritos que comprenden los ensayos de los diálogos, resulta interesante contrastarlos con la versión que salió publicada en la novela, su traducción al inglés [\[34\]](#34) y el diálogo original de cada película.
 
