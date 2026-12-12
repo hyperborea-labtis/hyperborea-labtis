@@ -38,7 +38,7 @@ lang: es
 
 * * *
 
-ENTREDICHO
+#### _Entredicho_
 
 Sobra,  
               palabra  
@@ -112,8 +112,7 @@ el mayor silencio.
 
 </div>
 
-
-INHERENCIA
+#### _Inherencia_
 
 <br>
 
@@ -416,7 +415,6 @@ me requiera.
 </div>
 
 <br>
-
 
 _EL ALMA enamorada huele a encierro_. Abrirle  
 una ventana sería que me amaras  
@@ -1070,7 +1068,6 @@ Los poemas reproducidos forman parte de
 © herederos de M.R.
 
 </div>
-
 
 * * *
 
