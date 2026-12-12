@@ -33,7 +33,7 @@ keywords:
 receivedDate: ''
 evaluatedDate: ''
 publishedDate: ''
-heroImage: /sites/default/files/ct-paper/hyp.4_mitchell.png
+heroImage: /sites/default/files/Mitchell_new.webp
 heroAlt: ''
 pdf: /sites/default/files/ct-paper/hyperborea_04_mitchell-forma_espacial_literatura_teoria_general.pdf
 aliases: []
