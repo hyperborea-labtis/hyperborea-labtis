@@ -30,8 +30,6 @@ draft: false
 lang: es
 ---
 
-* * *
-
 <div class="text-align-right">
 
 _«La piedra es un diario impresionista del clima, acumulado durante millones de desastres»_
