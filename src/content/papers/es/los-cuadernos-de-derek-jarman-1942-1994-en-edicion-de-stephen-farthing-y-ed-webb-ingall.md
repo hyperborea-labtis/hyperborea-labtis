@@ -1,32 +1,39 @@
 ---
-lang: "es"
-translationKey: "204"
-created: "2020-10-28T20:27:56.000Z"
-publishedDate: "2020-11-02"
-slug: "los-cuadernos-de-derek-jarman-1942-1994-en-edicion-de-stephen-farthing-y-ed-webb-ingall"
-title: "Los cuadernos de Derek Jarman (1942-1994) en edición de Stephen Farthing y Ed Webb-Ingall: a delphinium, Blue, upon his grave"
-section: "Afinidades electivas"
+title: 'Los cuadernos de Derek Jarman (1942-1994) en edición de Stephen Farthing y Ed Webb-Ingall: a delphinium, Blue, upon his grave'
+slug: los-cuadernos-de-derek-jarman-1942-1994-en-edicion-de-stephen-farthing-y-ed-webb-ingall
+translationKey: '204'
+created: 2020-10-28T20:27:56.000Z
+section: Afinidades electivas
 issue: 3
 issueOrder: 16
-author: "Ana Lía Gabrieloni"
-abstract: "La reseña presenta la edición especial de Derek Jarman's Sketchbooks a cargo de Stephen Farthing y Ed Webb-Ingall (Thames & Hudson, 2013) y se detiene primero en su materialidad, que remite a los cuadernos y evoca un catafalco. Describe los materiales reunidos, de guiones y poemas a recortes, story boards y flores, junto con los textos de Tilda Swinton, Andrew Logan, Christopher Hobbs, James Mackay y Keith Collins, entre otros. Sitúa los cuadernos entre los diarios y las películas de Jarman, como espacio donde confluyen vida y creatividad, arte y política, en el contexto de la era thatcheriana y del diagnóstico de HIV. Destaca el collage, la reescritura en tinta sobre lápiz como palimpsesto, el jardín de Dungeness y las páginas convertidas en herbario, que vincula con Virginia Woolf y con el filme Blue."
-abstractSource: editorial
+author: Ana Lía Gabrieloni
+email: ''
+affiliation: ''
+abstract: ''
+abstractSource: ''
 keywords:
-  - "Derek Jarman"
-  - "Sketchbooks"
-  - "cine experimental"
-  - "LGBT"
-  - "activismo"
-  - "Dungeness"
-  - "autobiografía"
-  - "Stephen Farthing"
-  - "Ed Webb-Ingall"
-  - "jardines"
-heroImage: "/sites/default/files/ct-paper/jarman_wake.jpg"
-pdf: "/sites/default/files/ct-paper/hyperborea_03_gabrieloni-derek-jarmans-sketchbooks.pdf"
+  - Derek Jarman
+  - Sketchbooks
+  - cine experimental
+  - LGBT
+  - activismo
+  - Dungeness
+  - autobiografía
+  - Stephen Farthing
+  - Ed Webb-Ingall
+  - jardines
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: 2020-11-02
+heroImage: /sites/default/files/ct-paper/jarman_wake.jpg
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_03_gabrieloni-derek-jarmans-sketchbooks.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/los-cuadernos-de-derek-jarman-1942-1994-en-edicion-de-stephen-farthing-y-ed-webb-ingall
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/los-cuadernos-de-derek-jarman-1942-1994-en-edicion-de-stephen-farthing-y-ed-webb-ingall"
+lang: es
 ---
+
 * * *
 
 «Ochenta y tres mareas cubrieron la orilla de Dungeness entre el arribo de Derek y su partida; \[…\] doscientas treinta y cuatro mareas fluyeron desde que Derek dejó Prospect Cottage», escribe Keith Collins en el último capítulo del libro *Derek Jarman's Sketchbooks* (250). Nos referimos aquí a la edición especial a cargo de Stephen Farthing y Ed Webb-Ingall, publicada por Thames & Hudson (Londres, 2013) en una tirada de 500 ejemplares con tapa dura entelada en color azul, donde cada ejemplar está provisto de un estuche color negro y una cinta dorada. Así como estos colores remiten a la materialidad concreta y plástica de los cuadernos de Derek Jarman (1942-1994), la cita lo hace al lugar donde el artista vivió y cultivó a pocos metros de la orilla del mar el jardín inmortalizado en su film *The Garden* (1990), al extremo sureste del condado de Kent, a poco más de un centenar de kilómetros de distancia de la ciudad de Londres en Inglaterra.
