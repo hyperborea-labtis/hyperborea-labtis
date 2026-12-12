@@ -8,7 +8,7 @@ issue: 4
 issueOrder: 10
 author: Nicolás Pascale
 email: ''
-affiliation: Facultad de Filosofía y Letras, Universidad de Buenos Aires
+affiliation: Facultad de Filosofía y Letras – Universidad de Buenos Aires
 abstract: ''
 abstractSource: ''
 keywords:
