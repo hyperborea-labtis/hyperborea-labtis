@@ -36,17 +36,17 @@ Silvana Bianchi
 Mariela Accosano
 
 **Academic Committee**  
-José Emilio Burucúa, Universidad Nacional de San Martín, Argentina  
-Adriana Musitano (Universidad Nacional de Córdoba, editora de E-Bosquemadura)  
-Nora Catelli, Universitat de Barcelona, Spain  
-Ana María Gargatagli, Universitat Autònoma de Barcelona, Spain  
-James A. W. Heffernan, ✝︎ 2024, Dartmouth College, Estados Unidos  
-W. J. T. Mitchell, University of Chicago, United States  
-Pablo Oyarzún, Universidad de Chile, Chili  
-David Scott, University of Dublin, Ireland  
-Graciela Speranza, Universidad Torcuato Di Tella, Argentina  
-Wendy Steiner, University of Pennsylvania, United States  
-Bernard Vouilloux, Université Paris-Sorbonne, France
+José Emilio Burucúa, Universidad Nacional de San Martín, Argentina
+Nora Catelli, Universitat de Barcelona, España
+Ana María Gargatagli, Universitat Autònoma de Barcelona, España
+James A. W. Heffernan, ✝︎ 2024, Dartmouth College, Estados Unidos
+W. J. T. Mitchell, University of Chicago, Estados Unidos
+Adriana Musitano, Universidad Nacional de Córdoba, editora de E-Bosquemadura
+Pablo Oyarzún, Universidad de Chile, Chile
+David Scott, University of Dublin, Irlanda
+Graciela Speranza, Universidad Torcuato Di Tella, Argentina
+Wendy Steiner, University of Pennsylvania, Estados Unidos
+Bernard Vouilloux, Université Paris-Sorbonne, Francia
 
 **Web**  
 Martin Gersbach, [Microagencia](https://microagencia.com)
