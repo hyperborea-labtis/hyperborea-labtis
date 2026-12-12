@@ -21,7 +21,7 @@ evaluatedDate: ''
 publishedDate: ''
 heroImage: /sites/default/files/ct-paper/petrecca-ruskin_0.png
 heroAlt: ''
-pdf: ''
+pdf: /sites/default/files/hyperborea_08_petrecca-poemas.pdf
 aliases: []
 sourceUrl: https://hyperborea-labtis.org/es/paper/poemas-391
 draft: false
