@@ -302,6 +302,6 @@ no puedes hundir los dedos en el papel
 
 Reyes Macaya, Rodolfo. «Yanacona.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 174–186.
 
-URL: [https://hyperborea-labtis.org/es/paper/yanacona-reyes-macaya](https://hyperborea-labtis.org/es/paper/yanacona-reyes-macaya)
+URL: [https://hyperborea-labtis.org/es/paper/yanacona-reyes-macaya](/es/paper/yanacona-reyes-macaya)
 
 DOI: [https://doi.org/10.5281/zenodo.23889551](https://doi.org/10.5281/zenodo.23889551)
