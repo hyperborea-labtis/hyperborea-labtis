@@ -77,9 +77,7 @@ Es en realidad toda la conquista, desde el primer viaje de Colón —quien cree 
 
 <figure><img src="/sites/default/files/inline-images/fig.3.jpg" alt="FIG3" title="Figura 3. Mapa de De Bry (1599) con hombres sin cabeza. Acompañó la traducción latina del libro de W. Raleigh y contribuyó enormemente a la difusión del mito de El Dorado"><figcaption>Figura 3. Mapa de De Bry (1599) con hombres sin cabeza. Acompañó la traducción latina del libro de W. Raleigh y contribuyó enormemente a la difusión del mito de El Dorado</figcaption></figure>
 
-![FIG4](/sites/default/files/inline-images/fig.4.jpg)
-
-Figura 4. Mapa de Henricus Hondius (1635)
+<figure><img src="/sites/default/files/inline-images/fig.4.jpg" alt="FIG4"><figcaption>Figura 4. Mapa de Henricus Hondius (1635)</figcaption></figure>
 
 <figure><img src="/sites/default/files/inline-images/fig.5.png" alt="FIG5" title="Figura 5. Mapa de Sanson d’Abbeville (1734)"><figcaption>Figura 5. Mapa de Sanson d’Abbeville (1734)</figcaption></figure>
 
@@ -432,6 +430,10 @@ Revisión de la traducción: Cristhian Nabone y Daniela Chazarreta junto con los
 Este artículo fue publicado originalmente bajo el título «La Conquête de l’inutile. Les géographies imaginaires de l’Eldorado» en _L’Homme_ 32. 122-124 (avr.-déc. 1992): 271-308. Agradecemos a los autores tanto la autorización como la revisión de esta traducción.
 
 <br>
+
+## 
+
+***
 
 ## Referencia electrónica
 
