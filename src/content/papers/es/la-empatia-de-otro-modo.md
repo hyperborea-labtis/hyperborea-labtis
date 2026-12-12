@@ -295,7 +295,7 @@ Agradecemos a la autora y a University of Texas Press la autorización para la t
 
 ## Referencia electrónica
 
-Esrock, Ellen J. «La empatía de otro modo: transomatización, fondo corporal, respiración.» _Hyperborea. Revista de ensayo y creación,_ no. 9, 2026, pp. 33-55.
+Esrock, Ellen J. «La empatía de otro modo: transomatización, fondo corporal, respiración.» _Hyperborea. Revista de ensayo y creación,_ no. 9, 2026, pp. 33–55.
 
 URL: [https://hyperborea-labtis.org/es/paper/la-empatia-de-otro-modo](/es/paper/la-empatia-de-otro-modo)
 
