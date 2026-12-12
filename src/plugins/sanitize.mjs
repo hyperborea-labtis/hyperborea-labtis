@@ -85,8 +85,15 @@ export function isSafeUrl(value, { image = false } = {}) {
   return false;
 }
 
+/**
+ * A bare `&` (a caption written as «Padovanino & estampa» in the CMS) is invalid HTML and fails the HTML
+ * validation; an ampersand that already starts an entity (&amp; &nbsp; &#233; &#xE9;) is kept as it is.
+ * @param {string} text
+ */
+const encodeAmpersands = (text) => text.replace(/&(?!(?:#\d{1,7}|#[xX][0-9a-fA-F]{1,6}|[a-zA-Z][a-zA-Z0-9]{1,31});)/g, "&amp;");
+
 /** @param {string} v */
-const escAttr = (v) => v.replace(/"/g, "&quot;").replace(/</g, "&lt;");
+const escAttr = (v) => encodeAmpersands(v).replace(/"/g, "&quot;").replace(/</g, "&lt;");
 
 /**
  * @param {string} tag
@@ -114,7 +121,7 @@ const ATTR_RE = /([^\s"'<>/=]+)(?:\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>`]+)))
 const BLOCK_RE = new RegExp(`<(${DROP_RE})\\b(?:"[^"]*"|'[^']*'|[^'">])*>[\\s\\S]*?<\\/\\1\\s*>`, "gi");
 
 /** @param {string} text */
-const escText = (text) => text.replace(/</g, "&lt;");
+const escText = (text) => encodeAmpersands(text).replace(/</g, "&lt;");
 
 /**
  * Sanitize a fragment of raw HTML: only allow-listed tags and attributes survive,
