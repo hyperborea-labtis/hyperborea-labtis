@@ -62,3 +62,59 @@ const alignmentComponent = (id, label, icon, side) => {
 };
 CMS.registerEditorComponent(alignmentComponent("align-right", "Alinear a la derecha", "format_align_right", "right"));
 CMS.registerEditorComponent(alignmentComponent("align-center", "Centrar", "format_align_center", "center"));
+
+// Image captions («Leyenda» of the image): the site shows `_text_` / `*text*` in a caption as the name of a
+// work, in italics (src/plugins/figures.mjs). Sveltia's preview draws the caption as plain text, so the marks
+// show up. This rewrites them as <cite> in the preview frame, with the same rule as the site: no space just
+// inside the marks and no letter or digit just outside them (foto_1_b stays as it is). Only text nodes are
+// touched, and they are rebuilt with textContent, so nothing typed in the caption can become HTML.
+const WORK_TITLE = /(?<![\p{L}\p{N}])([_*])(?=\S)(.+?)(?<=\S)\1(?![\p{L}\p{N}])/gu;
+const markCaptionWorks = (doc) => {
+  for (const caption of doc.querySelectorAll("figcaption")) {
+    for (const node of [...caption.childNodes]) {
+      if (node.nodeType !== Node.TEXT_NODE) continue;
+      const text = node.textContent ?? "";
+      const matches = [...text.matchAll(WORK_TITLE)];
+      if (!matches.length) continue;
+      const parts = doc.createDocumentFragment();
+      let last = 0;
+      for (const m of matches) {
+        if (m.index > last) parts.append(doc.createTextNode(text.slice(last, m.index)));
+        const cite = doc.createElement("cite");
+        cite.textContent = m[2];
+        parts.append(cite);
+        last = m.index + m[0].length;
+      }
+      if (last < text.length) parts.append(doc.createTextNode(text.slice(last)));
+      node.replaceWith(parts);
+    }
+  }
+};
+// The preview frames come and go as the editor opens entries and the preview re-renders, so watch the page
+// for frames and each frame for changes. Frames of another origin cannot be read and are skipped.
+const watchedFrames = new WeakSet();
+const watchFrame = (frame) => {
+  let doc;
+  try {
+    doc = frame.contentDocument;
+  } catch {
+    return;
+  }
+  if (!doc?.documentElement || watchedFrames.has(doc)) return;
+  watchedFrames.add(doc);
+  markCaptionWorks(doc);
+  new MutationObserver(() => markCaptionWorks(doc)).observe(doc.documentElement, { childList: true, subtree: true, characterData: true });
+};
+const framesWithLoad = new WeakSet();
+const watchFrames = () =>
+  document.querySelectorAll("iframe").forEach((frame) => {
+    watchFrame(frame);
+    if (framesWithLoad.has(frame)) return;
+    framesWithLoad.add(frame);
+    frame.addEventListener("load", () => watchFrame(frame));
+  });
+// (The tests load this file outside a browser, where there is no page to watch.)
+if (typeof document !== "undefined") {
+  new MutationObserver(watchFrames).observe(document.documentElement, { childList: true, subtree: true });
+  watchFrames();
+}

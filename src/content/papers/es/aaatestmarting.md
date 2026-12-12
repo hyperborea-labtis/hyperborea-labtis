@@ -1,5 +1,5 @@
 ---
-title: aaa test marting
+title: aaa test marting viva Trotsky!
 slug: aaatestmarting
 translationKey: ''
 created: 2026-11-26 03:16
@@ -20,7 +20,7 @@ heroAlt: Stalin festejando Navidad con niños
 pdf: /sites/default/files/marting.pdf
 aliases: []
 sourceUrl: ''
-draft: false
+draft: true
 ---
 
 aaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test 
@@ -35,9 +35,15 @@ martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test 
 
 ***
 
-<figure><img src="/sites/default/files/christmas_stalin.webp" alt="Stalin festejando Navidad con niños" title="Este es el titulo de la imagen"><figcaption>Esta es la Leyenda que me inserta Sveltia</figcaption></figure>
+<figure><img src="/sites/default/files/christmas_stalin.webp" alt="Stalin festejando Navidad con niños" title="Este es el titulo de la imagen"><figcaption>Esta es la _Leyenda_ que me inserta Sveltia</figcaption></figure>
 
 ¿Acaso alguien recuerda que el término «intermedia» surgió en los años sesenta a partir de una obra de uno de los miembros del grupo _Fluxus,_ Dick Higgins, titulada _Intermedial Object #1_[\[1\]](#01)? El término servía para describir obras que utilizaban diversos medios[\[2\]](#02) para dar lugar a híbridos novedosos. Se trataba de abolir las fronteras entre medios reconocidos como tales, borrando a menudo las fronteras entre productos artísticos y medios no artísticos. Higgins, por cierto, llegaría más lejos al rechazar las fronteras entre el arte y la vida[\[3\]](#03). Se había dado un nombre al fenómeno y su estudio iría requiriendo progresivamente nuevos conceptos frente al surgimiento de modos mediáticos inéditos y creaciones experimentales. En cuanto al término intermedialidad, éste fue empleado por primera vez en 1983 por Aage A. Hansen-Löve, quien lo tomó del término intertextualidad en un estudio sobre las relaciones entre la literatura y las artes visuales en el simbolismo ruso[\[4\]](#04).
+
+<div class="text-align-right">
+
+Texto a la derecha, Texto a la derecha, Texto a la derecha, Texto a la derecha, Texto a la derecha, Texto a la derecha, Texto a la derecha, Texto a la derecha, Texto a la derecha, Texto a la derecha, Texto a la derecha,
+
+</div>
 
 En los últimos veinte años, proliferaron toda clase de versiones y prefijos relativos a los estudios «intermediales». Veremos que el término mismo originó variantes cada vez más numerosas, así como ramificaciones y bifurcaciones. La literatura, de hecho, ya no vacila en incorporar producciones visuales. Si antes esta práctica pertenecía al ámbito de la crítica y la teoría dedicadas a las relaciones entre texto e imagen, hoy se ha extendido a toda clase de objetos de estudio que exigen articular las teorías de la comunicación, la cognición, los modos y géneros literarios. Esto conduce a abrir el estudio de las producciones visuales y textuales que desafían las fronteras intermediales a modos interdisciplinarios particularmente fecundos. El prefijo _inter_ posee una importancia crucial, tal como señala Mieke Bal en su prefacio a _Beyond Media Borders,_ volumen compilado por Lars Elleström[\[5\]](#05):
 

@@ -866,51 +866,6 @@
   }
 }
 
-/* ---------- Content-page top footer (Institucional / Menú al pie) ---------- */
-.hb-topfooter {
-  background: #fff;
-  padding: 45px 0 35px;
-}
-
-.hb-topfooter-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 30px;
-}
-
-.hb-topfooter-col {
-  flex: 1 1 320px;
-  min-width: 0;
-}
-
-.hb-topfooter-title {
-  margin: 0 0 18px;
-  font-size: 17.92px;
-  font-weight: 700;
-  text-transform: uppercase;
-  color: var(--hb-ink);
-}
-
-.hb-topfooter-menu {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.hb-topfooter-menu li {
-  margin-bottom: 14px;
-}
-
-.hb-topfooter-menu a {
-  font-size: 16px;
-  font-weight: 300;
-  color: var(--hb-ink);
-}
-
-.hb-topfooter-menu a:hover {
-  color: var(--hb-yellow-text);
-}
-
 /* ---------- Responsive (≤767px) ---------- */
 @media (max-width: 767px) {
   /* a smaller centred logo leaves more of the first screen to the content */
@@ -1044,12 +999,6 @@
   .hb-lead p {
     text-align: left;
   }
-
-  .hb-topfooter-row {
-    flex-direction: column;
-    gap: 24px;
-    text-align: center;
-  }
 }
 
 /* Tablet: 3-column grid collapses to 2 columns (Bootstrap col-sm-6). */
@@ -1112,7 +1061,8 @@
 .hb-article p { font-size: 16px; line-height: 1.6; text-align: justify; }
 .hb-article img { display: block; max-width: 100%; height: auto; margin: 1.4em auto; }
 /* Paper body, academic-journal typesetting: a paragraph that follows another paragraph opens with an indent;
-   the first one after a heading, rule or figure does not. Paragraphs are not separated by space. Footnotes
+   the first one after a heading or rule does not. A paragraph after a figure is indented, and so is the first
+   one of a body that opens with text instead of a heading (also behind a leading rule, as imported bodies do). Paragraphs are not separated by space. Footnotes
    (paragraphs with an id), quotes and list items keep their own layout.
    Keep in step with public/admin/preview.css. */
 .hb-article-body h2 { font-style: italic; }
@@ -1122,7 +1072,10 @@
 .hb-article .text-align-right p { text-align: right; text-indent: 0; }
 .hb-article .text-align-center p { text-align: center; text-indent: 0; }
 .hb-article-body p { margin: 0; text-indent: 0; }
+.hb-article-body > p:first-child,
+.hb-article-body > hr:first-child + p,
 .hb-article-body p + p,
+.hb-article-body figure + p,
 .hb-article-body blockquote + p,
 .hb-article-body .text-align-right + p,
 .hb-article-body .text-align-center + p { text-indent: 1.5em; }
@@ -1130,6 +1083,11 @@
 .hb-article-body blockquote p,
 .hb-article-body li p { text-indent: 0; }
 .hb-article-body p[id] { margin-top: 0.4em; }
+/* Verse lines shifted with spaces: Markdown reads 4+ spaces as a code block. The journal has no code, so
+   they read as text and keep their spaces. Keep in step with public/admin/preview.css. */
+.hb-article pre { margin: 0; font: inherit; font-size: 16px; line-height: 1.6; white-space: pre-wrap; }
+.hb-article blockquote pre { font-size: inherit; line-height: 1.4; }
+.hb-article pre code { font: inherit; }
 .hb-article-author { font-size: 15px; color: var(--hb-ink); }
 /* Category + keywords after a paper */
 .hb-tags { margin-top: 2em; }
