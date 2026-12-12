@@ -115,6 +115,7 @@ const related = relatedPapers(toRelated(paper), (await papersForLocale(lang)).ma
   metaTags={scholar}
   jsonLd={jsonLd}
   breadcrumbs={breadcrumbs}
+  markdownPath={contentLang === lang ? `/${lang}/paper/${slug}.md` : undefined}
 >
   <div class="hb-main">
     <div class="hb-container" data-pagefind-body>
@@ -155,7 +156,9 @@ const related = relatedPapers(toRelated(paper), (await papersForLocale(lang)).ma
           </section>
         )}
 
-        <Content />
+        <div class="hb-article-body">
+          <Content />
+        </div>
 
         {(section || keywords.length > 0) && (
           <div class="hb-tags">

@@ -6,10 +6,10 @@
  *   npm run check:headers -- --base=https://hyperborea-labtis.org   # the live site (run it at launch)
  *
  * Pages: Content-Security-Policy (strict, with frame-ancestors), HSTS, nosniff, X-Frame-Options, Referrer,
- * COOP, Permissions-Policy. /admin: its own policy, no-store, noindex, and the page policy must NOT leak in.
+ * COOP, Permissions-Policy; home pages also the discovery Link headers. /admin: its own policy, no-store, noindex, and the page policy must NOT leak in.
  * Hashed files: immutable. The rules live in src/lib/headers-check.ts (with tests).
  */
-import { liveHeaderProblems } from "../src/lib/headers-check.ts";
+import { liveHeaderProblems, homeLinkProblems } from "../src/lib/headers-check.ts";
 import { startServer } from "./lib/serve.mjs";
 
 const TARGETS = [
@@ -20,6 +20,7 @@ const TARGETS = [
   ["page", "/es/paper/aigokeros"],
   ["page", "/es/buscar"],
   ["page", "/es/no-existe-esta-pagina", 404],
+  ["markdown", "/es/paper/aigokeros.md"],
   ["admin", "/admin"],
   ["admin", "/admin/config.yml"],
 ];
@@ -48,6 +49,8 @@ try {
   for (const [kind, url, status = 200] of targets) {
     const res = await fetch(server.base + url, { redirect: "manual" });
     const problems = liveHeaderProblems(kind, lower(res.headers));
+    const home = /^\/(es|en|fr)$/.exec(url)?.[1];
+    if (home) problems.push(...homeLinkProblems(home, lower(res.headers)));
     if (res.status !== status) problems.unshift(`HTTP ${res.status}, expected ${status}`);
     if (problems.length) {
       failed++;

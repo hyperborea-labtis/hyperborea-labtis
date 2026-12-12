@@ -1,11 +1,13 @@
 ---
-lang: "es"
-translationKey: "65"
-slug: "presentacion"
-title: "Presentación"
+title: Presentación
+slug: presentacion
+translationKey: '65'
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/presentacion
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/presentacion"
+lang: es
 ---
+
 ![Presentación](/sites/default/files/inline-images/imagen_presentacion_0.jpg)
 
 Dos islas, cada una de ellas llamada: Deserta, escoltan en el mapamundi renacentista de Johannes Ruysch otra isla situada en el extremo norte de Europa, su nombre es Hyperborea. Hacia el oeste, en el extremo norte del continente Americano, se observa una cuarta isla, Aronphei. Las cuatro porciones de tierra están rodeadas por un mar, cuyo nombre evoca los movimientos arremolinados del agua que todo lo absorben por la fuerza del magnetismo en el centro del Polo Norte: Mare Sugenum.  
