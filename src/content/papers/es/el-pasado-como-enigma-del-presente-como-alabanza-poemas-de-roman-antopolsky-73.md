@@ -20,7 +20,7 @@ keywords:
 receivedDate: ''
 evaluatedDate: ''
 publishedDate: ''
-heroImage: /sites/default/files/antopolsky_new.webp
+heroImage: /sites/default/files/antopolsky_new-1.webp
 heroAlt: ''
 pdf: /sites/default/files/ct-paper/Hyperborea-01-Antopolsky_poemas_Intro_Sverdloff.pdf
 aliases: []
