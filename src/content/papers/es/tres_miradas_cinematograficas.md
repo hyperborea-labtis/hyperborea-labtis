@@ -179,7 +179,7 @@ Como sucedía en la escuela rosarina donde enseñaba la señorita Olga, la tarea
 
 Pécora, Paulo. «Tres miradas cinematográficas sobre la enseñanza y la niñez. Notas sobre films de Jorge Prelorán, Mario Piazza e Ignacio Agüero.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 144–164.
 
-URL: [https://hyperborea-labtis.org/es/paper/tres-miradas-cinematograficas](/es/paper/tres-miradas-cinematograficas)
+URL: [https://hyperborea-labtis.org/es/paper/tres_miradas_cinematograficas](/es/paper/tres_miradas_cinematograficas)
 
 DOI: [https://doi.org/10.5281/zenodo.23888637](https://doi.org/10.5281/zenodo.23888637)
 
