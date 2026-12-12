@@ -22,6 +22,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version-file: .node-version
@@ -29,12 +31,12 @@ jobs:
       - run: npm ci
       # Sveltia opens one pull request per save and rewrites the whole file from its form: this fails a
       # content edit that loses slug/translationKey/created/aliases, changes a slug without keeping the
-      # old URL, or pastes a base64 image (src/lib/content-diff.ts). Only the base commit is fetched.
+      # old URL, or pastes a base64 image (src/lib/content-diff.ts). The base is HEAD^1, the main commit
+      # this pull request's merge was built on: `pull_request.base.sha` can lag far behind main and then
+      # blames a draft for everything published since. Needs `fetch-depth: 2` on the checkout.
       - name: Content edits keep URLs and text intact
         if: github.event_name == 'pull_request'
-        run: |
-          git fetch --no-tags --depth=1 origin ${{ github.event.pull_request.base.sha }}
-          node scripts/check-content-diff.mjs --base=${{ github.event.pull_request.base.sha }}
+        run: node scripts/check-content-diff.mjs --base=HEAD^1
       # Production dependencies only: the picomatch ReDoS advisory (<=4.0.7, no fixed
       # release yet) sits in dev/build tooling. Never use `npm audit fix --force`:
       # it proposes downgrading Astro to 5.3.0.
