@@ -40,14 +40,13 @@ draft: false
 lang: es
 ---
 
-
 <div class="text-align-right">
 
 _«Seamos más bien imprácticos, si deseamos que un rayo_  
 _de nuestra actividad creativa golpee el alma humana»._  
 _Hans Poelzig,_  
 _conferencia de la_ Deutsche Werkbund  
-Stuttgart*, 1919. (Pehnt 13)*
+Stuttgart, 1919. (Pehnt 13)
 
 </div>
 
@@ -157,7 +156,7 @@ Comparativamente, se pueden encontrar menos elementos expresionistas en las pel�
 
 La arquitectura expresionista influyó en otros cineastas como Georg Wilhelm Pabst, concretamente en _Der Schatz_ \[_El tesoro_] (1923), con decorados de Herlth y Röhrig, y Paul Leni en _Das Wachsfigurenkabinett_ \[_El gabinete de figuras de cera_] (1924). En esta última obra, vemos una Bagdad estilizada donde los ángulos y las superficies oblicuas parecen alejarse de cualquier sistema de referencia realista. «Trabajamos en escenarios muy estilizados donde ninguna indicación de la realidad podría derivar de ellos (...) No es la realidad lo que percibe la cámara, es la realidad del evento interno, que es más profundo, más efectivo, más emocionante que lo que nuestros propios ojos perciben normalmente». [\[7\]](#07) Además de Caligari, Robert Wiene utilizó decorados expresionistas en sus películas _Genuine_ (1920) y _Raskolnikow_ (1922 o 1923). A diferencia del diseño despojado de _Genuine_, los decorados de _Raskolnikow_ —ingeniosamente concebidos por el diseñador Andrei Andrejew, quien también había trabajado con el director de teatro Max Reinhardt— ubican a sus personajes en un reino alucinatorio típico de Dostoievsky.
 
-<table align="center" border="0" cellpadding="1" cellspacing="10" style="width: 1100px;"><tbody><tr><td style="vertical-align: bottom;"><figure role="group" class="caption caption-img align-center"><img alt="Figura 4" data-entity-type="file" data-entity-uuid="163420b3-2728-4a96-9778-dc322d9d0019" src="/sites/default/files/inline-images/fig4.jpg"><figcaption>Figura 4</figcaption></figure><p>&nbsp;</p></td><td style="vertical-align: bottom;"><figure role="group" class="caption caption-img align-center"><img alt="Figura 5" data-entity-type="file" data-entity-uuid="f6a02522-35f7-47a2-bcdf-f6d5121283f1" height="389" src="/sites/default/files/inline-images/fig5.jpg" width="518"><figcaption>Figura 5</figcaption></figure><p>&nbsp;</p></td></tr><tr><td style="vertical-align: bottom;"><figure role="group" class="caption caption-img align-center"><img alt="Figura 6" data-entity-type="file" data-entity-uuid="f782bf3e-621e-46d5-bdaf-f94062492a93" src="/sites/default/files/inline-images/fig6.jpg"><figcaption>Figura 6</figcaption></figure><p>&nbsp;</p></td><td style="vertical-align: bottom;"><figure role="group" class="caption caption-img align-center"><img alt="Figura " data-entity-type="file" data-entity-uuid="848b40e6-785d-46e8-aebb-c094975cc44f" height="680" src="/sites/default/files/inline-images/fig7.jpg" width="899"><figcaption>Figura 7</figcaption></figure><p>&nbsp;</p></td></tr><tr><td style="vertical-align: bottom;"><figure role="group" class="caption caption-img align-center"><img alt="Figura 8" data-entity-type="file" data-entity-uuid="e814ebbd-857c-477c-981b-6b9d87a12dfd" src="/sites/default/files/inline-images/fig8.jpg"><figcaption>Figura 8</figcaption></figure><p>&nbsp;</p></td><td style="vertical-align: bottom;"><figure role="group" class="caption caption-img align-center"><img alt="Figura 9" data-entity-type="file" data-entity-uuid="55e9492f-ff4e-4664-8ed1-c9ada152d3d2" height="400" src="/sites/default/files/inline-images/fig9.jpg" width="532"><figcaption>Figura 9</figcaption></figure><p>&nbsp;</p></td></tr></tbody></table>
+![](/sites/default/files/guzman_new.webp)
 
 ### _El eco de la sombra_
 
@@ -187,7 +186,7 @@ Con todo, es posible que el legado del expresionismo, aquel movimiento revolucio
 
 [6] Este tema resultaba atractivo al pueblo alemán de la época, que buscaba los orígenes de su raza en el Lejano Oriente.
 
-[7] Extraído de _Der Kinematograph_. 911 (1924), disponible en [https://archive.org/details/kinematograph-1924-09/page/n3/mode/2up](https://archive.org/details/kinematograph-1924-09/page/n3/mode/2up); _Der Kinematograph_ fue la primera revista alemana dedicada a la crítica cinematográfica. Entre 1920 y 1935 desempeñó un papel destacado durante los últimos períodos de Wilhelmine y Weimar y sigue siendo una fuente clave para los historiadores del cine en la actualidad.
+[7] Extraído de \_Der Kinematograph\_. 911 (1924), disponible en [https://archive.org/details/kinematograph-1924-09/page/n3/mode/2up](https://archive.org/details/kinematograph-1924-09/page/n3/mode/2up); _Der Kinematograph_ fue la primera revista alemana dedicada a la crítica cinematográfica. Entre 1920 y 1935 desempeñó un papel destacado durante los últimos períodos de Wilhelmine y Weimar y sigue siendo una fuente clave para los historiadores del cine en la actualidad.
 
 ## Bibliografía
 
@@ -232,6 +231,10 @@ Con todo, es posible que el legado del expresionismo, aquel movimiento revolucio
 -   7\. _Ibid._
 -   8\. _Raskolnikow_ (1922 o 1923)
 -   9\. _Ibid._
+
+## 
+
+***
 
 ## Referencia electrónica
 
