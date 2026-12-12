@@ -1,35 +1,43 @@
 ---
-lang: "es"
-translationKey: "251"
-created: "2021-10-26T16:30:36.000Z"
-slug: "apostilla-la-leyenda-de-el-dorado-y-la-emergencia-de-lo-imaginario-en-america-latina-251"
-title: "Apostilla. La leyenda de «El Dorado» y la emergencia de lo imaginario en América Latina"
-section: "41º 9’ S 71º 8’ W"
+title: Apostilla. La leyenda de «El Dorado» y la emergencia de lo imaginario en América Latina
+slug: apostilla-la-leyenda-de-el-dorado-y-la-emergencia-de-lo-imaginario-en-america-latina-251
+translationKey: '251'
+created: 2021-10-26T16:30:36.000Z
+section: 41º 9’ S 71º 8’ W
 issue: 4
 issueOrder: 14
-author: "Daniela Evangelina Chazarreta"
-abstract: "Presentación de la sección sobre la leyenda de El Dorado. Retoma la idea, compartida por la crítica, de que la literatura latinoamericana surge de las crónicas de Indias y del imaginario construido a partir de ellas, y presenta dos artículos: el de Agostina Rusiani, sobre las estrategias discursivas con que Walter Raleigh construye El Dorado en The Discovery of Guiana, y el de Catherine Alès y Michel Pouyllau, que estudia las proyecciones de la leyenda en las literaturas francesa e inglesa y en Los pasos perdidos de Alejo Carpentier."
-abstractSource: editorial
+author: Daniela Evangelina Chazarreta
+email: ''
+affiliation: ''
+abstract: ''
+abstractSource: ''
 keywords:
-  - "Daniela Evangelina Chazarreta"
-  - "literatura latinoamericana"
-  - "imaginario"
-  - "El Dorado"
-  - "Catherine Alès"
-  - "Michel Pouyllau"
-  - "Alejo Carpentier"
-  - "Agostina Rusiani"
-  - "paisaje"
-  - "espacio"
-  - "Colonialismo"
-  - "nuevo mundo"
-  - "América y Europa"
-  - "Traducción"
-heroImage: "/sites/default/files/ct-paper/hyp.4_chazarreta-1_0.png"
-pdf: "/sites/default/files/ct-paper/hyperborea_04_chazarreta-apostilla_leyenda_el_dorado_imaginario_america.pdf"
+  - Daniela Evangelina Chazarreta
+  - literatura latinoamericana
+  - imaginario
+  - El Dorado
+  - Catherine Alès
+  - Michel Pouyllau
+  - Alejo Carpentier
+  - Agostina Rusiani
+  - paisaje
+  - espacio
+  - Colonialismo
+  - nuevo mundo
+  - América y Europa
+  - Traducción
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/hyp.4_chazarreta-1_0.png
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_04_chazarreta-apostilla_leyenda_el_dorado_imaginario_america.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/apostilla-la-leyenda-de-el-dorado-y-la-emergencia-de-lo-imaginario-en-america-latina-251
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/apostilla-la-leyenda-de-el-dorado-y-la-emergencia-de-lo-imaginario-en-america-latina-251"
+lang: es
 ---
+
 * * *
 
 Una de las importantes coincidencias de la crítica es afirmar que la emergencia de la literatura latinoamericana no solo surge en las crónicas de Indias, sino también en el imaginario que se construyó a partir de ellas sobre el denominado «Nuevo Mundo». En una mentalidad franqueada por diversos artefactos culturales (sirenas, amazonas, paraísos terrenales), estos traslados de una cultura predominantemente medieval con algunos rasgos renacentistas, se despliegan sobre el territorio no solo a partir de mitos grecolatinos y cristianos, sino también de la presencia de lo maravilloso, lógica promisoria de las expresiones estéticas que harían su aparición en diversos hitos de la cultura latinoamericana.
