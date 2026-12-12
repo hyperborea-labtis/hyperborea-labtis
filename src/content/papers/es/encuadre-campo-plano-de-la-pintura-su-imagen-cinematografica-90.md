@@ -8,7 +8,7 @@ issue: 1
 issueOrder: 10
 author: Bernard Vouilloux
 email: ''
-affiliation: Université Paris-Sorbonne, CNRS/Paris-Sorbonne CELLF 16-21
+affiliation: Université Paris-Sorbonne, CNRS / Paris-Sorbonne CELLF 16-21
 abstract: ''
 abstractSource: ''
 keywords:
@@ -65,7 +65,7 @@ Al hacer aparecer como tal al intervalo entre el marco pictórico y la imagen ci
 
 ## A través de los campos
 
-En el sistema clásico, abierto por la perspectiva geométrica en torno a un punto central, la superficie cubierta por los pigmentos forma con el límite materializado por el marco uno de los componentes de la representación. Ésta, no obstante, sólo puede construirse negando la materialidad que la constituye: la pirámide visual, cuyo vértice superior coincide con el lugar que ocupa el espectador, se calcula en relación con un plano transparente desde donde se desprenden las líneas de la perspectiva convergentes hacia el punto de fuga, de manera que el volumen ilusionista comprendido entre el plano transparente y el fondo pintado oculta la superficie del soporte y establezce sus propios límites.[\[14\]](#14) Lejos de dar a ver el mundo, la célebre _finestra_ a la que Alberti se refiere en el libro primero de _De pictura_ da a ver la _historia_, superficie pintada narrativa _o_ narración pictórica: «[Primero] inscribo un rectángulo de ángulos rectos tan grande como lo desee, el cual se considera que es una ventana abierta a través de la cual veo lo que quiero pintar (la _istoria_)»(7).[\[15\]](#15)
+En el sistema clásico, abierto por la perspectiva geométrica en torno a un punto central, la superficie cubierta por los pigmentos forma con el límite materializado por el marco uno de los componentes de la representación. Ésta, no obstante, sólo puede construirse negando la materialidad que la constituye: la pirámide visual, cuyo vértice superior coincide con el lugar que ocupa el espectador, se calcula en relación con un plano transparente desde donde se desprenden las líneas de la perspectiva convergentes hacia el punto de fuga, de manera que el volumen ilusionista comprendido entre el plano transparente y el fondo pintado oculta la superficie del soporte y establezce sus propios límites.[\[14\]](#14) Lejos de dar a ver el mundo, la célebre _finestra_ a la que Alberti se refiere en el libro primero de _De pictura_ da a ver la _historia_, superficie pintada narrativa _o_ narración pictórica: «[Primero] inscribo un rectángulo de ángulos rectos tan grande como lo desee, el cual se considera que es una ventana abierta a través de la cual veo lo que quiero pintar (la \_istoria\_)»(7).[\[15\]](#15)
 
 En tanto que el rectángulo permite construir el plano, la superficie destinada a la pintura se confunde con lo que estamos acostumbrados a llamar «campo». Meyer Schapiro ha sido el primero en señalar este «elemento no mimético del signo icónico»: «Hoy en día, asumimos como recursos indispensables la forma rectangular y la lisura neta de la hoja de papel sobre la que dibujamos y escribimos. Sin embargo, ese campo no se corresponde en nada con la naturaleza o la imaginería mental donde los fantasmas de la memoria visual aparecen en un ilimitado vacío abstracto» (7).[\[16\]](#16)
 
@@ -187,4 +187,4 @@ Traducción: Lucrecia Radyk
 
 ## Referencia electrónica
 
-Vouilloux, Bernard. «Encuadre, campo, plano: de la pintura a su imagen cinematográfica*».* _Hyperborea. Revista de ensayo y creación._ 1 (2018): 132-149. [https://www.hyperborea-labtis.org/es/paper/encuadre-campo-plano-de-la-pintura-su-imagen-cinematografica-90](/es/paper/encuadre-campo-plano-de-la-pintura-su-imagen-cinematografica-90)
+Vouilloux, Bernard. «Encuadre, campo, plano: de la pintura a su imagen cinematográfica». _Hyperborea. Revista de ensayo y creación._ 1 (2018): 132-149. [https://www.hyperborea-labtis.org/es/paper/encuadre-campo-plano-de-la-pintura-su-imagen-cinematografica-90](/es/paper/encuadre-campo-plano-de-la-pintura-su-imagen-cinematografica-90)
