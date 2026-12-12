@@ -8,7 +8,7 @@ issue: 8
 issueOrder: 2
 author: Paula Zori
 email: pzori@unrn.edu.ar
-affiliation: Universidad Nacional de Río Negro, Labratorio Texto, Imagen y Sociedad, CONICET
+affiliation: Universidad Nacional de Río Negro – Laboratorio Texto, Imagen y Sociedad / CONICET
 abstract: 'Este artículo explora una paradoja que caracteriza a la cultura visual fin-de-siècle: el advenimiento de nuevas tecnologías ópticas prometió mayor claridad y objetividad pero desencadenó una estética del borramiento. A través de una lectura comparada de L’Ève future (1886), de Villiers de l’Isle-Adam, y de la Iconographie photographique de la Salpêtrière (1877–1880), examinaremos los modos en que la literatura y fotografía decimonónica representan —e intervienen— el cuerpo de la mujer. Aquí atenderemos a un escenario moderno que destaca por su hipervisibilidad y por encarnar una hibridez entre arte y ciencia.'
 abstractSource: ''
 keywords:
