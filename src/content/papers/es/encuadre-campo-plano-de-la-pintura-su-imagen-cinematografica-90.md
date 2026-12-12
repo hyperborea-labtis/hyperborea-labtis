@@ -187,4 +187,4 @@ Traducción: Lucrecia Radyk
 
 ## Referencia electrónica
 
-Vouilloux, Bernard. «Encuadre, campo, plano: de la pintura a su imagen cinematográfica\*».\* _Hyperborea. Revista de ensayo y creación._ 1 (2018): 132-149. [https://www.hyperborea-labtis.org/es/paper/encuadre-campo-plano-de-la-pintura-su-imagen-cinematografica-90](/es/paper/encuadre-campo-plano-de-la-pintura-su-imagen-cinematografica-90)
+Vouilloux, Bernard. «Encuadre, campo, plano: de la pintura a su imagen cinematográfica*».* _Hyperborea. Revista de ensayo y creación._ 1 (2018): 132-149. [https://www.hyperborea-labtis.org/es/paper/encuadre-campo-plano-de-la-pintura-su-imagen-cinematografica-90](/es/paper/encuadre-campo-plano-de-la-pintura-su-imagen-cinematografica-90)
