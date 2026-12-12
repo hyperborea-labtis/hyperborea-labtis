@@ -7,7 +7,7 @@
  * For every added or modified src/content/**\/*.md it applies src/lib/content-diff.ts (with tests): losing a
  * field that keeps URLs alive, changing a slug without an alias, pasted base64 images and broken link
  * syntax fail; vanished or newly empty fields only warn. A deleted file warns: its address will answer 404
- * unless a redirect covers it. In CI the base is the pull request's base commit.
+ * unless a redirect covers it. In CI the base is HEAD^1, the main commit the pull request was merged onto.
  */
 import { spawnSync } from "node:child_process";
 import fs from "node:fs";

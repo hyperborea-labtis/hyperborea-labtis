@@ -1,28 +1,34 @@
 ---
-lang: "es"
-translationKey: "397"
-created: "2025-11-29T02:36:00.000Z"
-slug: "el-escenario-como-utero-397"
-title: "El Escenario como Útero: reseña  sobre una performance de Astrid Gómez Grosschadl"
-section: "Afinidades electivas"
+title: 'El Escenario como Útero: reseña  sobre una performance de Astrid Gómez Grosschadl'
+slug: el-escenario-como-utero-397
+translationKey: '397'
+created: 2025-11-29T02:36:00.000Z
+section: Afinidades electivas
 issue: 8
 issueOrder: 14
-author: "Fedra Roberto"
-email: "froberto@unrn.edu.ar"
-affiliation: "Universidad Nacional de Río Negro, Laboratorio Texto, Imagen y Sociedad, S. C. de Bariloche, Escuela Metropolitana de Arte Dramático, Ciudad de Buenos Aires"
-abstract: "La reseña presenta la performance sexi, cálida y 3d, ideada, dirigida e interpretada por Astrid Gómez Grosschadl, y la recorre en cuatro apartados (lugar, materia, sonido y performance) escritos en segunda persona desde la experiencia del espectador. A partir de la idea de Karen Barad del vacío como útero, lee el escenario como un espacio uterino donde nacen materiales como cabello, plástico, gelatina, globos y piedras, que la intérprete transforma en sensaciones. Con Deleuze, Jane Bennett, Le Breton y DeLanda, analiza las fuerzas que actúan sobre el cuerpo, la vitalidad de la materia, el sonido, la ausencia del rostro como anterioridad a la individuación y la gelatina y la piedra como alusiones a la evolución. Destaca como eje de la pieza, vinculada al mito del origen, la des-jerarquización entre lo humano y lo no humano."
-abstractSource: editorial
+author: Fedra Roberto
+email: froberto@unrn.edu.ar
+affiliation: Universidad Nacional de Río Negro, Laboratorio Texto, Imagen y Sociedad, S. C. de Bariloche, Escuela Metropolitana de Arte Dramático, Ciudad de Buenos Aires
+abstract: ''
+abstractSource: ''
 keywords:
-  - "performance"
-  - "Argentina"
-  - "Astrid Gómez Grosschadl"
-  - "sexi, cálida y 3d"
-  - "materialidad"
-heroImage: "/sites/default/files/ct-paper/roberto.jpg"
-pdf: "/sites/default/files/ct-paper/hyperborea_08_roberto-escenario-como-utero-grosschadl.pdf"
+  - performance
+  - Argentina
+  - Astrid Gómez Grosschadl
+  - sexi, cálida y 3d
+  - materialidad
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/roberto.jpg
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_08_roberto-escenario-como-utero-grosschadl.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/el-escenario-como-utero-397
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/el-escenario-como-utero-397"
+lang: es
 ---
+
 * * *
 
 ## (lugar)
