@@ -10,7 +10,7 @@ author: Laura Petrecca
 email: ''
 affiliation: ''
 abstract: ''
-abstractSource: editorial
+abstractSource: ''
 keywords:
   - posía contemporánea
   - Argentina
