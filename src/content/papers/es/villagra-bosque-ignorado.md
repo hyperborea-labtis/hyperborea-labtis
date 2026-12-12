@@ -92,6 +92,6 @@ Memoria geológica sobre los millones de años de crecimiento del paisaje pampea
 
 Villagra Tulián, María Evangelina. «_El bosque ignorado: esculturas._ Gabriela López – Bosquemadura.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 235–243.
 
-URL: [https://hyperborea-labtis.org/es/paper/villagra-bosque-ignorado ](https://hyperborea-labtis.org/es/paper/villagra-bosque-ignorado)
+URL: [https://hyperborea-labtis.org/es/paper/villagra-bosque-ignorado ](/es/paper/villagra-bosque-ignorado)
 
 DOI: [https://doi.org/10.5281/zenodo.23890064](https://doi.org/10.5281/zenodo.23890064)
