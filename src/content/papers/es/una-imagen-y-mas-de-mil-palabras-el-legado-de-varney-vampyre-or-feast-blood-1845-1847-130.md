@@ -8,7 +8,7 @@ issue: 2
 issueOrder: 2
 author: Nicolás Coria Nogueira
 email: ''
-affiliation: Universidad de Buenos Aires, Facultad de Filosofía y Letras
+affiliation: Universidad de Buenos Aires / Facultad de Filosofía y Letras
 abstract: ''
 abstractSource: ''
 keywords:
@@ -41,7 +41,7 @@ La Revolución Industrial en el siglo XIX supuso un período de grandes cambios 
 
 ## Palabras clave
 
-ficción de vampiros — _penny dreadfuls_ — influencias.
+ficción de vampiros — _penny dreadfuls_ — influencias
 
 ## _Title_
 
@@ -53,7 +53,7 @@ _The Industrial Revolution of the 19th century was a period of great changes for
 
 ## _Keywords_
 
-_vampire fiction_ — _penny dreadfuls_ — _influence._
+_vampire fiction_ — _penny dreadfuls_ — _influence_
 
 * * *
 
