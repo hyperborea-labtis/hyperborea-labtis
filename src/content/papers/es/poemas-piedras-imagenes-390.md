@@ -34,14 +34,20 @@ lang: es
 
 <div class="text-align-right">
 
-«La piedra es un diario impresionista del clima, acumulado durante millones de desastres»
-Ósip Mandelstam, sobre Dante \\[1\](#01)
+_«La piedra es un diario impresionista del clima, acumulado durante millones de desastres»_
+_Ósip Mandelstam, sobre Dante[1]_
 
 </div>
 
 <br>
 
-#### ✴︎
+<div class="text-align-center">
+
+✴︎
+
+</div>
+
+<br>
 
 La naturaleza crea sin detenerse, dispone en el mundo elementos distintos que conviven en mayor tensión o armonía, parece una actividad natural también establecer relaciones entre ellos, inventar historias para comprenderlos, acercarlos. Los poemas pueden tomar formas momentáneas que se convierten en lugares seguros desde donde avanzar, piedras, siempre distintas, en las cuales apoyarse y encontrar imágenes. La desaparición de las personas en una ciudad, el deambular por una playa buscando suerte, la creación de un monstruo marino, el origen del relámpago. Hay algo en la organización de la fantasía que tiene valor para mí, como si en lugar de ocultarse, pudiera encontrar su lugar. Pienso en la posibilidad de extraer una esencia material del mundo de los poemas, como si ese mundo aéreo tuviera en verdad un corazón sólido.
 
@@ -59,4 +65,4 @@ DOI: [https://doi.org/10.5281/zenodo.17664604](https://doi.org/10.5281/zenodo.1
 
 * * *
 
-_John Ruskin. Rocks and torrent,_ Glenfinlas. _1853, acuarela sobre papel, det._
+John Ruskin. _Rocks and torrent_, _Glenfinlas_. _1853, acuarela sobre papel, det._
