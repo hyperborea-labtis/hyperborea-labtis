@@ -1,33 +1,41 @@
 ---
-lang: "es"
-translationKey: "234"
-created: "2021-10-26T21:17:58.000Z"
-slug: "mirta-rosenberg-breve-antologia-poetica-234"
-title: "Mirta Rosenberg. Breve antología poética"
-section: "Manet et manebit"
+title: Mirta Rosenberg. Breve antología poética
+slug: mirta-rosenberg-breve-antologia-poetica-234
+translationKey: '234'
+created: 2021-10-26T21:17:58.000Z
+section: Manet et manebit
 issue: 4
 issueOrder: 13
-author: "Selección de Gabby de Cicco"
-abstract: "Selección de poemas de Mirta Rosenberg realizada por Gabby De Cicco, con textos de libros como Pasajes (1984), Teoría sentimental (1994), El arte de perder (1998) y Cuaderno de oficio (2016), reproducidos de El árbol de palabras (2018). Los poemas giran en torno a la palabra y la dificultad de nombrar lo real, el amor y el dolor, el arte como contacto, la escritura de las mujeres en «Mujeres a la página», los sentidos y el lenguaje, el duelo por la madre en «Retrato terminado» y la relación entre autobiografía y egoísmo a partir de una pregunta de Iris Murdoch. Incluye el texto en prosa «Mi oficio», donde la poesía aparece como una isla o reserva a la que recurrir ante la escasez de sentimientos y pensamientos, y una nota biográfica sobre quien realizó la selección."
-abstractSource: editorial
+author: Selección de Gabby de Cicco
+email: ''
+affiliation: ''
+abstract: ''
+abstractSource: ''
 keywords:
-  - "mirta rosenberg"
-  - "Poesía contemporánea"
-  - "Antología"
-  - "Gabby de Cicco"
-  - "Literatura argentina"
-  - "Pasajes 1984"
-  - "Madam 1988"
-  - "Teoría sentimental 1994"
-  - "El arte de perder 1998"
-  - "Paisaje interior 2012"
-  - "Cuaderno de oficio 2016"
-  - "Editorial Bajo la Luna"
-heroImage: "/sites/default/files/ct-paper/hyp.4_rosenberg.jpg"
-pdf: "/sites/default/files/ct-paper/hyperborea_04_rosenberg-breve_antologia_poetica.pdf"
+  - mirta rosenberg
+  - Poesía contemporánea
+  - Antología
+  - Gabby de Cicco
+  - Literatura argentina
+  - Pasajes 1984
+  - Madam 1988
+  - Teoría sentimental 1994
+  - El arte de perder 1998
+  - Paisaje interior 2012
+  - Cuaderno de oficio 2016
+  - Editorial Bajo la Luna
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/hyp.4_rosenberg.jpg
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_04_rosenberg-breve_antologia_poetica.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/mirta-rosenberg-breve-antologia-poetica-234
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/mirta-rosenberg-breve-antologia-poetica-234"
+lang: es
 ---
+
 * * *
 
 ENTREDICHO
@@ -50,6 +58,10 @@ por leyendas que dudan
 o distintos, pero acercados,  
 ni por la afrenta  
                               o el simulacro.
+
+<br>
+
+<br>
 
 Funda,  
                   palabra,  
@@ -88,11 +100,25 @@ En tu cielo
                                            en tu celo  
 el mayor silencio.
 
+<br>
+
+<br>
+
+<br>
+
+<div class="text-align-center">
+
 · ✣ ·
+
+</div>
 
 INHERENCIA
 
-                                                                          *a mis hijos*
+<br>
+
+                                                            _a mis hijos_
+
+<br>
 
 No puedo ser la acacia,  
 y debería. La realidad  
@@ -162,9 +188,23 @@ ni descarta, ni parece
 
 pero presente.
 
+<br>
+
+<br>
+
+<br>
+
+<div class="text-align-center">
+
 · ✣ ·
 
+</div>
+
+<br>
+
 DESPROPÓSITO
+
+<br>
 
 Toda la noche preparamos  
 nuestro día  
@@ -186,9 +226,27 @@ otra cosa: amo,
                                  y seguiría  
 siendo otra cosa.
 
-de *Pasajes* (1984)
+<div class="text-align-right">
+
+de _Pasajes_ (1984)
+
+</div>
+
+<br>
+
+<br>
+
+<br>
+
+<div class="text-align-center">
 
 ⟣ ✣ ⟢
+
+</div>
+
+<br>
+
+<br>
 
 EXCLUSIVAMENTE calla, verdadera dama,  
 anunciando una exigencia, un drama,  
@@ -213,7 +271,13 @@ de la noria de este pobre corazón de muselina
 fina, exclusiva, bella, y ella  
 recibe en casa.
 
+<div class="text-align-center">
+
 · ✣ ·
+
+</div>
+
+<br>
 
 EN EL MOMENTO de nacer, poco más tarde,  
 no hubo sentidos revelados. Lo auspicioso  
@@ -230,12 +294,18 @@ bajo ese signo! Haber nacido. A diario
 el tedio vuelve del revés el derecho natural,  
 y el asedio es del sitio de lo mismo:  
 Al no desear, me muero. Quiero a ese pájaro  
-de mal aguero, el que amenaza *Mad am I*  
+de mal aguero, el que amenaza _Mad am I_  
 con énfasis final y tanto élan… Madam, ¡ay!,  
 perdamos tiempo si todo está perdido, hablemos  
 trivialmente del paso, del abismo.
 
+<div class="text-align-center">
+
 · ✣ ·
+
+</div>
+
+<br>
 
 LA DESAZÓN, el agotamiento, la razón  
 que da el silencio y la presencia  
@@ -256,7 +326,13 @@ y el aquí que nada insume, pero resta
 el tiempo de decirlo, cuando el mirlo  
 se ha posado, al fin, sobre esta rama.
 
+<div class="text-align-center">
+
 · ✣ ·
+
+</div>
+
+<br>
 
 EL ARTE sería tocarte, un invento,  
 insignificante si el olvido lo demora. Lo siento  
@@ -266,7 +342,7 @@ extraviada en el jardín
 
 y devuelta por el sinfín  
 de las horas transcurridas: una… dos… tres…  
-Si te toco, ¿cómo es? Hay *lo mucho de lo poco*, digo  
+Si te toco, ¿cómo es? Hay _lo mucho de lo poco_, digo  
 el beso, el exceso del miraje y… ¿puede ser, ahora sigo,  
 el encaje de tu aliento
 
@@ -278,47 +354,75 @@ confundo confetti con maná
 
 pero igual estoy perdida  
 entre viejas cartografías de la ruta de la seda  
-y la pasión como centro. ¡*Ah corazón*, me decía,  
-*explícate como yo*, que estoy adentro de un cuerpo  
+y la pasión como centro. ¡_Ah corazón_, me decía,  
+_explícate como yo_, que estoy adentro de un cuerpo  
 y sin embargo con vida!
 
+<div class="text-align-center">
+
 · ✣ ·
+
+</div>
+
+<br>
 
 MI SUFRIMIENTO es uno que no te interesa.  
 Un grano de arena en el desierto  
 de tu pena, que es infinita. Por mi parte
 
+<br>
+
 creo en la marmita donde cuece  
 un caldo diferente, y yo sonrío.  
 Estoy pendiente de tu gesto, y este estío
+
+<br>
 
 da un calor que no parece la pasión. La pasión  
 es el dolor de la madre, esto que conviene  
 no creer, pera da mientes. Estés
 
+<br>
+
 donde estés al fin tendrás que escucharme.  
 No darme la razón sino el tesoro del sonido  
 y la pura vibración de la belleza
+
+<br>
 
 que saludo como tuya, como ésa  
 que no sabe estar pero se queda,  
 y yo retengo. No te tengo,
 
+<br>
+
 quiero decir que me reniegas. Renegada,  
 soy la nada que subsiste, y en las cláusulas  
 deseadas voy debida:
+
+<br>
 
 me enfermo y me intoxico de tu voz  
 y digo no a quien nada  
 me requiera.
 
+<br>
+
+<div class="text-align-center">
+
 · ✣ ·
 
-*EL ALMA enamorada huele a encierro*. Abrirle  
+</div>
+
+<br>
+
+_EL ALMA enamorada huele a encierro_. Abrirle  
 una ventana sería que me amaras  
 de manera que yo viera, más allá de mis narices,  
 tus quimeras. Digamos,  
 por ejemplo,
+
+<br>
 
 el «arte efímero», como esculpir sobre hielo,  
 y lo hacen en Japón. Pero yo, que tenía el don  
@@ -326,17 +430,23 @@ del instante, quería el cielo y también
 la duración, que sería,  
 pongamos,
 
+<br>
+
 arte de melancolía y de repetición. Tocarte antes,  
 de una vez y para siempre, convertirme en daga  
 que fuera, a su turno, atravesada por la espada  
 y de tu sufrimiento y tu energía  
 a pesar de,
 
-reconozcámoslo, su cualidad afilada o calmante. *Mi alma es  
-cuarto de enfermo*, enamorada como está y estoy  
+<br>
+
+reconozcámoslo, su cualidad afilada o calmante. _Mi alma es_  
+_cuarto de enfermo_, enamorada como está y estoy  
 cerrada para que de allí vida no se escape,  
 aunque huya sentimiento, confesión, salida,  
 sin duda
+
+<br>
 
 yermo de emergencia —la presencia es desagradable  
 si farfulla en un lenguaje incomprensible y no es morada  
@@ -344,12 +454,16 @@ de significación. Estoy herida y cuánto, alma, madre mía,
 está vendado tu dolor que sería,  
 no obstante,
 
-lo entrañable de esa llaga. *Haga lo que haga  
-alguien las paga*, pero aquí el proverbio queda corto y,  
+<br>
+
+lo entrañable de esa llaga. _Haga lo que haga_  
+_alguien las paga_, pero aquí el proverbio queda corto y,  
 efímero o durable, el arte con su ultranza  
 se hace aborto, estéril o sutil, del mismo sentimiento  
 intratable.  
 Aunque,
+
+<br>
 
 hay que decirlo, el desborde no resulta suficiente  
 y lo notable, como siempre, es el dolor  
@@ -357,19 +471,41 @@ de saberlo. No hay templanza: si vivo en un infierno,
 es que me enferma el autorretrato. El relato,  
 en todo caso,
 
+<br>
+
 es tierno abrazo de futilidad y encierro. La verdad,  
 harina de un costal aparte y tal vez, sólo tal vez,  
 todo arte sea efímero, o lo es. Tocarte es despropósito,  
 pero asesina belleza subsiste y si me viste,  
 porfío,
 
+<br>
+
 mejor lo explícito es callado.
 
-de *Teoría sentimental* (1994)
+<br>
+
+<div class="text-align-right">
+
+de _Teoría sentimental_ (1994)
+
+</div>
+
+<br>
+
+<br>
+
+<br>
+
+<div class="text-align-center">
 
 ⟣✣⟢
 
+</div>
+
 MUJERES A LA PÁGINA
+
+<br>
 
 Fuimos a derivar como una isla sin continente  
 y el mar empieza a ser visible. Seremos mujeres  
@@ -377,6 +513,8 @@ al borde del agua y allí nos miraremos bajo el sol
 que enrojece a las mujeres que se miran en el agua  
 con la intención más bella de encontrarse  
 en el cielo, desdichas invisibles.
+
+<br>
 
 Aunque seamos tan feas como es posible,  
 una pintura que nadie quiso pintar,  
@@ -386,7 +524,11 @@ palabras que no llegarán y esperaremos,
 un vaso donde el agua no ha querido  
 encontrar su forma, y la dejarás correr.
 
+<br>
+
 A la página, mujer.
+
+<br>
 
 ¡Oh esos dos dulces átomos de hidrógeno,  
 la bomba de la guerra más el óbolo  
@@ -394,7 +536,11 @@ de oxígeno! ¡Nos dice que el mundo
 es mundo! ¡No se puede,  
 mujeres, escribir con agua!
 
+<br>
+
 ¿No se puede escribir con agua?
+
+<br>
 
 Sin embargo, este cuerpo que no es  
 ejemplar de la escultura ni accidente todavía  
@@ -403,9 +549,15 @@ y ya su propia manera de imitarlo:
 agua para el corazón que es agua para la cabeza.  
 Agua es tres cuartas partes de lo que pesa.
 
+<br>
+
 ¿Se puede escribir con agua?
 
+<br>
+
 A la página, mujer.
+
+<br>
 
 Después de todo, el fin del arte es el placer,  
 del que bien podríamos abstenernos  
@@ -419,6 +571,8 @@ estaremos a su altura, enrojecidas por el sol,
 ruborizadas ante el propio calor,  
 como sardinas nadando en aguardiente.
 
+<br>
+
 Eso es el mundo, etc. Una metáfora imposible  
 como agua de la luna. Y también está una:  
 digamos eau-de-vie, aqua vitae, agua de vida.  
@@ -427,33 +581,59 @@ que no siempre podemos trasegar
 pero que hay que beber lo mismo para que el pozo  
 no se seque y se haga arena ciega, agua sin sed.
 
+<br>
+
 ¿Se puede escribir con ella?
+
+<br>
 
 A la página, mujer.
 
+<br>
+
+<br>
+
+<div class="text-align-center">
+
 · ✣ ·
 
+</div>
+
+<br>
+
 DOMINGO 21
+
+<br>
 
 Les hablo a los sentidos. Sé  
 que no tengo razón y a veces no salva  
 el gusto, Lengua, por las palabras.
 
+<br>
+
 Soy una sílaba impuesta  
 sobre el Sentido del Mundo.
+
+<br>
 
 Una preposición mínima.  
 Sobrepuesta, contrapuesta,  
 una Apuesta del Ser apósita  
 del Verbo.
 
+<br>
+
 Hablo con los sentidos. Hay matices  
 levísimos que cambian el sabor total  
 del alimento, o totalmente  
 el sabor del alimento.
 
+<br>
+
 Y el gusto de la cocinera  
 es sólo una conjetura,
+
+<br>
 
 una rosa  
 que es una rosa construida con un tomate  
@@ -461,23 +641,45 @@ es una rosa
 metáfora para las papilas,  
 primero para las pupilas.
 
+<br>
+
 El alimento de tu alimento,  
 Lengua, es tu alimento.
 
+<br>
+
+<br>
+
+<br>
+
+<div class="text-align-center">
+
 · ✣ ·
 
+</div>
+
+<br>
+
 RETRATO TERMINADO
+
+<br>
 
 Es una manera de decir  
 quiero quedarme sin palabras,  
 perder sin comentarios.
 
+<br>
+
 Hasta cuándo voy a hablar  
 de lo que ya no está.
+
+<br>
 
 De la que ya no está  
 viéndome escribir de ella.  
 ¡Y con esos ojos!
+
+<br>
 
 También yo de noche los abro  
 y miro el silencio  
@@ -485,13 +687,19 @@ en la oscuridad
 donde el retrato termina  
 sin que lo alcance a ver
 
+<br>
+
 y pienso  
 y pienso  
 y pienso
 
+<br>
+
 en temas como vos  
 que no parecen tener  
 vencimiento,
+
+<br>
 
 en tu deseo de llegar a casa:  
 con la llave preparada,  
@@ -500,7 +708,11 @@ te dejabas caer en tu puerta
 casi con la voluntad incierta  
 de una hoja en otoño,
 
+<br>
+
 esa clase de vencimiento,
+
+<br>
 
 y esos ojos más bien dorados  
 de los que decías en las descripciones  
@@ -509,22 +721,32 @@ cada ocasión con buenos ojos
 que no me miran más,  
 aunque los recuerde.
 
+<br>
+
 Y ahora  
 quiero quedarme  
 sin palabras. Saber perder  
 lo que se pierde.
 
+<br>
+
 O eso parece.
+
+<br>
 
 Parece que las dos  
 nos hemos quedado sin madre:  
 yo sin vos  
 vos sin ella,
 
+<br>
+
 y sucesivamente,  
 como eslabones perdidos  
 y encontrados por un rato  
 con los padres,
+
+<br>
 
 pero ésa es otra historia  
 que está mejor contada  
@@ -532,8 +754,12 @@ en la foto de casamiento
 para la que palabras  
 nunca tuve,
 
+<br>
+
 como si fuera anticipo  
 de mi propio vencimiento.
+
+<br>
 
 De los padres decías que el tuyo  
 tenía ojos verdes,  
@@ -544,24 +770,36 @@ tu manera
 de embellecer el retrato  
 era tu manera de verlo.
 
+<br>
+
 De ella decías en cambio  
 desde su muerte no fui la misma,  
 y ésa sería tal vez tu manera  
 de no terminar el retrato.
 
+<br>
+
 La palabra no.  
 Lo mismo digo yo.
+
+<br>
 
 Aunque también se diría una ocasión  
 más bien vulgar: en general,  
 todos nos quedamos sin ella,
 
+<br>
+
 y esa ausencia de luz parece  
 descansar los ojos  
 sin vaciarlos. Los anima,
 
+<br>
+
 o los vuelve hacia la oscuridad,  
 que es donde el retrato termina.
+
+<br>
 
 Dijo mi padre de la suya:  
 nací con ella y ahora  
@@ -569,31 +807,60 @@ voy a tener que morirme
 solo. Y después  
 lo hizo.
 
+<br>
+
 Dijo mi maestro de la suya:  
 me pasé toda la vida para tener  
 la letra de mamá. Y después  
 la tuvo.
 
+<br>
+
 Era un dolor perfecto:  
 hablando de ella,  
 hablaban de sí mismos.
 
+<br>
+
 O eso parece.
+
+<br>
 
 Parece que perder  
 no es un arte difícil:  
 los muertos de verdad de uno  
 son víctimas amadas de los vivos.
 
+<br>
+
 De lo que cada uno dijo.
 
-de *El arte de perder* (1998)
+<br>
+
+<div class="text-align-right">
+
+de _El arte de perder_ (1998)
+
+</div>
+
+<br>
+
+<br>
+
+<br>
+
+<div class="text-align-center">
 
 ⟣✣⟢
 
+</div>
+
+<br>
+
 ¿SERÁ LA AUTOBIOGRAFÍA
 
-  
+<br>
+
 el arrepentimiento del egoísmo? Iris Murdoch puso esa  
               pregunta en boca  
 de un personaje de sus novelas, yo la convertí en mi abismo.  
@@ -635,9 +902,19 @@ enrarecida y mentirosa, y yo lamentaría tener que llegar a los
               perder, febril, mi amor y mi escritura, que casi siempre  
               fueron para mí, egoísta como soy, la sola y misma cosa.  
 
-  
-  
+<br>
+
+<br>
+
+<br>
+
+<div class="text-align-center">
+
 ・ ✣ ・
+
+</div>
+
+<br>
 
 MADRUGADA y viento  
 bajo el cielo lento  
@@ -656,8 +933,12 @@ cocinar papas
 zapallos y guisantes  
 y comérselos como un festín.
 
+<br>
+
 Las palabras, está comprobado,  
 no llegan a su fin.
+
+<br>
 
 De acá para allá todavía  
 cuando el día ostenta  
@@ -665,17 +946,35 @@ su cielo vespertino
 en camino a la oscuridad  
 y las palabras con su recuento
 
+<br>
+
 ―inválido y a tientas―  
 de lo que pasó y lo que es.  
 No hacer cuentas.
+
+<br>
 
 Sentarse y contar el aliento,  
 una respiración por vez.  
 Terminar.
 
+<br>
+
+<br>
+
+<br>
+
+<div class="text-align-center">
+
 ・ ✣ ・
 
+</div>
+
+<br>
+
 MI OFICIO
+
+<br>
 
 Siempre me imaginé la poesía como un territorio. Mejor aún, una isla. Es como si fuera una reserva, adonde todo podríamos recurrir cuando haya escasez de sentimientos en el mundo, e incluso de pensamientos. El mar circundante sería el pensamiento, la historia, la pintura o el paisaje.
 
@@ -695,15 +994,31 @@ Por eso me gustan tanto los poemas de animales: es como prestarles voz, tratando
 
 La poesía constante a lo largo de una vida convierte la apariencia en realidad, desenmascara. O eso o el abandono, la honestidad de dejar de escribir, dejar de repetir, repetir, repetir.
 
+<br>
+
+<br>
+
+<br>
+
+<div class="text-align-center">
+
 ・ ✣ ・
 
+</div>
+
+<br>
+
 UTILIDAD DE LA POESÍA A LAS TRES DE LA MAÑANA
+
+<br>
 
 Oscuridad. Un poco de silencio.  
 No hay viento. Ni llueve.  
 No ayuda la naturaleza  
 a hacer la hora  
 menos callada.
+
+<br>
 
 Con los ojos abiertos en la oscuridad  
 pienso rimas: de silencio  
@@ -712,36 +1027,64 @@ de naturaleza su delicadeza
 o su fortaleza, aunque nada  
 me da. La hora está vacía.
 
+<br>
+
 El ahora está vacío.  
 Si no viene la poesía,  
 no habrá nada.  
 El miedo vendrá.
 
-de *Cuaderno de oficio* (2016)
+<br>
+
+<div class="text-align-right">
+
+de _Cuaderno de oficio_ (2016)
+
+</div>
+
+<br>
+
+<div class="text-align-center">
 
 ⟣✣⟢
+
+</div>
 
 ![Rosenberg](/sites/default/files/inline-images/rosenberg.bio_.png)
 
+<div class="text-align-center">
+
 ⟣✣⟢
+
+</div>
+
+<br>
+
+<div class="text-align-right">
 
 Los poemas reproducidos forman parte de  
 «El árbol de palabras»  
 © bajolaluna editorial sas, 2018.  
 © herederos de M.R.
 
-* * *
-
-*Gabby De Cicco (Rosario, Santa Fe, Argentina, 1965). Poeta y artivistx lesbofeminista no binarie. Tiene siete libros de poesía publicados. El último es* Transgénica - Obra reunida*, de 2019. Desde 1990 coordina talleres / clínicas de escritura y lectura de poesía, y dicta cursos sobre literatura desde perspectivas feministas y queer. Su tarea como difusorx de poesía la realiza en diferentes redes y plataformas. Sus artículos han aparecido en diversos medios y revistas nacionales e internacionales, y sus poemas han sido incluidos en antologías y libros colectivos como* Proyecto NUM *(Madreselva, 2017),* Atlas de la poesía argentina II *(EUDLP, 2017),* Poliamor *(Anfibia papel, 2018) entre otros.*
-
-Agradecemos a la editorial Bajo la Luna \[[http://www.bajolaluna.com/bajo%20la%20luna%202/catalogo.html](http://www.bajolaluna.com/bajo%20la%20luna%202/catalogo.html)\] y a quienes detentan los derechos de estos textos el permiso para su publicación.
+</div>
 
 * * *
 
-*Imagen superior: detalle de* Mädchen mit Feuerlilien *de Paula Modersohn-Becker (fines s. XIX)*
+_Gabby De Cicco (Rosario, Santa Fe, Argentina, 1965). Poeta y artivistx lesbofeminista no binarie. Tiene siete libros de poesía publicados. El último es_ Transgénica - Obra reunida*, de 2019. Desde 1990 coordina talleres / clínicas de escritura y lectura de poesía, y dicta cursos sobre literatura desde perspectivas feministas y queer. Su tarea como difusorx de poesía la realiza en diferentes redes y plataformas. Sus artículos han aparecido en diversos medios y revistas nacionales e internacionales, y sus poemas han sido incluidos en antologías y libros colectivos como* Proyecto NUM _(Madreselva, 2017),_ Atlas de la poesía argentina II _(EUDLP, 2017),_ Poliamor _(Anfibia papel, 2018) entre otros._
+
+<br>
+
+Agradecemos a la editorial Bajo la Luna \[[http://www.bajolaluna.com/bajo%20la%20luna%202/catalogo.html](http://www.bajolaluna.com/bajo%20la%20luna%202/catalogo.html)] y a quienes detentan los derechos de estos textos el permiso para su publicación.
+
+* * *
+
+_Imagen superior: detalle de_ Mädchen mit Feuerlilien _de Paula Modersohn-Becker (fines s. XIX)_
+
+<br>
 
 ## Referencia electrónica
 
-Rosenberg, Mirta. «Breve antología poética». *Hyperborea. Revista de ensayo y creación.* 4 (2021): 194-219. [https://hyperborea-labtis.org/es/paper/mirta-rosenberg-breve-antologia-poetica-234](/es/paper/mirta-rosenberg-breve-antologia-poetica-234)
+Rosenberg, Mirta. «Breve antología poética». _Hyperborea. Revista de ensayo y creación._ 4 (2021): 194-219. [https://hyperborea-labtis.org/es/paper/mirta-rosenberg-breve-antologia-poetica-234](/es/paper/mirta-rosenberg-breve-antologia-poetica-234)
 
 DOI: [https://doi.org/10.5281/zenodo.5291602](https://doi.org/10.5281/zenodo.5291602)
