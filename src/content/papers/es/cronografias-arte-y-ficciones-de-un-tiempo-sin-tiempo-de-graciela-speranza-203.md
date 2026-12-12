@@ -1,32 +1,39 @@
 ---
-lang: "es"
-translationKey: "203"
-created: "2020-10-28T12:40:29.000Z"
-publishedDate: "2020-11-02"
-slug: "cronografias-arte-y-ficciones-de-un-tiempo-sin-tiempo-de-graciela-speranza-203"
-title: "Cronografías: arte y ficciones de un tiempo sin tiempo de Graciela Speranza"
-section: "Afinidades electivas"
+title: 'Cronografías: arte y ficciones de un tiempo sin tiempo de Graciela Speranza'
+slug: cronografias-arte-y-ficciones-de-un-tiempo-sin-tiempo-de-graciela-speranza-203
+translationKey: '203'
+created: 2020-10-28T12:40:29.000Z
+section: Afinidades electivas
 issue: 3
 issueOrder: 18
-author: "Fernando Julio Fantín"
-abstract: "La reseña presenta Cronografías. Arte y ficciones de un tiempo sin tiempo (Anagrama, 2017), de Graciela Speranza, libro sobre los sentidos que el arte contemporáneo puede tener hoy. Su punto de partida es el diálogo entre La Durée poignardée (1938) de René Magritte, que la autora vuelve a ver en el MoMA en 2013, y la instalación que Adrián Villar Rojas montó ese mismo año en Londres, gesto de constelar obras dispares que el libro extiende, en un prólogo, cuatro partes y un epílogo, a autores como Borges, Sebald o Anne Carson. Retoma su tesis de que la sociedad de consumo y la revolución digital comprimieron el tiempo en un presente instantáneo y efímero, frente al cual el arte abre otras temporalidades. El reseñista enmarca la lectura en la idea de nombrar como conquista, tomada de Juan Liscano, y en la noción de sujeto de Alain Badiou, y entiende ese arte como procedimiento de verdad y no como mercancía."
-abstractSource: editorial
+author: Fernando Julio Fantín
+email: ''
+affiliation: ''
+abstract: ''
+abstractSource: ''
 keywords:
-  - "Graciela Speranza"
-  - "arte contemporáneo"
-  - "René Magritte"
-  - "incertidumbre y esperanza"
-  - "Jorge Luis Borges"
-  - "W. G. Sebald"
-  - "Jorge Macchi"
-  - "Anne Carson"
-  - "Adrián Villar Rojas"
-  - "Patricio Pron"
-heroImage: "/sites/default/files/ct-paper/time_passes_22x.jpg"
-pdf: "/sites/default/files/ct-paper/hyperborea_03-fantin-cronografias-arte-y-ficciones-de-un-tiempo-sin-tiempo.pdf"
+  - Graciela Speranza
+  - arte contemporáneo
+  - René Magritte
+  - incertidumbre y esperanza
+  - Jorge Luis Borges
+  - W. G. Sebald
+  - Jorge Macchi
+  - Anne Carson
+  - Adrián Villar Rojas
+  - Patricio Pron
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: 2020-11-02
+heroImage: /sites/default/files/ct-paper/time_passes_22x.jpg
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_03-fantin-cronografias-arte-y-ficciones-de-un-tiempo-sin-tiempo.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/cronografias-arte-y-ficciones-de-un-tiempo-sin-tiempo-de-graciela-speranza-203
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/cronografias-arte-y-ficciones-de-un-tiempo-sin-tiempo-de-graciela-speranza-203"
+lang: es
 ---
+
 * * *
 
 «Nombrar es bautizar, pero también matar», decía Juan Liscano, el insigne poeta venezolano en la que fuera, tal vez, su obra capital: *Nuevo mundo Orinoco*. Toda historia convoca un momento inaugural y corteja una concepción más o menos palpable del tiempo. Nombra por cierto el fundador de mitos, el conquistador, el que llega para hacer del mundo, o de una parte del mundo, su propio territorio. «Su verbo arroja dardos, prende hogueras, dispersa la acechanza del silencio» (Liscano 63). Nombrar es de algún modo lastimar la realidad, segarla, dividirla (en el sentido analítico del término) en pos de apropiarnos (de una manera jamás exenta de violencia) de sus recursos o sus fundamentos.
