@@ -23,7 +23,7 @@ keywords:
 receivedDate: 2023-07-20
 evaluatedDate: 2023-09-09
 publishedDate: 2023-11-25
-heroImage: /sites/default/files/ct-paper/5.duras_.jpg
+heroImage: /sites/default/files/vogelfang_new.webp
 heroAlt: ''
 pdf: /sites/default/files/ct-paper/hyperborea_06_vogelfang-fotos-de-familia.pdf
 aliases: []
