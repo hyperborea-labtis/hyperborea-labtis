@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { liveHeaderProblems } from "../src/lib/headers-check.ts";
+import { liveHeaderProblems, homeLinkProblems } from "../src/lib/headers-check.ts";
 
 const PAGE_CSP =
   "default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; script-src 'self' 'wasm-unsafe-eval' 'sha256-AAA='; style-src 'self'";
@@ -55,8 +55,12 @@ test("page: permissions-policy keeps the sensors off and opts out of topics", ()
 });
 
 const ADMIN_CSP =
-  "default-src 'self'; script-src 'self' https://unpkg.com; style-src 'self' 'unsafe-inline' https://unpkg.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'";
-const admin = () => ({ "cache-control": "no-store", "x-robots-tag": "noindex, nofollow", "content-security-policy": `frame-ancestors 'none', ${ADMIN_CSP}` });
+  "default-src 'self'; script-src 'self' https://unpkg.com; style-src 'self' 'unsafe-inline' https://unpkg.com; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'";
+const admin = () => ({
+  "cache-control": "no-store",
+  "x-robots-tag": "noindex, nofollow",
+  "content-security-policy": `frame-ancestors 'none', ${ADMIN_CSP}`,
+});
 
 test("admin: no-store, noindex and the CMS's own policy", () => {
   assert.deepEqual(liveHeaderProblems("admin", admin()), []);
@@ -74,4 +78,55 @@ test("admin: the strict page policy must not leak into /admin (it would break th
 test("hashed assets are cached for a year, immutable", () => {
   assert.deepEqual(liveHeaderProblems("immutable", { "cache-control": "public, max-age=31536000, immutable" }), []);
   assert.match(liveHeaderProblems("immutable", { "cache-control": "public, max-age=3600" }).join(), /immutable/);
+});
+
+test("admin: the CMS policy must allow blob: frames, or the entry preview is blocked", () => {
+  const noFrames = {
+    ...admin(),
+    "content-security-policy": admin()["content-security-policy"].replace("frame-src 'self' blob:; ", ""),
+  };
+  assert.match(liveHeaderProblems("admin", noFrames).join(), /frame-src/);
+});
+
+const LINKS =
+  '</sitemap-index.xml>; rel="sitemap"; type="application/xml", </llms.txt>; rel="describedby"; type="text/plain", ' +
+  '<https://creativecommons.org/licenses/by-nc-nd/3.0/>; rel="license", </es/rss.xml>; rel="alternate"; type="application/rss+xml"';
+
+test("home: a Link header that points agents to the sitemap, llms.txt, the licence and the feed is fine", () => {
+  assert.deepEqual(homeLinkProblems("es", { link: LINKS }), []);
+});
+
+test("home: no Link header at all is reported", () => {
+  assert.match(homeLinkProblems("es", {}).join(), /link is missing/i);
+});
+
+test("home: each relation is required and named in the report", () => {
+  for (const rel of ["sitemap", "describedby", "license"]) {
+    const h = {
+      link: LINKS.split(", <")
+        .filter((x) => !x.includes(`rel="${rel}"`))
+        .join(", <"),
+    };
+    assert.match(homeLinkProblems("es", h).join(), new RegExp(rel));
+  }
+});
+
+test("home: the feed link must be the one of the page's own language", () => {
+  assert.match(homeLinkProblems("fr", { link: LINKS }).join(), /\/fr\/rss\.xml/);
+});
+
+const md = () => ({
+  "content-type": "text/markdown; charset=utf-8",
+  "x-robots-tag": "noindex",
+  "x-content-type-options": "nosniff",
+});
+
+test("markdown twin: text/markdown, noindex and nosniff is fine", () => {
+  assert.deepEqual(liveHeaderProblems("markdown", md()), []);
+});
+
+test("markdown twin: a wrong type, an indexable twin or a missing nosniff is reported by name", () => {
+  assert.match(liveHeaderProblems("markdown", { ...md(), "content-type": "text/plain" }).join(), /text\/markdown/);
+  assert.match(liveHeaderProblems("markdown", { ...md(), "x-robots-tag": undefined }).join(), /noindex/);
+  assert.match(liveHeaderProblems("markdown", { ...md(), "x-content-type-options": undefined }).join(), /nosniff/);
 });

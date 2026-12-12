@@ -11,6 +11,7 @@ export const ISSUE_YEARS: Record<number, number> = {
   6: 2023,
   7: 2024,
   8: 2025,
+  9: 2026,
 };
 
 export const ISSUE_NUMBERS = Object.keys(ISSUE_YEARS)

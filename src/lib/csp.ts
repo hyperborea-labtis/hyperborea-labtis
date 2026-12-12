@@ -81,11 +81,13 @@ export function cspProblems(text: string, { allowInlineStyle = false }: CspOptio
       if (csp.get(name)?.includes(bad)) problems.push(`${name} allows ${bad}`);
     }
   }
-  if (!allowInlineStyle && csp.get("style-src")?.includes("'unsafe-inline'")) problems.push("style-src allows 'unsafe-inline'");
+  if (!allowInlineStyle && csp.get("style-src")?.includes("'unsafe-inline'"))
+    problems.push("style-src allows 'unsafe-inline'");
   for (const [name, sources] of csp) {
     if (sources.includes("*")) problems.push(`${name} has a wildcard (*)`);
     if (scripty.includes(name) || name === "style-src") {
-      for (const scheme of ["http:", "https:"]) if (sources.includes(scheme)) problems.push(`${name} allows every ${scheme} source`);
+      for (const scheme of ["http:", "https:"])
+        if (sources.includes(scheme)) problems.push(`${name} allows every ${scheme} source`);
     }
   }
   return problems;
@@ -103,7 +105,8 @@ export function parseHeadersFile(text: string): HeaderRule[] {
     if (!raw.trim() || raw.trim().startsWith("#")) continue;
     if (/^\s/.test(raw)) {
       const i = raw.indexOf(":");
-      if (i > 0 && rules.length) rules[rules.length - 1].headers.push([raw.slice(0, i).trim(), raw.slice(i + 1).trim()]);
+      if (i > 0 && rules.length)
+        rules[rules.length - 1].headers.push([raw.slice(0, i).trim(), raw.slice(i + 1).trim()]);
     } else {
       rules.push({ path: raw.trim(), headers: [] });
     }
@@ -111,9 +114,18 @@ export function parseHeadersFile(text: string): HeaderRule[] {
   return rules;
 }
 
-/** The `_headers` rules that attach the page policy to every language path (and never to /*). */
-export function languageRules(csp: string): string {
-  const line = `  Content-Security-Policy: ${csp}`;
-  if (line.length > MAX_LINE) throw new Error(`the CSP line is ${line.length} characters; Cloudflare accepts at most ${MAX_LINE}`);
-  return LANGUAGE_PATHS.map((p) => `${p}\n${line}\n`).join("");
+/**
+ * The `_headers` rules that attach the page policy to every language path (and never to /*). `extra` adds more
+ * header lines to the rule of a path: they must live in that same rule, because Cloudflare does not merge two
+ * rules with the same path (the later replaces the earlier).
+ */
+export function languageRules(csp: string, extra: Record<string, string[]> = {}): string {
+  const rule = (path: string) => {
+    const lines = [`Content-Security-Policy: ${csp}`, ...(extra[path] ?? [])].map((l) => `  ${l}`);
+    for (const l of lines)
+      if (l.length > MAX_LINE)
+        throw new Error(`a header line is ${l.length} characters; Cloudflare accepts at most ${MAX_LINE}`);
+    return `${path}\n${lines.join("\n")}\n`;
+  };
+  return LANGUAGE_PATHS.map(rule).join("");
 }

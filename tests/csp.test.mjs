@@ -42,7 +42,8 @@ test("cspProblems: unsafe-inline / unsafe-eval in scripts, wildcards, missing ob
 });
 
 test("cspProblems: style-src 'unsafe-inline' is only tolerated when the caller says so (the CMS needs it)", () => {
-  const withStyle = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'";
+  const withStyle =
+    "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'";
   assert.match(cspProblems(withStyle).join(), /style-src/);
   assert.deepEqual(cspProblems(withStyle, { allowInlineStyle: true }), []);
 });
@@ -61,7 +62,10 @@ const FILE = `# comment
 
 test("parseHeadersFile: rules in order, header names kept, comments and blank lines ignored", () => {
   const rules = parseHeadersFile(FILE);
-  assert.deepEqual(rules.map((r) => r.path), ["/*", "/es", "/es/*"]);
+  assert.deepEqual(
+    rules.map((r) => r.path),
+    ["/*", "/es", "/es/*"],
+  );
   assert.deepEqual(rules[0].headers, [
     ["X-Content-Type-Options", "nosniff"],
     ["Content-Security-Policy", "frame-ancestors 'none'"],
@@ -72,11 +76,29 @@ test("parseHeadersFile: rules in order, header names kept, comments and blank li
 test("languageRules: one rule per language, for the page and everything under it, and never /* (it would hit /admin)", () => {
   const text = languageRules("default-src 'self'");
   const rules = parseHeadersFile(text);
-  assert.deepEqual(rules.map((r) => r.path), LANGUAGE_PATHS);
+  assert.deepEqual(
+    rules.map((r) => r.path),
+    LANGUAGE_PATHS,
+  );
   assert.deepEqual(LANGUAGE_PATHS, ["/es", "/es/*", "/en", "/en/*", "/fr", "/fr/*"]);
   for (const r of rules) assert.deepEqual(r.headers, [["Content-Security-Policy", "default-src 'self'"]]);
 });
 
 test("languageRules: refuses a line longer than the 2000 characters Cloudflare accepts", () => {
   assert.throws(() => languageRules("default-src " + "x".repeat(2000)), /2000/);
+});
+
+test("languageRules: extra headers go in the SAME rule as the policy (a second rule for the same path would replace it)", () => {
+  const text = languageRules("default-src 'self'", { "/es": ['Link: </llms.txt>; rel="describedby"'] });
+  const rules = parseHeadersFile(text);
+  assert.equal(rules.filter((r) => r.path === "/es").length, 1);
+  assert.deepEqual(rules.find((r) => r.path === "/es").headers, [
+    ["Content-Security-Policy", "default-src 'self'"],
+    ["Link", '</llms.txt>; rel="describedby"'],
+  ]);
+  assert.deepEqual(rules.find((r) => r.path === "/en").headers, [["Content-Security-Policy", "default-src 'self'"]]);
+});
+
+test("languageRules: an extra header line is also held to the 2000 character limit", () => {
+  assert.throws(() => languageRules("default-src 'self'", { "/es": ["Link: " + "x".repeat(2000)] }), /2000/);
 });
