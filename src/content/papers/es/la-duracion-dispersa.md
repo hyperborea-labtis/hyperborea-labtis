@@ -128,7 +128,7 @@ Entre fotografía y cine, entre memoria y temporalidad, el silencio aparece, as�
 
 Llarrull, Florencia. «La duración dispersa: silencio, memoria y temporalidad entre la imagen fotográfica y sus derivas audiovisuales.» _Hyperborea. Revista de ensayo y creación_, no 9, 2026, pp. 131–143.
 
-URL: [https://hyperborea-labtis.org/es/paper/la-duracion-dispersa](https://hyperborea-labtis.org/es/paper/la-duracion-dispersa)
+URL: [https://hyperborea-labtis.org/es/paper/la-duracion-dispersa](/es/paper/la-duracion-dispersa)
 
 DOI: [https://doi.org/10.5281/zenodo.23021879](https://doi.org/10.5281/zenodo.23021879)
 
