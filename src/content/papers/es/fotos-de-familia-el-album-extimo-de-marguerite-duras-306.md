@@ -303,7 +303,7 @@ En el comienzo de _L’Amant,_ Duras remite a la noción antigua de las fotograf
 -   Moronell, Claudia. «El espejo de papel.» _Metamorfosis y fronteras en la escritura francófona y cercanas_. Compilado por María Mercedes Borkosky y María Graciela Castro.  Universidad Nacional de Tucumán. Facultad de Filosofía y Letras, 2016. pp. 125-129.
 -   Muxel, Anne. _Individu et mémoire familiale._  Nathan, 1996.
 -   Nachtergael, Magali. _Les Mythologies individuelles. Récit de soi et photographie au 20e siècle_.  Rodopi, 2012.
--   Pinthon, Monique. «Marguerite Duras et l’autobiographie: le pacte de vérité en question.» _RELIEF,_ Vol. 3, no. 1, 2009, pp. 30-42. Poole, Deborah\*. Vision, Race, and Modernity: A Visual Economy of the Andean Image World\*.  Princeton University Press, 1997.
+-   Pinthon, Monique. «Marguerite Duras et l’autobiographie: le pacte de vérité en question.» _RELIEF,_ Vol. 3, no. 1, 2009, pp. 30-42. Poole, Deborah. *Vision, Race, and Modernity: A Visual Economy of the Andean Image World*.  Princeton University Press, 1997.
 -   Pou, Jordi V. «Álbum de familia 2.0: socialización de la memoria fotográfica. La era Smartphone/iPhone.» _Álbum de familia [re]presentación, [re]creación, e [in]materialidad de las fotografías familiares._ Editado por Pedro Vicente.  Oficina de Arte y Ediciones, 2013.
 -   Rose, Gillian. _Doing Family Photography: The Domestic, The Public and The Politics of Sentiment_.  Ashgate, 2010.
 -   Rouillé, André (ed.). _La famille_.  Presses universitaires de Vincennes (_La Recherche photographique_, no. 8), 1990.
@@ -315,9 +315,9 @@ En el comienzo de _L’Amant,_ Duras remite a la noción antigua de las fotograf
 -   \_\_\_\_\_; _La intimidad como espectáculo_. Fondo de Cultura Económica, 2008.
 -   \_\_\_\_\_; «En busca del aura perdida: espectacularizar la intimidad para ser alguien.» _Psicoperspectivas.cl_, vol. 3, no. 2, 2009. [https://www.psicoperspectivas.cl/index.php/psicoperspectivas/article/viewFile/83/82](https://www.psicoperspectivas.cl/index.php/psicoperspectivas/article/viewFile/83/82)
 -   Sontag, Susan. _Sur la photographie._  Union Générale d’Éditions, 1983.
--   Soulages, François. «La rupture dans les usages des images (photographiques) à l’ère du numérique.» _Verbum Analecta Neolatina,_ vol. 14\*,\* no. 1–2, 2013, pp. 20–38.
+-   Soulages, François. «La rupture dans les usages des images (photographiques) à l’ère du numérique.» _Verbum Analecta Neolatina,_ vol. 14, no. 1–2, 2013, pp. 20–38.
 -   Tremblay, Martine. «La mise en scène de l’amour: la photographie de mariage dans la deuxième moitié du xxe siècle.» _Enfances, Familles, Générations_, no. 7, otoño, 2007. [https://doi.org/10.7202/017788ar](https://doi.org/10.7202/017788ar)
--   Vieira Botti, Mariana Meloni. «Fotografia y fetiche: um olhar sobre a imagen da mulher.» _Cadernos Pagu,_ no\*.\* 21, 2003, pp. 103-131.
+-   Vieira Botti, Mariana Meloni. «Fotografia y fetiche: um olhar sobre a imagen da mulher.» _Cadernos Pagu,_ no. 21, 2003, pp. 103-131.
 -   Vircondelet, Alain. _Marguerite Duras. Vérité et légendes_.  Chêne, 1996.
 -   \_\_\_\_\_; _Rencontrer Marguerite Duras_. _Mille et une nuits_, 2014. [https://play.google.com/store/books/details/Rencontrer_Marguerite_Duras?id=1fvSAgAAQBAJ&gl=US](https://play.google.com/store/books/details/Rencontrer_Marguerite_Duras?id=1fvSAgAAQBAJ&gl=US)
 -   Vogefang, Lucía. _De Donnadie a Duras. La confirmación visual de una (imagen de) autora_. Tesis de Maestría en Sociología de la Cultura y el Análisis Cultural, IDAES-UNSAM, 2021.
