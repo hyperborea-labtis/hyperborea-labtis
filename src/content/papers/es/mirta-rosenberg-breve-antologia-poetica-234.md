@@ -38,7 +38,7 @@ lang: es
 
 * * *
 
-#### _Entredicho_
+ENTREDICHO
 
 Sobra,  
               palabra  
@@ -112,7 +112,7 @@ el mayor silencio.
 
 </div>
 
-#### _Inherencia_
+INHERENCIA
 
 <br>
 
