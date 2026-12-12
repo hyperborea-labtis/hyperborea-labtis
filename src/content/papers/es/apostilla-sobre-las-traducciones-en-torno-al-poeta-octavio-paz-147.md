@@ -8,7 +8,7 @@ issue: 2
 issueOrder: 16
 author: Daniela Evangelina Chazarreta
 email: ''
-affiliation: Universidad Nacional de La Plata, CONICET
+affiliation: Universidad Nacional de La Plata – CONICET
 abstract: ''
 abstractSource: ''
 keywords:
