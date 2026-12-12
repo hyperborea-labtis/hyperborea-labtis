@@ -13,7 +13,7 @@ export type NavItem = NavLink & { children?: NavLink[] };
 // and paginated, instead of only the current issue.
 export type Section = { label: string; path: string; allIssues?: boolean };
 
-// Shown in the main menu and footer.
+// Shown in the main menu.
 export const SECTIONS: Section[] = [
   { label: "Mare Sugenum", path: "Mare_Sugenum" },
   { label: "Kino LabTIS", path: "Kino_LabTIS" },
@@ -66,18 +66,6 @@ export function subfooterNav(locale: Locale): NavLink[] {
     { label: "Presentación", href: L("/presentacion") },
     { label: "Sobre Hyperborea", href: L("/sobre_hyperborea") },
   ];
-}
-
-export function footerInstitucional(locale: Locale): NavLink[] {
-  const L = (p: string) => `/${locale}${p}`;
-  return [
-    { label: "Sobre Hyperborea", href: L("/sobre_hyperborea") },
-    { label: "Presentación", href: L("/presentacion") },
-  ];
-}
-
-export function footerMenu(locale: Locale): NavLink[] {
-  return SECTIONS.map((s) => ({ label: s.label, href: `/${locale}/${s.path}` }));
 }
 
 export type Partner = { alt: string; src: string; height: number; href: string };

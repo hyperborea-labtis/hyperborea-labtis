@@ -1,52 +1,13 @@
 ---
-import {
-  footerInstitucional,
-  footerMenu,
-  subfooterNav,
-  PARTNERS,
-} from "../data/nav";
+import { subfooterNav, PARTNERS } from "../data/nav";
 import { useTranslations, type Locale } from "../i18n/config";
 
 interface Props {
   lang: Locale;
-  variant?: "full" | "minimal";
 }
-const { lang, variant = "full" } = Astro.props;
+const { lang } = Astro.props;
 const t = useTranslations(lang);
 ---
-
-{
-  variant === "full" && (
-    <div class="hb-topfooter">
-      <div class="hb-container">
-        <div class="hb-topfooter-row">
-          <nav class="hb-topfooter-col" aria-label={t("footer.institucional")}>
-            <h2 class="hb-topfooter-title">{t("footer.institucional")}</h2>
-            <ul class="hb-topfooter-menu">
-              {footerInstitucional(lang).map((link) => (
-                <li>
-                  <a href={link.href} {...(link.external ? { rel: "noopener" } : {})}>
-                    {link.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </nav>
-          <nav class="hb-topfooter-col" aria-label={t("footer.menu")}>
-            <h2 class="hb-topfooter-title">{t("footer.menu")}</h2>
-            <ul class="hb-topfooter-menu">
-              {footerMenu(lang).map((link) => (
-                <li>
-                  <a href={link.href}>{link.label}</a>
-                </li>
-              ))}
-            </ul>
-          </nav>
-        </div>
-      </div>
-    </div>
-  )
-}
 
 <footer class="hb-footer">
   <div class="hb-container">
@@ -70,7 +31,7 @@ const t = useTranslations(lang);
             rel="license noopener"
             target="_blank"
           >
-            <img src="/site/cc-88x31.png" alt={t("license.alt")} width="88" height="31" />
+            <img src="/site/cc-88x31.png" alt={t("license.alt")} width="88" height="31" loading="lazy" decoding="async" />
           </a>
         </p>
       </div>
@@ -91,7 +52,7 @@ const t = useTranslations(lang);
         <div class="hb-partners">
           {PARTNERS.map((p) => (
             <a href={p.href} target="_blank" rel="noopener">
-              <img src={p.src} alt={p.alt} width="140" height={p.height} />
+              <img src={p.src} alt={p.alt} width="140" height={p.height} loading="lazy" decoding="async" />
             </a>
           ))}
         </div>
