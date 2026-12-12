@@ -57,6 +57,8 @@ _ekphrasis — Romanticism — fiction_
 
 * * *
 
+.
+
 Acompañemos a Gotthold Ephraim Lessing por un momento —si no por la vida entera— y escuchemos con atención sus palabras: «El poeta jamás ha perdido de vista al pintor, ni el pintor al poeta» (57). De vez en cuando encontramos que un escritor ha decidido alumbrarnos con la belleza de una pintura en sus textos. Decide entonces, el escritor, realizar una descripción literaria de una obra de arte visual. Hace uso de medios diferentes que los del artista plástico para encontrar la forma precisa en que una descripción narrativizada representa lo que hallamos en la pintura o en la escultura; sin embargo, no hay exactitud, no hay precisión que las equipare. A pesar de su correlación, los efectos difieren en ambos casos, surgen distintos y, justamente en esa distinción, radica el valor de la écfrasis. Volvamos a Lessing, para recordar que «lo bello en una obra de arte no es lo que place a nuestros ojos, sino lo que a través de ellos place a nuestra imaginación» (50). Este es el caso de Tomás de Mattos, escritor uruguayo, que no ha perdido de vista al gran pintor francés Théodore Géricault y ha decidido incluir en su novela _La fragata de las máscaras_ (1996) una de las pinturas más importantes del Romanticismo francés, _La balsa de la Medusa_ (1819). El propósito de este trabajo es analizar la écfrasis de dicha pintura, presente en los últimos capítulos de la novela, y descubrir no solo sus efectos en tanto descripción de la belleza, sino también la función literaria que el uruguayo le otorga dentro del relato.
 
 Aquella relación entre texto y objeto plástico surge, a la vez, como relacional y representacional. La écfrasis, entonces, es tomada como el procedimiento retórico-discursivo utilizado en esas formas de representación (Pimentel 205). Podemos rastrear dicho procedimiento hasta los siglos _III_ y _IV_ d. C.; particularmente, en Hermógenes de Tarso, la _ekphrasis_ se definía, a grandes rasgos, como una forma de descripción extendida, vívida y detallada (Rivero 65). Más cerca a nuestro tiempo, Leo Spitzer brindaría una nueva definición, acaso de las más revisitadas para pensar el concepto: «la descripción poética de una obra de arte pictórica o escultórica» (Spitzer 72). En 1993, James Hefferman, tomando en cuenta las limitaciones de aquella definición spitzeriana, propone a la écfrasis como «la representación verbal de una representación visual» (3).[\[1\]](#01) Podemos sumar, a esta dinámica de construcción del concepto, el nombre de Claus Clüver; en primer primer lugar, por dar cuenta del problema de la noción de representabilidad al tratar de incluir en su definición al arte «no representativo» o «no figurativo». Así, para el autor, «Ekphrasis is the verbal representation of real or fictive configurations composed in a non-kinetic visual medium» (Clüver 33). En segundo lugar, Clüver advierte que el objeto plástico a ser representado verbalmente puede ser real o ficticio. Propone, entonces, que se hable de una «écfrasis referencial, cuando el objeto plástico tiene una existencia material autónoma, o de écfrasis nocional cuando el objeto “representado” solamente existe en y por el lenguaje» (Pimentel 207).
@@ -110,8 +112,6 @@ Al contemplar el lienzo, nos encontramos con una estampa desaforada que destila 
 La pintura perturbó los estratos más profundos de la colectividad francesa, abriendo un debate de gran controversia, ya que simbolizaba una «Francia derrotada que naufragaba tristemente tras las gestas napoleónicas» (81). Así, _La balsa de la Medusa_ constituye un punto de inflexión en la historia del arte francés y occidental. Según Verónica Ventura, no solo le presentaba a la sociedad francesa sus propias contiendas, sino que termina por erigirse, a la vez, como introducción al Romanticismo en aquella sociedad (107). De allí la potencia crítica de la pintura que destacan Rodríguez de Viguri y García.
 
 <figure><img src="/sites/default/files/inline-images/undapablo.figura1_0.jpg" alt="La balsa de Medusa" title="Théodore Géricault. La balsa de la Medusa. 1818–1819, óleo sobre lienzo, 491 × 716 cm, Museo del Louvre, París"><figcaption>Théodore Géricault. _La balsa de la Medusa_. 1818–1819, óleo sobre lienzo, 491 × 716 cm, Museo del Louvre, París</figcaption></figure>
-
-Théodore Géricault. _La balsa de la Medusa._ 1818–1819, óleo sobre lienzo, 491 × 716 cm, Museo del Louvre, París
 
 ## III.-
 
@@ -204,4 +204,4 @@ DOI: [https://doi.org/10.5281/zenodo.17664257](https://doi.org/10.5281/zenodo.17
 
 * * *
 
-_Imagen superior: Théodore Géricault._ La balsa de la Medusa\*. 1818–1819, det.\*
+_Imagen superior: Théodore Géricault._ La balsa de la Medusa. _1818–1819, det._

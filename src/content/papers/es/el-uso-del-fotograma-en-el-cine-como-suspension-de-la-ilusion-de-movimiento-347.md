@@ -1,40 +1,47 @@
 ---
-lang: "es"
-translationKey: "347"
-created: "2024-11-05T19:23:00.000Z"
-slug: "el-uso-del-fotograma-en-el-cine-como-suspension-de-la-ilusion-de-movimiento-347"
-title: "El uso del fotograma en el cine como suspensión de la ilusión de movimiento"
-section: "Kino LabTIS"
+title: El uso del fotograma en el cine como suspensión de la ilusión de movimiento
+slug: el-uso-del-fotograma-en-el-cine-como-suspension-de-la-ilusion-de-movimiento-347
+translationKey: '347'
+created: 2024-11-05T19:23:00.000Z
+section: Kino LabTIS
 issue: 7
 issueOrder: 9
-author: "Paulo Pécora"
-affiliation: "Fundación Universidad del Cine (FUC), CABA, Argentina"
-abstract: "El ensayo examina la paradoja del cine, que produce la ilusión de movimiento a partir de imágenes fijas, y el modo en que diversos cineastas la ponen en evidencia frente a un cine institucionalizado que busca ocultarla. Tras repasar los antecedentes, de la cronofotografía de Muybridge y Marey al stop trick de Méliès, analiza obras que trabajan sobre el fotograma: la proyección ralentizada en Nirvana de Emiliano Cativa y Colibrí de Azucena Losana, la imagen detenida en Maya Deren, la fotografía fija en Letter to Jane de Godard y Gorin, La Jetée de Chris Marker, leída con Deleuze como crisis de la imagen-acción, los trabajos de Raúl Ruiz y Agnès Varda, el cuadro a cuadro de Jorge Honik y el parpadeo de Arnulf Rainer de Peter Kubelka. Concluye que estas obras revelan la ontología fotográfica del cine, cuyo dinamismo nace de la descomposición del movimiento en fases estáticas."
-abstractSource: editorial
+author: Paulo Pécora
+email: ''
+affiliation: Fundación Universidad del Cine (FUC), CABA, Argentina
+abstract: ''
+abstractSource: ''
 keywords:
-  - "fotograma"
-  - "cine de autor"
-  - "movimiento"
-  - "Muybridge"
-  - "Georges Méliès"
-  - "Jean Epstein"
-  - "Maya Deren"
-  - "Agnès Varda"
-  - "Raúl Ruíz"
-  - "Peter Kubelka"
-  - "Jean-Luc Godard"
-  - "Paul Sharits"
-  - "Michael Powell"
-  - "Chris Marker"
-  - "La Jetée"
-  - "Jorge Honik"
-  - "ensayo/cine ensayo"
-  - "montaje"
-heroImage: "/sites/default/files/ct-paper/pecora_jetee.png"
-pdf: "/sites/default/files/ct-paper/hyperborea_07_pecora-uso_del_fotograma_en_cine.pdf"
+  - fotograma
+  - cine de autor
+  - movimiento
+  - Muybridge
+  - Georges Méliès
+  - Jean Epstein
+  - Maya Deren
+  - Agnès Varda
+  - Raúl Ruíz
+  - Peter Kubelka
+  - Jean-Luc Godard
+  - Paul Sharits
+  - Michael Powell
+  - Chris Marker
+  - La Jetée
+  - Jorge Honik
+  - ensayo/cine ensayo
+  - montaje
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/pecora_jetee.png
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_07_pecora-uso_del_fotograma_en_cine.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/el-uso-del-fotograma-en-el-cine-como-suspension-de-la-ilusion-de-movimiento-347
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/el-uso-del-fotograma-en-el-cine-como-suspension-de-la-ilusion-de-movimiento-347"
+lang: es
 ---
+
 * * *
 
 La esencia paradójica del cine está en su propia capacidad de crear ilusión de movimiento en base a una sumatoria de instantes o fragmentos estáticos. Genera continuidad a partir de la segmentación. Produce dinamismo mediante la quietud, a partir de la sumatoria de fotogramas que se encadenan diacrónicamente, uno detrás del otro (o mejor dicho, uno encima del otro), generando una sensación móvil gracias a su cercanía y a los espacios oscuros que la obturación de la cámara provoca entre ellos.

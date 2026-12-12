@@ -1,21 +1,29 @@
 ---
-lang: "es"
-translationKey: "194"
-created: "2020-10-30T14:37:54.000Z"
-publishedDate: "2020-11-02"
-slug: "manchas-de-humedad-palabras-que-restituyen-la-experiencia"
-title: " Manchas de humedad. palabras que restituyen la experiencia del observador"
-section: "Manet et manebit"
+title: Manchas de humedad. palabras que restituyen la experiencia del observador
+slug: manchas-de-humedad-palabras-que-restituyen-la-experiencia
+translationKey: '194'
+created: 2020-10-30T14:37:54.000Z
+section: Manet et manebit
 issue: 3
 issueOrder: 11
-author: "Juan Santander Leal[1]"
-heroImage: "/sites/default/files/ct-paper/santader_leal_manchas2x.jpg"
-pdf: "/sites/default/files/ct-paper/hyperborea_03_santander_leal-manchas-de-humedad-palabras-que-restituyen.pdf"
+author: Juan Santander Leal[1]
+email: ''
+affiliation: ''
+abstract: ''
+abstractSource: ''
+keywords: []
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: 2020-11-02
+heroImage: /sites/default/files/ct-paper/santader_leal_manchas2x.jpg
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_03_santander_leal-manchas-de-humedad-palabras-que-restituyen.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/manchas-de-humedad-palabras-que-restituyen-la-experiencia
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/manchas-de-humedad-palabras-que-restituyen-la-experiencia"
-abstract: "La reseña presenta Manchas de humedad, de Rodolfo Reyes, reescritura de La proximidad del tsunami donde lo cotidiano se vuelve extraño entre lo lírico y lo narrativo. Tras una primera parte de infancia y paisaje pampeano o patagónico, la segunda, en fragmentos numerados, es la bitácora del aislamiento de un joven que proyecta paisajes despoblados en las manchas de humedad de su casa. El reseñista evoca a W. G. Sebald y la adherencia de Eugenio Montale, y sitúa el libro entre prosa y poesía, imagen y narración, memoria y olvido."
-abstractSource: editorial
+lang: es
 ---
+
 * * *
 
 *Manchas de humedad* es una reescritura del poemario *La proximidad del tsunami* (Buenos Aires, Zindo y Gafuri, 2015), que despliega una experiencia de lo cotidiano volviéndose extraño. En este libro, encontramos un texto entrecruzado por procedimientos líricos y narrativos, sin decantar por una forma determinada. Esto genera un aplazamiento de significado y resolución de lo narrado, a través de imágenes que parten precisas, pero cuyo objetivo es difuminar los espacios y los sujetos localizados en ellas.
