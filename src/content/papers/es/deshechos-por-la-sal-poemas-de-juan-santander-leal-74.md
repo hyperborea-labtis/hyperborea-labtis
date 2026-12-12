@@ -101,37 +101,26 @@ como una enfermedad y su remedio.
 
 </div>
 
-La piel está despoblada al amanecer,
+<br>
 
-se abre la boca de los peatonales,
-
-las clavículas son caminos cortados,
-
-el pelo negro tapa los derrumbes,
-
-la dentadura es tan difícil de olvidar.
-
-Detrás de la persiana alguien muestra
-
-el cuarzo por primera vez a un niño.
-
-La prosa golpea los muros,
-
-en la mesa hay una negra coliflor
-
-que todavía parece comestible.
-
-Cada siesta es un ejemplo,
-
-Cada hora de trabajo es un ejemplo.
-
-El carpintero espera que su oficio
-
-sea necesario nuevamente
-
-y dos ancianos comparan sus manos
-
+La piel está despoblada al amanecer,  
+se abre la boca de los peatonales,  
+las clavículas son caminos cortados,  
+el pelo negro tapa los derrumbes,  
+la dentadura es tan difícil de olvidar.  
+Detrás de la persiana alguien muestra  
+el cuarzo por primera vez a un niño.  
+La prosa golpea los muros  
+en la mesa hay una negra coliflor  
+que todavía parece comestible.  
+Cada siesta es un ejemplo,  
+Cada hora de trabajo es un ejemplo.  
+el carpintero espera que su oficio  
+sea necesario nuevamente  
+y dos ancianos comparan sus manos  
 como si fuesen de un metal rayado.
+
+<br>
 
 <div class="text-align-center">
 
@@ -165,24 +154,30 @@ Me dirijo a los estacionamientos que con mis amigos usamos como cancha de fútb
 Los bailarines dejan la televisión y comienzan a perder su tiempo en las hemerotecas  
                                                                     / y en las salas de fotocopiado.
 
+<br>
+
 <div class="text-align-center">
 
 ⋊ ・ ・ ⋉
 
 </div>
+
+<br>
 
 El perro duerme en el living de su amo y las esquinas se limpian con la llovizna.  
 Después de fumar busco palabras aplastadas por la luz, como una paloma su comida  
 en la basura.  
 La fiebre y la tos llegan puntualmente y siento juguetes de madera en los zapatos.  
-El sol abriga los pasajes y hay espacios en blanco para que los niños soplen humo sobre ellos.  
-Los profesores se agrupan a la entrada del museo como una colección de minerales.
+El sol abriga los pasajes y hay espacios en blanco para que los niños soplen humo sobre ellos.
+Los profesores se agrupan a la entrada del museo como una colección de minerales. 
 
 <div class="text-align-center">
 
 ⋊ ・ ・ ⋉
 
 </div>
+
+<br>
 
 Ella me pregunta si sé cocinar, si quiero ir de viaje.  
 Me habla de los balnearios que dan forma al ceceo que calma su cerebro.  
