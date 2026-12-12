@@ -1,37 +1,44 @@
 ---
-lang: "es"
-translationKey: "259"
-created: "2021-10-26T16:15:00.000Z"
-slug: "espacio-e-imaginacion-la-construccion-de-la-leyenda-de-el-dorado-en-discovery-de-sir-walter"
-title: "Espacio e imaginación: la construcción de la leyenda de El Dorado en The Discovery de Sir Walter Raleigh"
-section: "41º 9’ S 71º 8’ W"
+title: 'Espacio e imaginación: la construcción de la leyenda de El Dorado en The Discovery de Sir Walter Raleigh'
+slug: espacio-e-imaginacion-la-construccion-de-la-leyenda-de-el-dorado-en-discovery-de-sir-walter
+translationKey: '259'
+created: 2021-10-26T16:15:00.000Z
+section: 41º 9’ S 71º 8’ W
 issue: 4
 issueOrder: 15
-author: "Agostina Rusiani"
-affiliation: "Universidad Nacional de La Plata, Instituto de Investigaciones, en Humanidades y Ciencias Sociales [IdIHCS]"
-abstract: "El artículo analiza las estrategias con que Sir Walter Raleigh construye el espacio de la Guayana en The Discovery (1596), carta de relación escrita para justificar ante la reina Isabel I y los inversores el fracaso de su expedición de 1595 en busca de Manoa o El Dorado y obtener apoyo para regresar. Se lo lee como un paisaje palimpsesto atravesado por intertextos españoles y lenguas nativas, y se examinan los tópicos que lo configuran: el oro, cuya ausencia se suple con testimonios ajenos; la abundancia de recursos que Inglaterra necesitaba; el vergel o jardín; la virginidad y lo femenino, que vinculan la tierra con la reina virgen, las Amazonas y las mujeres nativas; y lo maravilloso, sostenido en la experiencia propia y en relatos como el de los Ewaipanoma. Se concluye que estos tópicos forman un entramado que presenta el territorio del modo más atractivo para la reina, en favor de la conquista y la colonización."
-abstractSource: editorial
+author: Agostina Rusiani
+email: ''
+affiliation: Universidad Nacional de La Plata – Instituto de Investigaciones, en Humanidades y Ciencias Sociales [IdIHCS]
+abstract: ''
+abstractSource: ''
 keywords:
-  - "Agostina Rusiani"
-  - "Sir Walter Raleigh"
-  - "The Discovery"
-  - "literatura latinoamericana"
-  - "Colonialismo"
-  - "imaginario"
-  - "paisaje"
-  - "espacio"
-  - "lo maravilloso"
-  - "Isabel I"
-  - "Inglaterra"
-  - "Catherine Alès"
-  - "Michel Pouyllau"
-  - "América y Europa"
-  - "El Dorado"
-heroImage: "/sites/default/files/ct-paper/hyp.4_rusiani_0.png"
-pdf: "/sites/default/files/ct-paper/hyperborea_04_rusiani_espacio_e_imaginacion_el_dorado_sir_raleigh.pdf"
+  - Agostina Rusiani
+  - Sir Walter Raleigh
+  - The Discovery
+  - literatura latinoamericana
+  - Colonialismo
+  - imaginario
+  - paisaje
+  - espacio
+  - lo maravilloso
+  - Isabel I
+  - Inglaterra
+  - Catherine Alès
+  - Michel Pouyllau
+  - América y Europa
+  - El Dorado
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/hyp.4_rusiani_0.png
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_04_rusiani_espacio_e_imaginacion_el_dorado_sir_raleigh.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/espacio-e-imaginacion-la-construccion-de-la-leyenda-de-el-dorado-en-discovery-de-sir-walter
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/espacio-e-imaginacion-la-construccion-de-la-leyenda-de-el-dorado-en-discovery-de-sir-walter"
+lang: es
 ---
+
 * * *
 
 Sir Walter Raleigh partió hacia la Guayana al comando de cinco naves en febrero de 1595, buscaba instalar un imperio inglés en esta zona de América denominada en ese entonces Nuevo Mundo. Estaba convencido de que allí existía un reino maravilloso donde el oro abundaba: la ciudad de Manoa, o como los españoles la llamaban, El Dorado. Ello, en gran parte, debido a informes que se sustraían de barcos españoles y a relatos que le habían contado personas como Pedro Sarmiento de Gamboa, quien había sido apresado y llevado a Inglaterra luego de un ataque al barco donde se encontraba. Esta ciudad estaba ubicada, según las presunciones de la época, en Guayana cerca del Lago Parima, entre el río Amazonas y el Orinoco. Raleigh logra persuadir a la Reina Isabel I[\[1\]](#01) que ir hacia el sur del Nuevo Mundo les permitiría expandir el poder de Inglaterra y así hacerse de riquezas aún más grandes de las que obtenía España, su acérrima enemiga; es así como envía una expedición al Orinoco. Anna María Leoni (2004) sostiene que Raleigh fue, efectivamente, quien logró que el problema de la colonización fuera asumido como una política de Estado. Durante este periodo, España era una potencia cuyo prestigio se basaba principalmente en los territorios que controlaba en América y las cuantiosas riquezas que obtenía de ello. Hasta la propuesta de Raleigh, los corsarios al servicio de la corona inglesa asaltaban los barcos españoles para despojarlos de los cargamentos que llevaban a Europa. Tener control sobre territorio americano implicaría, en efecto, tener acceso directo al oro y así obtener ventaja sobre España logrando la preeminencia sociopolítica anhelada.
