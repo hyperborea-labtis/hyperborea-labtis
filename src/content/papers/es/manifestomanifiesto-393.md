@@ -157,6 +157,6 @@ Haynes, Scott, Oliver Hockenhull y Doug Chomyn. «Manifesto/Manifiesto.»  _Hyp
 URL: [https://www.hyperborea-labtis.org/es/paper/manifestomanifiesto-393](/es/paper/manifestomanifiesto-393)   
 DOI: [https://doi.org/10.5281/zenodo.17739901](https://doi.org/10.5281/zenodo.17739901)
 
-_Imagen superior: fotograma de_ Clouds\*, dirigido por Fumiko Klyooka y Scott Hayens, 1985, película en 16 mm.\*
+_Imagen superior: fotograma de_ Clouds, *dirigido por Fumiko Klyooka y Scott Hayens, 1985, película en 16 mm.*
 
 * * *
