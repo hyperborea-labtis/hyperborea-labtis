@@ -1,6 +1,7 @@
 import { defineCollection } from "astro:content";
-import { z } from "astro:schema";
+import { z } from "astro/zod";
 import { glob } from "astro/loaders";
+import type { Loader } from "astro/loaders";
 
 const localeEnum = z.enum(["es", "en", "fr"]);
 
@@ -10,7 +11,7 @@ const blankToUndefined = (v: unknown) => (v === "" || v === null ? undefined : v
 const optionalDate = z.preprocess(blankToUndefined, z.coerce.date().optional());
 // Same for other optional non-text fields an editor may clear in the CMS.
 const optionalPositiveInt = z.preprocess(blankToUndefined, z.number().int().positive().optional());
-const optionalUrl = z.preprocess(blankToUndefined, z.string().url().optional());
+const optionalUrl = z.preprocess(blankToUndefined, z.url().optional());
 
 // Extra URLs of the old site that must keep working, one path per line, each
 // starting with "/". They become redirects to this entry at build time
@@ -22,11 +23,29 @@ const aliases = z.array(z.string().startsWith("/")).default([]);
 // share a basename (e.g. presentacion.md) collide and only one survives.
 const keepPathId = ({ entry }: { entry: string }) => entry.replace(/\.md$/, "");
 
+// The CMS saves a new entry with `slug: ''` when the editor leaves the Slug field blank. The file name
+// is already the public address (the folder-based i18n names every language after it), so an empty slug
+// means "the file name": the page is built instead of failing with "Missing parameter".
+const slugFromFile = (base: string): Loader => {
+  const loader = glob({ pattern: "**/*.md", base, generateId: keepPathId });
+  return {
+    ...loader,
+    load: (context) =>
+      loader.load({
+        ...context,
+        parseData: ((props) => {
+          const slug = typeof props.data.slug === "string" ? props.data.slug.trim() : "";
+          return context.parseData({ ...props, data: { ...props.data, slug: slug || props.id.split("/").pop() } });
+        }) as typeof context.parseData,
+      }),
+  };
+};
+
 // Academic papers. Structured metadata lives in frontmatter; only the article
 // prose lives in the Markdown body. One file per language; `translationKey`
 // (the Drupal node UUID) links the translations of the same paper.
 const papers = defineCollection({
-  loader: glob({ pattern: "**/*.md", base: "./src/content/papers", generateId: keepPathId }),
+  loader: slugFromFile("./src/content/papers"),
   schema: z.object({
     lang: localeEnum.optional(),
     translationKey: z.string().optional(),
@@ -62,7 +81,7 @@ const papers = defineCollection({
 
 // Activities / news (node--article, path /actividad/...): simpler than papers.
 const articles = defineCollection({
-  loader: glob({ pattern: "**/*.md", base: "./src/content/articles", generateId: keepPathId }),
+  loader: slugFromFile("./src/content/articles"),
   schema: z.object({
     lang: localeEnum.optional(),
     translationKey: z.string().optional(),
@@ -82,7 +101,7 @@ const articles = defineCollection({
 
 // Static institutional pages (Presentación, Sobre Hyperborea, Convocatorias…).
 const pages = defineCollection({
-  loader: glob({ pattern: "**/*.md", base: "./src/content/pages", generateId: keepPathId }),
+  loader: slugFromFile("./src/content/pages"),
   schema: z.object({
     lang: localeEnum.optional(),
     translationKey: z.string().optional(),

@@ -43,6 +43,14 @@ i18n:
   # Without this the title is required in all three languages. The site falls back to Spanish where a
   # translation does not exist.
   initial_locales: default
+  # Sveltia links the files of an entry, and a draft (pull request) to its published version, by this
+  # key whenever a file holds it as text. The default is `translationKey`, our Drupal ID field, which
+  # every new entry saves as '': all the drafts then pointed at the one published entry with an empty
+  # Drupal ID, so opening or deleting any draft hit another one. With a key no file uses, entries are
+  # linked by their file name, which every locale shares. Sveltia never writes it: our slugs are not
+  # localized. Do not rename it to an existing field (tests/cms-config.test.mjs checks it).
+  canonical_slug:
+    key: sveltiaCanonicalSlug
 
 collections:
   - name: papers
@@ -92,7 +100,7 @@ collections:
       - { name: aliases, label: URLs antiguas (redirecciones), widget: list, required: false, i18n: duplicate, hint: "Direcciones que deben seguir funcionando y llevar a este contenido, p. ej. /es/paper/slug-anterior. Una por línea, empiezan con /." }
       - { name: sourceUrl, label: URL original, widget: string, required: false, i18n: duplicate }
       - { name: draft, label: Ocultar del sitio (despublicar), widget: boolean, default: false, i18n: duplicate, hint: "Solo para retirar algo ya publicado. El estado Borrador/Revisión/Publicado se gestiona con el flujo editorial." }
-      - { name: body, label: Cuerpo, widget: markdown, i18n: true, pattern: ["^[\\s\\S]{80,}$", "El texto es muy corto. Escribe al menos un párrafo (unos 80 caracteres): el primero se usa como descripción en Google y en los listados."], hint: "El primer párrafo se usa como descripción del paper en Google, así que conviene que sea un párrafo completo. Si pegas texto desde Word o una web, revisa que las cursivas y los enlaces se vean bien." }
+      - { name: body, label: Cuerpo, widget: markdown, editor_components: [image, code-block, hr, space, align-right, align-center], i18n: true, pattern: ["^[\\s\\S]{80,}$", "El texto es muy corto. Escribe al menos un párrafo (unos 80 caracteres): el primero se usa como descripción en Google y en los listados."], hint: "El primer párrafo se usa como descripción del paper en Google, así que conviene que sea un párrafo completo. Si pegas texto desde Word o una web, revisa que las cursivas y los enlaces se vean bien. Para el pie de una imagen, escríbelo en su campo «Título» (no como párrafo aparte): se muestra debajo de la imagen. El nombre de una obra va entre guiones bajos: _La Cautiva_. Para un salto de línea dentro del mismo párrafo usa Mayús+Enter. Para separar secciones, usa el botón de línea horizontal; para dejar más aire entre dos párrafos, el botón «Espacio» (los Enter de más no dejan espacio). Para un epígrafe u otro texto alineado a la derecha, usa el botón «Alinear a la derecha»; para un texto centrado, «Centrar». No escribas etiquetas como <br> en el texto: se publican tal cual, como texto." }
 
   - name: articles
     label: Actividades
@@ -114,7 +122,7 @@ collections:
       - { name: aliases, label: URLs antiguas (redirecciones), widget: list, required: false, i18n: duplicate, hint: "Direcciones que deben seguir funcionando y llevar a este contenido, p. ej. /es/paper/slug-anterior. Una por línea, empiezan con /." }
       - { name: sourceUrl, label: URL original, widget: string, required: false, i18n: duplicate }
       - { name: draft, label: Ocultar del sitio (despublicar), widget: boolean, default: false, i18n: duplicate, hint: "Solo para retirar algo ya publicado. El estado Borrador/Revisión/Publicado se gestiona con el flujo editorial." }
-      - { name: body, label: Cuerpo, widget: markdown, i18n: true }
+      - { name: body, label: Cuerpo, widget: markdown, editor_components: [image, code-block, hr, space, align-right, align-center], i18n: true, hint: "Para el pie de una imagen, escríbelo en su campo «Título» (no como párrafo aparte): se muestra debajo de la imagen. El nombre de una obra va entre guiones bajos: _La Cautiva_. Para un salto de línea dentro del mismo párrafo usa Mayús+Enter. Para separar secciones, usa el botón de línea horizontal; para dejar más aire entre dos párrafos, el botón «Espacio» (los Enter de más no dejan espacio). Para un epígrafe u otro texto alineado a la derecha, usa el botón «Alinear a la derecha»; para un texto centrado, «Centrar». No escribas etiquetas como <br> en el texto: se publican tal cual, como texto." }
 
   - name: pages
     label: Páginas institucionales
@@ -131,7 +139,7 @@ collections:
       - { name: aliases, label: URLs antiguas (redirecciones), widget: list, required: false, i18n: duplicate, hint: "Direcciones que deben seguir funcionando y llevar a este contenido, p. ej. /es/paper/slug-anterior. Una por línea, empiezan con /." }
       - { name: sourceUrl, label: URL original, widget: string, required: false, i18n: duplicate }
       - { name: draft, label: Ocultar del sitio (despublicar), widget: boolean, default: false, i18n: duplicate, hint: "Solo para retirar algo ya publicado. El estado Borrador/Revisión/Publicado se gestiona con el flujo editorial." }
-      - { name: body, label: Cuerpo, widget: markdown, i18n: true, pattern: ["^[\\s\\S]{80,}$", "El texto es muy corto. Escribe al menos un párrafo (unos 80 caracteres): el primero se usa como descripción en Google y en los listados."], hint: "El primer párrafo se usa como descripción del paper en Google, así que conviene que sea un párrafo completo. Si pegas texto desde Word o una web, revisa que las cursivas y los enlaces se vean bien." }
+      - { name: body, label: Cuerpo, widget: markdown, editor_components: [image, code-block, hr, space, align-right, align-center], i18n: true, pattern: ["^[\\s\\S]{80,}$", "El texto es muy corto. Escribe al menos un párrafo (unos 80 caracteres): el primero se usa como descripción en Google y en los listados."], hint: "El primer párrafo se usa como descripción del paper en Google, así que conviene que sea un párrafo completo. Si pegas texto desde Word o una web, revisa que las cursivas y los enlaces se vean bien. Para el pie de una imagen, escríbelo en su campo «Título» (no como párrafo aparte): se muestra debajo de la imagen. El nombre de una obra va entre guiones bajos: _La Cautiva_. Para un salto de línea dentro del mismo párrafo usa Mayús+Enter. Para separar secciones, usa el botón de línea horizontal; para dejar más aire entre dos párrafos, el botón «Espacio» (los Enter de más no dejan espacio). Para un epígrafe u otro texto alineado a la derecha, usa el botón «Alinear a la derecha»; para un texto centrado, «Centrar». No escribas etiquetas como <br> en el texto: se publican tal cual, como texto." }
 
   # Vocabulary behind the "Palabras clave" menu of papers: one file per term in
   # src/data/keywords/, so the CMS list has search and sorting. Terms imported
@@ -153,6 +161,6 @@ collections:
     summary: "{{name}}"
     sortable_fields: { fields: [name, tid], default: { field: name, direction: Ascending } }
     fields:
-      - { name: name, label: Palabra clave, widget: string, hint: "Los papers enlazan la palabra por su nombre. Si cambias el nombre de una que ya se usa, el sitio no compila hasta que cambies también esos papers; pide ayuda en ese caso." }
+      - { name: name, label: Palabra clave, widget: string, unique: true, hint: "Los papers enlazan la palabra por su nombre. Si cambias el nombre de una que ya se usa, el sitio no compila hasta que cambies también esos papers; pide ayuda en ese caso." }
       - { name: tid, label: ID Drupal (solo términos importados), widget: number, value_type: int, required: false, hint: "Déjalo vacío en términos nuevos." }
       - { name: alsoTids, label: Otros IDs Drupal (mismo nombre), widget: list, field: { name: tid, label: ID Drupal, widget: number, value_type: int }, required: false, hint: "Solo importados: IDs antiguos de términos repetidos que se unieron en este. Déjalo vacío en términos nuevos." }
