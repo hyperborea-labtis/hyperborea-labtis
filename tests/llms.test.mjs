@@ -15,7 +15,10 @@ const out = llmsTxt(input);
 test("llms.txt follows the format: an H1, a blockquote summary, then sections of links", () => {
   const lines = out.split("\n");
   assert.match(lines[0], /^# Hyperborea\. Revista de ensayo y creación$/);
-  assert.ok(lines.some((l) => l.startsWith("> ")), "a summary in a blockquote");
+  assert.ok(
+    lines.some((l) => l.startsWith("> ")),
+    "a summary in a blockquote",
+  );
   assert.ok(lines.some((l) => l.startsWith("## ")));
   assert.ok(out.endsWith("\n") && !out.endsWith("\n\n"));
 });
@@ -43,4 +46,12 @@ test("states the licence terms and how to cite, and welcomes crawlers on those t
 test("points to the machine-readable sources: sitemap and the three feeds", () => {
   assert.ok(out.includes("https://hyperborea-labtis.org/sitemap-index.xml"));
   for (const l of ["es", "en", "fr"]) assert.ok(out.includes(`https://hyperborea-labtis.org/${l}/rss.xml`));
+});
+
+test("tells machines that every text has a Markdown twin and how to reach it", () => {
+  assert.match(out, /versión en Markdown/);
+  assert.match(
+    out,
+    /añadan `\.md` a la dirección del texto \(la que empieza por https:\/\/hyperborea-labtis\.org\/es\/paper\/\)/,
+  );
 });
