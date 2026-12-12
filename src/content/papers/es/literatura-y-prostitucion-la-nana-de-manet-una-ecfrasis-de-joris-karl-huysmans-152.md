@@ -49,7 +49,7 @@ Una práctica, la de la prostitución, que parece engendrar un lenguaje propio. 
 
 Toda la literatura del siglo XIX, como se advierte en Pierre Louÿs, Honoré de Balzac, Charles Baudelaire o Émile Zola, participa de este despliegue imaginario en torno al tema de la prostitución. Y también, por supuesto, la pintura, y las nacientes técnicas de la fotografía y los afiches publicitarios; piénsese en las pinturas de Edgar Degas, Jean-Louis Forain, Jean-François Raffaëlli, o en los posters de Henri de Toulouse-Lautrec o Jules Chéret. Podemos decir que, hasta cierto punto, el imaginario sobre la prostitución es el producto de la confluencia entre la misoginia, el capitalismo y el nuevo régimen de imágenes propio de la sociedad de masas.
 
-<figure><img src="/sites/default/files/inline-images/1.sverdloff_paiva.jpg" alt="1.Paiva"><figcaption>Figura 1. La Païva (Esther Lachmann). Foto de Marie-Alexandre Adolphe, c.1860</figcaption></figure>
+<figure><img src="/sites/default/files/inline-images/1.sverdloff_paiva.jpg" alt="La Païva (Esther Lachmann)"><figcaption>Figura 1. La Païva (Esther Lachmann). Foto de Marie-Alexandre Adolphe, c.1860</figcaption></figure>
 
 En el siglo XIX ya se está bajo el imperio de la masificación de la obscenidad pornográfica, para cuya comprensión Alain Vaillant ofrece una serie de claves:
 
@@ -87,7 +87,6 @@ Huysmans se inscribe en el contexto de esta escritura del cuerpo femenino, tal c
 
 <figure><img src="/sites/default/files/inline-images/5.sverdloff_manet_1.jpg" alt="5.Manet"><figcaption>Édouard Manet. Nana, 1877</figcaption></figure>
 
- 
 <div class="text-align-center">
 
 ⤠ ❢ ⤟
