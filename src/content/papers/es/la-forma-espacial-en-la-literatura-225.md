@@ -309,6 +309,10 @@ Para un desarrollo sobre la iconología y sus diferencias respecto de la iconogr
 
 [56] Gaston Bachelard, _The Poetics of Space_, trad. Maria Jolas (1958; Boston, 1969), p. xv. (ed. cast.: _La poética del espacio_, trad. Ernestina Champourcin [México, 1965]).
 
+<br>
+
+<br>
+
 Traducción: Ana Lía Gabrieloni
 
 * * *
