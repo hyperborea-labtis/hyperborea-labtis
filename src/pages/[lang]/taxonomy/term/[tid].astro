@@ -49,7 +49,7 @@ const primaryId = termIdByName.get(norm(name)) ?? tid;
               image={p.data.heroImage}
               columns={2}
               titleLang={langIfDifferent(p, lang)}
-              eager={n === 0}
+              eager={n < 2}
               priority={n === 0}
             />
           ))
