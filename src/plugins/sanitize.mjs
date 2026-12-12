@@ -192,6 +192,9 @@ const walk = (node, fn) => {
   if (node.children) for (const c of node.children) walk(c, fn);
 };
 
+/** Elements whose HTML children are blocks, not inline text. */
+const BLOCK_PARENTS = new Set(["blockquote", "div", "li", "section", "figure", "td", "th"]);
+
 const OPEN_DROP_RE = new RegExp(`^<(${DROP_RE})\\b(?:"[^"]*"|'[^']*'|[^'">])*>$`, "i");
 
 /** @type {import("satteri").HastPluginDefinition} */
@@ -217,7 +220,11 @@ export const sanitize = {
             ctx.removeNode(n);
             continue;
           }
-          const clean = sanitizeHtml(n.value);
+          // A block of HTML (a child of the root or of a block element) ends its own line: spaces left after it
+          // are never content. Inline HTML inside a paragraph keeps its last space (it separates two words).
+          const blockLevel = parent.type === "root" || BLOCK_PARENTS.has(parent.tagName);
+          const sanitized = sanitizeHtml(n.value);
+          const clean = blockLevel ? sanitized.replace(/[ \t]+$/, "") : sanitized;
           if (clean === "") ctx.removeNode(n);
           else if (clean !== n.value) ctx.replaceNode(n, { type: "raw", value: clean });
         } else if (n.type === "element") {
