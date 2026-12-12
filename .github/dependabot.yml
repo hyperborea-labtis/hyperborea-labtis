@@ -9,6 +9,14 @@ updates:
       # TypeScript 7 is a major rewrite; Astro's type checker decides when we move.
       - dependency-name: typescript
         update-types: ["version-update:semver-major"]
+      # ESLint 10 waits for eslint-plugin-jsx-a11y (6.10.2 only allows ESLint 9). Remove these three
+      # entries once it does; eslint-plugin-astro 3 requires ESLint 10, so it moves together.
+      - dependency-name: eslint
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@eslint/js"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: eslint-plugin-astro
+        update-types: ["version-update:semver-major"]
     groups:
       astro:
         patterns: ["astro", "@astrojs/*"]
