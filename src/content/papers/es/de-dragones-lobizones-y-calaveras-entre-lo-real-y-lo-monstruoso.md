@@ -1,31 +1,38 @@
 ---
-lang: "es"
-translationKey: "205"
-created: "2020-10-28T18:03:57.000Z"
-publishedDate: "2020-11-02"
-slug: "de-dragones-lobizones-y-calaveras-entre-lo-real-y-lo-monstruoso"
-title: "De dragones, lobizones y calaveras: entre lo real y lo monstruoso en Lo que más me gusta son los monstruos de Emil Ferris"
-section: "Afinidades electivas"
+title: 'De dragones, lobizones y calaveras: entre lo real y lo monstruoso en Lo que más me gusta son los monstruos de Emil Ferris'
+slug: de-dragones-lobizones-y-calaveras-entre-lo-real-y-lo-monstruoso
+translationKey: '205'
+created: 2020-10-28T18:03:57.000Z
+section: Afinidades electivas
 issue: 3
 issueOrder: 17
-author: "Natalia A. Accossano Pérez"
-abstract: "La reseña examina Lo que más me gusta son los monstruos, de Emil Ferris, a partir del proyecto inconcluso de Ítalo Calvino de componer relatos con historietas como equivalente contemporáneo del tarot. Tras repasar la historia de la novela gráfica, de Will Eisner y la censura del Comics Code al Graphic Novel Manifesto de Eddie Campbell, sitúa la obra en ese movimiento por su atención a la historia. Presenta el diario dibujado de Karen Reyes, una niña de diez años que se representa como loba detective e investiga, en el Uptown de Chicago de 1968, el asesinato de su vecina Anka Silverberg, sobreviviente del Holocausto. Se analizan la hibridación de diario, relato policial y memoria, la fusión de texto e imagen y la relación de Karen con las pinturas del Instituto de Arte de Chicago. Se concluye que Ferris reflexiona sobre cómo recurrimos a las imágenes para contar historias, incluida la propia."
-abstractSource: editorial
+author: Natalia A. Accossano Pérez
+email: ''
+affiliation: ''
+abstract: ''
+abstractSource: ''
 keywords:
-  - "textos e imágenes"
-  - "BD"
-  - "novela gráfica"
-  - "nuevas narrativas"
-  - "Emil Ferris"
-  - "my favorite thing is monsters"
-  - "Will Eisner"
-  - "Graphic Novel Manifesto"
-  - "1968"
-heroImage: "/sites/default/files/ct-paper/ferris_accossano.jpg"
-pdf: "/sites/default/files/ct-paper/hyperborea_03_accossano-perez_lo-que-mas-me-gusta-son-los-monstruos-de-emil-ferris_0.pdf"
+  - textos e imágenes
+  - BD
+  - novela gráfica
+  - nuevas narrativas
+  - Emil Ferris
+  - my favorite thing is monsters
+  - Will Eisner
+  - Graphic Novel Manifesto
+  - '1968'
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: 2020-11-02
+heroImage: /sites/default/files/ct-paper/ferris_accossano.jpg
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_03_accossano-perez_lo-que-mas-me-gusta-son-los-monstruos-de-emil-ferris_0.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/de-dragones-lobizones-y-calaveras-entre-lo-real-y-lo-monstruoso
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/de-dragones-lobizones-y-calaveras-entre-lo-real-y-lo-monstruoso"
+lang: es
 ---
+
 * * *
 
 En la «Nota introductoria» a su libro *El castillo de los destinos cruzados* (2004), Ítalo Calvino explica extensamente el procedimiento de composición esta obra a partir de las cartas del tarot; pero también, hacia el final, comenta que su intención original había sido escribir tres grupos de relatos enmarcados: a «El castillo de los destinos cruzados» —compuesto con el Tarot Visconti— y a «La taberna de los destinos cruzados» —que dispone del Tarot de Marsella— se sumaría «El motel de los destinos cruzados», cuyos relatos partirían de las imágenes de las historietas. Explica Calvino:
