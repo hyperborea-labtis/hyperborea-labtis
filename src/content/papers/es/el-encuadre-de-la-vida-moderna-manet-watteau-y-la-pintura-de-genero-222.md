@@ -170,6 +170,8 @@ La pintura, como cualquier otra forma de arte, es necesariamente selectiva. Los 
 -   Reff, Theodore. _Manet and Modern Paris._ Washington: National Gallery of Art, 1982.
 -   Wadley, Nicholas. _La Musique aux Tuileries in Manet._ London: Paul Hamlyn, 1967.
 
+<br>
+
 Traducción: Ana Lía Gabrieloni
 
 * * *
