@@ -60,57 +60,79 @@ Estos textos, que presentamos mediante una selección al final de estos comentar
 
 <br>
 
+<br>
+
+<br>
+
 ## Selección de poemas
+
+<br>
+
+<br>
 
 Primero llorar, después aprender a leer.  
 La oración es una laguna enorme,  
 atractiva.
 
+<br>
+
 Sobre esta laguna está mi mamá y me pregunta,  
 si quiero más torta, qué opino de mi actitud tan plana:  
 en el fondo quiere decirme que es inmortal.
+
+<br>
 
 Trabaja con hombres deshonestos,  
 manipula galletas, cigarros, jamón; traslada montañas  
 de poliéster.
 
+<br>
+
 Abro el lunar negro de su frente y escucho:  
 –Tienes razón, mi tristeza es inmortal.  
 Vuelvo a los cerros secos, lavo la ropa interior.
 
-                                
+<br>
 
 <div class="text-align-center">
 
 ⤠ ❢ ⤟
 
 </div>
+
+<br>
 
 Torta de piña remojada en pisco,  
 buzo, penicilina; la voluntad es una pelota  
 en el hocico de un perro que juega.
 
+<br>
+
 Ángel de cerámica, palafito  
 dentro del caparazón: ¿desde cuándo te da miedo  
 dejar la casa sola?
 
-                                      
-
 <div class="text-align-center">
 
 ⤠ ❢ ⤟
 
 </div>
+
+<br>
 
 La reja es la superficie.  
 La cabeza pegada en el acero, el límite.
 
+<br>
+
 –¡No hay límites! –dice mi mamá mirando al cielo  
 y aplasta una polilla, mata hormigas en la pieza.
 
+<br>
+
 –Va a ser un invierno lluvioso: si te expones, enfermarás.
 
-                                      
+<br>
 
 <div class="text-align-center">
 
@@ -118,269 +140,360 @@ y aplasta una polilla, mata hormigas en la pieza.
 
 </div>
 
+<br>
+
 Tosí. Pequeños hombres atléticos  
 corrieron por el lavamanos.
+
+<br>
 
 Un brote alrededor de sus cabezas  
 —como si estuvieran felices y llenos de vida,  
 era el alimento que los ayudaba a multiplicarse.
 
+<br>
+
 Ahora viven conmigo,  
 quiebran tallos, mastican pétalos celestes.
+
+<br>
 
 A veces juegan a perseguirse  
 y cuando se ríen fuerte, _muy_ fuerte,  
 me doy cuenta de que estoy _muy_ enferma.
 
-                                    
-
 <div class="text-align-center">
 
 ⤠ ❢ ⤟
 
 </div>
+
+<br>
 
 El sol repara melanocitos destruidos,  
 manchas blancas en la cadera.  
 Mi padre se esfuerza en terminar el colegio.
 
+<br>
+
 Las plantas, grandes manipuladoras,  
 reciben pastillas molidas  
 que mi madre disuelve en la tierra.
-
-                                    
 
 <div class="text-align-center">
 
 ⤠ ❢ ⤟
 
 </div>
+
+<br>
 
 Abrimos un vino con tijeras,  
 escuchamos la historia de una amiga  
 que no sabe dibujar las manos de su madre.
 
+<br>
+
 Las ramas secas trazan relámpagos.
+
+<br>
 
 Un zigzag amarillo,  
 áspero  
 regresando a casa de madrugada.
 
-                               
-
 <div class="text-align-center">
 
 ⤠ ❢ ⤟
 
 </div>
 
-Siete monedas metálicas sobre el círculo rojo.  
+<br>
+
+Siete monedas metálicas sobre el círculo rojo.
+
+<br>
+
 Aun así, no estoy segura de hacer el amor tan cerca  
 de mi madre.
 
-                                    
+<br>
 
 <div class="text-align-center">
 
 ⤠ ❢ ⤟
 
 </div>
+
+<br>
 
 Salimos de la casa con vergüenza,  
 no sabemos si tomarnos de la mano  
 o mirar a los perros.
 
+<br>
+
 Nos preguntamos si Oscar tendrá donde vivir.  
 Compramos una cerveza,  
 rebanamos un pan.
+
+<br>
 
 ¿Por qué a la mujer de la esquina  
 que vende helados grandes no le gusta  
 que Oscar duerma justo ahí?
 
+<br>
+
 Escuchamos las noticias, vemos un video.  
 Jugamos a destapar botellas  
 con el sonido de la boca.
 
-                                  
+<br>
 
 <div class="text-align-center">
 
 ⤠ ❢ ⤟
 
 </div>
+
+<br>
 
 Cuando dos personas se aman  
 desprenden de sus cabezas  
 una parte que se ancla a la cabeza del otro.
 
+<br>
+
 Esta es una pieza irreconocible,  
 hasta que la nombran y expulsan el material  
 lejos de las manos de ambos.
 
-                                      
+<br>
 
 <div class="text-align-center">
 
 ⤠ ❢ ⤟
 
 </div>
+
+<br>
 
 En el chaleco, la inestabilidad  
 de lentejuelas verdes y azules
 
+<br>
+
 pegadas con neoprén, un árbol  
 al que no llegan los oportunistas.
+
+<br>
 
 Estación fija, el follaje  
 no cambia de color. No brota.
 
+<br>
+
 El placer de retirar el brillo,  
 desprender lo que llama la atención.
-
-                                    
 
 <div class="text-align-center">
 
 ⤠ ❢ ⤟
 
 </div>
+
+<br>
 
 El codo se repliega  
 como un origami irregular, un aspecto  
 similar al ánimo.
 
+<br>
+
 El escarabajo ciego  
 se arrastra sobre una rama torcida  
 sin darse cuenta de la trayectoria curva.
 
+<br>
+
 Mi padre, padre de una sola hija,  
 cose el morral que rompí en el camino.
 
-                               
+<br>
 
 <div class="text-align-center">
 
 ⤠ ❢ ⤟
 
 </div>
+
+<br>
 
 Tres candados doble llave,  
 predisposición a conversar con extraños.
 
+<br>
+
 –Las mujeres venden más, es una evidencia empírica.  
 Robo un chocolate y compro los cigarros.
+
+<br>
 
 Equilibrio, el ritmo de algo que abandona se ajusta  
 al ritmo de lo que vuelve.
 
+<br>
+
 Constante descenso de la agudeza.  
 Las condiciones materiales
 
+<br>
+
 adormecen las facultades del ojo  
 y la comunicación (65)
-
-                                   
 
 <div class="text-align-center">
 
 ⤠ ❢ ⤟
 
 </div>
+
+<br>
 
 La voz interna tomó cuatro esquinas,  
 Pez, Ala, Fuego, Mineral, y preguntó:  
 ¿por qué no cedes a los incentivos?
 
+<br>
+
 La hija quebró los cigarros,  
 mojó la cara de los padres mientras dormían.  
 Cofres de palos de helado expresaron amor.
+
+<br>
 
 Pero bajo el corazón tendí una cama  
 y bajo la cama un imán invertido  
 que atrae rechazando.
 
+<br>
+
 ¿Hay algún sitio en mí que quisiera recibir gente?  
 Cartulina en el suelo, cuesta saber  
 qué niños están exentos de pecado.
+
+<br>
 
 El ayuno fortalece y debilita. Los vasos llenos,  
 al escurrir, se conectan con el interior.  
 ¿Estaré preparada para los alimentos sólidos?
 
+<br>
+
+<br>
+
 Algunas cosas hieren,  
 te dan más de lo pactado  
 y te conviertes en deudor.
+
+<br>
 
 Me juzgan porque descarto  
 actividades recreativas: cerámica,  
 baile entretenido, macramé.
 
+<br>
+
 Prefiero organizar las pinzas según su tamaño,  
 mirar botellas vacías que podrían recibir flores  
 y no dárselas.
 
-                                      
+<br>
 
 <div class="text-align-center">
 
 ⤠ ❢ ⤟
 
 </div>
+
+<br>
 
 Nos sentamos a comer en la mesa,  
 el ruido de los pocillos blancos  
 y la moderación de los peces al vapor.
 
+<br>
+
 La naranja rueda y rueda hacia mi hijo.  
 Yo sigo siendo café,  
 no me he sacado el disfraz de pájaro.
+
+<br>
 
 Espiga negra,  
 ¿por qué miro el interior de la casa  
 con profunda decepción?
 
+<br>
+
 Duermo. Amo dormir  
 trece horas seguidas.  
 Trece.
+
+<br>
 
 Él no sabe nada de mí.  
 Cuando nos conocimos  
 nos casamos de inmediato.
 
+<br>
+
 Lo que hay detrás de ese impulso es secreto,  
 somos excesivamente responsables  
 con la mente del otro.
+
+<br>
 
 Niebla azul,  
 ¿tienen compasión de sí mismos  
 quienes arrastran ligeros pensamientos?
 
+<br>
+
 Mi hijo no me distingue, ante mis brazos  
 prefiere la seguridad de una manta  
 que lo inmoviliza.
+
+<br>
 
 Y como la vida se basa en construir límites  
 yo también me espero en rodearme  
 de cosas duras.
 
+<br>
+
 Esta noche salen hilos de mis uñas  
 y dios los maneja con celo y delicadeza.  
 De rodillas, le pido que continúe.
+
+<br>
 
 a pesar de que está alejándose, insisto.  
 Desde lo alto envía fuego a mis huesos.  
 La misericordia no es blanca.
 
+<br>
+
 La flor tiene trece pétalos.  
 Más oscuro que el hollín,  
 el tuétano cambia de color.
 
+<br>
+
 Mi esposo me obliga a detenerme  
 pero ya es tarde: veo a mi hijo, lejos,  
 jugar tras una reja.
-
-                                    
 
 <div class="text-align-center">
 
@@ -388,25 +501,37 @@ jugar tras una reja.
 
 </div>
 
+<br>
+
 Existe un planeta naranja,  
 nadie lo conoce y quienes lo han visto  
 no han regresado.
+
+<br>
 
 El cielo es naranja, el mar es naranja,  
 los peces huelen como una naranja. Hay un bote  
 y una mujer navega en el océano.
 
+<br>
+
 Antes de morir, antes de que alguien  
 se suicide, la mujer pregunta:  
 ¿quieres conocer el planeta naranja?
+
+<br>
 
 Cerré los ojos,  
 las estrellas giraban amarillas y rojas  
 sin dirección.
 
+<br>
+
 Iba a conocer las profundidades,  
 el rigor y el reflejo,  
 la distancia que amé.
+
+<br>
 
 Acerqué mi mano al agua.  
 Círculos naranjas se formaron antes  
