@@ -97,9 +97,7 @@ La consecuencia de: a ) un texto donde escribimos y a la vez somos escritos, b) 
 
 </div>
 
-![speed2](/sites/default/files/inline-images/speed_2.png)
-
-                                                                                                              Fotografía: Scott Haynes
+<figure><img src="/sites/default/files/inline-images/speed_2.png" alt="speed2"><figcaption>Fotografía: Scott Haynes</figcaption></figure>                                                                                                   
 
 <div class="text-align-center">
 
@@ -122,11 +120,7 @@ LES ACONSEJAMOS HACER LO MISMO
 
 </div>
 
-<div class="text-align-center">
-
-●
-
-</div>
+![](/sites/default/files/black.webp)
 
 <div class="text-align-center">
 
