@@ -1071,7 +1071,7 @@ Los poemas reproducidos forman parte de
 
 * * *
 
-_Gabby De Cicco (Rosario, Santa Fe, Argentina, 1965). Poeta y artivistx lesbofeminista no binarie. Tiene siete libros de poesía publicados. El último es_ Transgénica - Obra reunida\*, de 2019. Desde 1990 coordina talleres / clínicas de escritura y lectura de poesía, y dicta cursos sobre literatura desde perspectivas feministas y queer. Su tarea como difusorx de poesía la realiza en diferentes redes y plataformas. Sus artículos han aparecido en diversos medios y revistas nacionales e internacionales, y sus poemas han sido incluidos en antologías y libros colectivos como\* Proyecto NUM _(Madreselva, 2017),_ Atlas de la poesía argentina II _(EUDLP, 2017),_ Poliamor _(Anfibia papel, 2018) entre otros._
+_Gabby De Cicco (Rosario, Santa Fe, Argentina, 1965). Poeta y artivistx lesbofeminista no binarie. Tiene siete libros de poesía publicados. El último es_ Transgénica - Obra reunida*, de 2019. Desde 1990 coordina talleres / clínicas de escritura y lectura de poesía, y dicta cursos sobre literatura desde perspectivas feministas y queer. Su tarea como difusorx de poesía la realiza en diferentes redes y plataformas. Sus artículos han aparecido en diversos medios y revistas nacionales e internacionales, y sus poemas han sido incluidos en antologías y libros colectivos como* Proyecto NUM _(Madreselva, 2017),_ Atlas de la poesía argentina II _(EUDLP, 2017),_ Poliamor _(Anfibia papel, 2018) entre otros._
 
 <br>
 
