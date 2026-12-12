@@ -167,7 +167,7 @@ De esta manera, Zech elabora un juego rítmico sobre el que se tienden las redes
 
 *   Belic, Oldich. _Verso español y verso europeo. Introducción a la teoría del verso español en el contexto europeo_. Santafé de Bogotá: Publicaciones del instituto Caro y Cuervo, 2000.
 *   Gray, Richard. «Metaphysical Mimesis: Nietzsche’s Geburt der Tragödie and the Aesthetics of Literary Expressionism». _A Companion to the Literature of German Expressionism_. Ed. Neil H. Donahue. Nueva York: Cadmen House, 2005. 39-68.
-*   Lyotard, Jean-Françoise. _Lo inhumano. Charlas sobre el tiempo_. Trad. H. Pons. Buenos Aires: Manantial, 1998.\*\*
+*   Lyotard, Jean-Françoise. _Lo inhumano. Charlas sobre el tiempo_. Trad. H. Pons. Buenos Aires: Manantial, 1998.
 *   Overath, Angelika. _Das andere Blau. Zur Poetik einer Farbe in modernen Gedicht. Stuttgart: J.B. Metzler, 1987._
 *   Piccoli, Héctor. «Prólogo»_.Yo soy una vez Yo y una vez Tú. Antología poética Au. Paul Zech. Rosario: Serapis, 2010. 7-19._
 *   Sontag, Susan. _Sobre la fotografía._ Trad. Carlos Gardini y Aurelio Major. Barcelona: Edhasa, 1981.
