@@ -223,6 +223,10 @@ Cf., además, Fürer von Haimendorff, _Pomona_, S. 101, und Limburger, Pegnesisc
 -   Zesen, Philipp von. _Ritterholds con Blauen Adriatische Rosemund_. Amsterdam, 1645.
 -   Vossler, Karl. _Poesíe der Einsamkeit in Spanien._ Muchen, 1950.
 
+<br>
+
+<br>
+
 Traducción: Enrique Bein
 
 * * *
