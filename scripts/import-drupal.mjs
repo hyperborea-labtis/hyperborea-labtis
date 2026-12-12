@@ -352,7 +352,7 @@ async function run() {
     collection: "pages",
     drupalType: "page",
     includes: "",
-    map: async (node, incMap, lang) => {
+    map: async (node, _incMap, lang) => {
       const a = node.attributes;
       const nid = a.drupal_internal__nid;
       const slug = slugFromAlias(a.path?.alias, a.title);
