@@ -1,35 +1,42 @@
 ---
-lang: "es"
-translationKey: "157"
-created: "2019-10-19T05:34:51.000Z"
-slug: "la-otredad-iluminada-interrelaciones-entre-literatura-y-artes-america-y-europa-en-las-epocas"
-title: "La otredad iluminada. Interrelaciones entre literatura y artes. América y Europa en las épocas Moderna y Contemporánea (I)"
-section: "Afinidades electivas"
+title: La otredad iluminada. Interrelaciones entre literatura y artes. América y Europa en las épocas Moderna y Contemporánea (I)
+slug: la-otredad-iluminada-interrelaciones-entre-literatura-y-artes-america-y-europa-en-las-epocas
+translationKey: '157'
+created: 2019-10-19T05:34:51.000Z
+section: Afinidades electivas
 issue: 2
 issueOrder: 21
-author: "Alejandro Manfred"
-affiliation: "Universidad Nacional de Rosario, Facultad de Psicología"
-abstract: "La reseña presenta Interrelaciones entre literatura y artes. América y Europa en las épocas Moderna y Contemporánea, volumen compilado por Ana Lía Gabrieloni (UNRN, 2018) cuyos ensayos abordan objetos en los que confluyen la palabra y la imagen, en especial a través de la écfrasis, entendida con James Heffernan como descripción verbal de una representación visual. Manfred propone leer el libro como una galería imaginaria y recorre sus capítulos: el museo imaginario de la écfrasis en Gabrieloni, la imagen de la Virgen de Guadalupe en Tadeo Stein, Darío, Martí y Julián del Casal en Daniela Chazarreta, la ficción modernista en lengua inglesa en Lucrecia Radyk, Guamán Poma de Ayala en Laura Catelli, el autorretrato como grado cero de la representación en Heffernan y el color en la pintura y la crítica argentina en Silvia Tomas. Observa que esos objetos se acumulan en ambos extremos de la modernidad y compara el conjunto con las cajas de Joseph Cornell."
-abstractSource: editorial
+author: Alejandro Manfred
+email: ''
+affiliation: Universidad Nacional de Rosario, Facultad de Psicología
+abstract: ''
+abstractSource: ''
 keywords:
-  - "écfrasis"
-  - "América y Europa"
-  - "musée imaginaire"
-  - "Barroco"
-  - "Modernismo"
-  - "Vanguardia"
-  - "ut pictura poesis"
-  - "Katherine Mansfield"
-  - "Roger Caillois"
-  - "Aby Warburg"
-  - "James A. W. Heffernan"
-  - "Nueva corónica y buen gobierno"
-  - "estudios guadalupanos"
-heroImage: "/sites/default/files/ct-paper/resenia_manfred.jpg"
-pdf: "/sites/default/files/ct-paper/hyperborea_02-manfred-otredad_iluminada_2.pdf"
+  - écfrasis
+  - América y Europa
+  - musée imaginaire
+  - Barroco
+  - Modernismo
+  - Vanguardia
+  - ut pictura poesis
+  - Katherine Mansfield
+  - Roger Caillois
+  - Aby Warburg
+  - James A. W. Heffernan
+  - Nueva corónica y buen gobierno
+  - estudios guadalupanos
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/resenia_manfred.jpg
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_02-manfred-otredad_iluminada_2.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/la-otredad-iluminada-interrelaciones-entre-literatura-y-artes-america-y-europa-en-las-epocas
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/la-otredad-iluminada-interrelaciones-entre-literatura-y-artes-america-y-europa-en-las-epocas"
+lang: es
 ---
+
 * * *
 
 Los ensayos que componen *Interrelaciones entre literatura y artes*[\[1\]](#01) se destacan por la originalidad de los temas escogidos, por las obras que son objeto de su reflexión, por las referencias a las que acuden para su análisis (que como señala la introducción, son de difícil acceso para el público no especializado) y, ante todo, por el efecto de conjunto logrado por el libro como tal. Cada uno de los textos establece un cuidadoso montaje en el que se presenta uno o más objetos estéticos donde confluyen las artes de la palabra y las de la imagen, acompañados de una argumentación acerca de esta particular condición. Este punto de vista, centrado en las relaciones entre la obra literaria y la obra artística desplaza, siquiera momentáneamente, el acento de una y de otra en tanto objetos singulares, estableciendo un tercer ámbito que las excede. Los innumerables problemas de definición y delimitación propios de cada una de ellas tienen en estos ensayos, ciertamente, un lugar destacado. Pero el hecho de que estos objetos y sus respectivos campos sean abordados bajo la condición de sus relaciones recíprocas mueve la interrogación de un punto de vista, por así decirlo, esencialista, hacia otro que se ocupa de acontecimientos, modos de contacto, de conexión o de articulación que son definidos según distintas formulaciones provisionales: préstamos, trasposiciones, intercambios.
