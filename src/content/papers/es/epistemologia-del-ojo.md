@@ -30,7 +30,7 @@ draft: false
 
 ## Resumen 
 
-¿Cuál es la razón por la cual hay numerosas referencias al motivo del ojo en _Libertad bajo palabra_ de Octavio Paz? ¿Qué significaciones respaldan la presencia del tópico de la mirada en este poemario? Estos son algunos de los interrogantes que promueven la gestación de este artículo que se sustenta en hipótesis vinculadas a un observador inmanente al proceso de modernización y a la presencia de teorías que consideran el ojo como vector y productor de conocimiento ligado a la experiencia del sujeto. Nos proponemos, entonces, considerar cómo el motivo del ojo religa dos instancias antitéticas: primero el sentimiento de lo ominoso representado por el ojo muerto o arrancado que aliena al individuo y, segundo, el sentimiento amoroso que liga al sujeto con el otro y la otredad a partir de la experiencia del deleite. [\[\*\]](*).
+¿Cuál es la razón por la cual hay numerosas referencias al motivo del ojo en _Libertad bajo palabra_ de Octavio Paz? ¿Qué significaciones respaldan la presencia del tópico de la mirada en este poemario? Estos son algunos de los interrogantes que promueven la gestación de este artículo que se sustenta en hipótesis vinculadas a un observador inmanente al proceso de modernización y a la presencia de teorías que consideran el ojo como vector y productor de conocimiento ligado a la experiencia del sujeto. Nos proponemos, entonces, considerar cómo el motivo del ojo religa dos instancias antitéticas: primero el sentimiento de lo ominoso representado por el ojo muerto o arrancado que aliena al individuo y, segundo, el sentimiento amoroso que liga al sujeto con el otro y la otredad a partir de la experiencia del deleite. [\[\*\]](#*).
 
 ## Palabras clave 
 
