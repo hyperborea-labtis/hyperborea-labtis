@@ -1,31 +1,38 @@
 ---
-lang: "es"
-translationKey: "209"
-created: "2020-10-28T11:17:05.000Z"
-publishedDate: "2020-11-02"
-slug: "el-cine-y-el-tiempo-proposito-de-kilometro-111-ensayos-sobre-cine-209"
-title: "El cine y el tiempo. A propósito de Kilómetro  111. Ensayos sobre cine"
-section: "Afinidades electivas"
+title: El cine y el tiempo. A propósito de Kilómetro  111. Ensayos sobre cine
+slug: el-cine-y-el-tiempo-proposito-de-kilometro-111-ensayos-sobre-cine-209
+translationKey: '209'
+created: 2020-10-28T11:17:05.000Z
+section: Afinidades electivas
 issue: 3
 issueOrder: 19
-author: "Matías Lapezzata"
-abstract: "El ensayo repasa los veinte años de la revista porteña de crítica Kilómetro 111. Ensayos sobre cine, nacida en noviembre de 2000, desde la perspectiva de un lector que escribe en Córdoba. Parte de la nota editorial del primer número, que concibe la crítica como destino del cine y como construcción de una idea del mundo, y vincula el nombre de la revista con la película homónima de Mario Soffici de 1938 y su nacimiento con la crisis de 2001 y el debate sobre la muerte del cine. La contrasta con El Amante, surgida en 1991. Se describen sus ejes recurrentes, como la historia del cine nacional, el vínculo entre cine y Estado y el pasaje del celuloide a lo digital, así como las secciones Conversaciones y Versiones y los dossiers sobre cine argentino de 2009 y de una década después. Se destaca su apuesta por pensar el presente sin someterse a la actualidad."
-abstractSource: editorial
+author: Matías Lapezzata
+email: ''
+affiliation: ''
+abstract: ''
+abstractSource: ''
 keywords:
-  - "Kilómetro 111"
-  - "cine"
-  - "Ensayo"
-  - "América y Europa"
-  - "cultura visual"
-  - "Argentina"
-  - "crítica"
-  - "relaciones entre las artes"
-  - "Cine documental"
-heroImage: "/sites/default/files/ct-paper/saakyan.jpg"
-pdf: "/sites/default/files/ct-paper/hyperborea_03_lapezzata-cine-y-tiempo-kilometro-111-ensayos.pdf"
+  - Kilómetro 111
+  - cine
+  - Ensayo
+  - América y Europa
+  - cultura visual
+  - Argentina
+  - crítica
+  - relaciones entre las artes
+  - Cine documental
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: 2020-11-02
+heroImage: /sites/default/files/ct-paper/saakyan.jpg
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_03_lapezzata-cine-y-tiempo-kilometro-111-ensayos.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/el-cine-y-el-tiempo-proposito-de-kilometro-111-ensayos-sobre-cine-209
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/el-cine-y-el-tiempo-proposito-de-kilometro-111-ensayos-sobre-cine-209"
+lang: es
 ---
+
 * * *
 
 Hace veinte años, en noviembre del año 2000 más precisamente, nacía en Buenos Aires la revista de crítica de cine *Kilómetro 111. Ensayos sobre cine*. En ese primer número, la nota editorial titulada «idea del cine, idea del mundo» oficia como apertura y clave de lectura de lo que vendrá, pero también como una especie de manifiesto. Allí se decía, y se dice, que se suele pensar que la crítica cinematográfica tiene por objeto al cine, pero que, en cambio, cuando la crítica abandona al cine como su objeto, y comienza a trabajar a partir de él, la crítica se convierte en su destino, pues es a través de las palabras que el cine, además de ser imágenes en movimiento que pueden verse, se vuelve legible, es decir, un lenguaje que puede articular esas imágenes y decirlas, de tal modo que en ese ejercicio se construye a un tiempo una idea del mundo tanto como una pedagogía de la mirada. Y este comienzo retoma a su vez la posta de otro comienzo, el del ejercicio mismo de la crítica cinematográfica que iniciara hacia mitad del siglo XX André Bazin, pero no solo él, y terminara de fundar el cine moderno, junto a otros cineastas y críticos franceses. Un cine autoconsciente, que se construye a partir de la mirada del mundo real, volviéndose a su vez una mirada que vuelve sobre éste.

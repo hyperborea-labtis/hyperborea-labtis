@@ -1,31 +1,39 @@
 ---
-lang: "es"
-translationKey: "392"
-created: "2025-11-29T02:41:00.000Z"
-slug: "sobre-un-manifiesto-de-cine-independiente-speed-1987-392"
-title: "Sobre un manifiesto  de cine independiente — Speed (1987)"
-section: "Kino LabTIS"
+title: Sobre un manifiesto  de cine independiente — Speed (1987)
+slug: sobre-un-manifiesto-de-cine-independiente-speed-1987-392
+translationKey: '392'
+created: 2025-11-29T02:41:00.000Z
+section: Kino LabTIS
 issue: 8
 issueOrder: 9
-author: "Rubén Guzmán"
-abstract: "Presentación del manifiesto publicado en el primer número de Speed, revista cuatrimestral lanzada en 1987 por Scott Haynes, Doug Chomyn y Oliver Hockenhull, realizadores de cine experimental y miembros de Cineworks Independent Filmmakers Society, centro artístico autogestionado de Vancouver. Explica que el nombre de la revista deriva de la imagen-velocidad de Paul Virilio y que el manifiesto invitaba a repudiar la cochonnerie de los medios masivos para dar lugar a otro lenguaje y a otra mirada. Anuncia la reproducción del texto original junto a su primera traducción al español."
-abstractSource: editorial
+author: Rubén Guzmán
+email: ''
+affiliation: ''
+abstract: ''
+abstractSource: ''
 keywords:
-  - "cine experimental"
-  - "Canadá"
-  - "Cineworks Independent Filmmakers Society"
-  - "Scott Haynes"
-  - "Doug Chomyn"
-  - "Oliver Hockenhull"
-  - "Speed"
-  - "Manifiesto"
-  - "Vanguardia"
-  - "arte y política"
-heroImage: "/sites/default/files/ct-paper/speed5.png"
-pdf: "/sites/default/files/ct-paper/hyperborea_08_guzman-sobre-manifiesto-cine-independiente-speed-1987.pdf"
+  - cine experimental
+  - Canadá
+  - Cineworks Independent Filmmakers Society
+  - Scott Haynes
+  - Doug Chomyn
+  - Oliver Hockenhull
+  - Speed
+  - Manifiesto
+  - Vanguardia
+  - arte y política
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/speed5.png
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_08_guzman-sobre-manifiesto-cine-independiente-speed-1987.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/sobre-un-manifiesto-de-cine-independiente-speed-1987-392
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/sobre-un-manifiesto-de-cine-independiente-speed-1987-392"
+lang: es
 ---
+
 * * *
 
 Cineworks Independent Filmmakers Society, fundada en 1980 en Vancouver (Canadá), es un centro artístico autogestionado sin fines de lucro dedicado al apoyo de cineastas independientes y artistas de medios.
