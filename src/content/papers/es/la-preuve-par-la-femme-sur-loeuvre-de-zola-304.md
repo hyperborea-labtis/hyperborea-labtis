@@ -35,9 +35,15 @@ lang: es
 
 Las orillas hablan — en voz alta. Escuchen a la Liffey Plurabelle de Joyce. Y ahora inclínense. Acérquense a ver lo que (se) pasa en el Sena (la escena) hacia el cual Zola dirige de forma obsesiva el pintor de su historia río, la de los Rougon-Macquart. Eso circula y se desliza; fluye hasta el fondo, luego es engullido por las aguas. ¿Sobre qué se funda _L’Œuvre_? Sobre ese fondo que existe bajo el agua que corre (de las palabras). A través. Freud, oficiando siempre de «pasador», lo llama Aqueronte, en el umbral de _La interpretación de los sueños:_
 
-               _Flectere si nequeo Superos,_
+            
 
-                  _Acheronta movebo._
+<div class="text-align-center">
+
+_Flectere si nequeo Superos,_
+
+  _Acheronta movebo._
+
+</div>
 
 «Si no puedo doblegar a los dioses que están en lo alto, moveré (_agitaré_) el Acheronte (_las fundaciones fundamentales_)».
 
@@ -58,12 +64,6 @@ Luego volverá a aparecer en _Le Ventre de Paris_, antes incluso de que se nos r
 Cuando por primera vez ronda por el conjunto de los Rougon-Macquart, tiene edad adulta; reencuentra al condenado a trabajos forzados Florent y le hace visitar los nuevos almacenes de _Les Halles_.  Todavía está puesto, de un cierto modo, en un vientre maternal, el de la gran ciudad, el París femenino de almacenes sobrecargados. A Gervaise, la verdadera genitora, «una valiente mujer lavandera», se opone este vientre de París de una fecundidad casi antropófaga (Iucha de los Gordos y los Flacos de Breughel).
 
 Modelado por las figuras parentales que el discurso zoliano, encajado sobre la estructura familiar, delinea con firmeza (_L’Assommoir_ expondrá la afección maternal de Gervaise y las diversas imágenes del padre que organizan la infancia de Claude: Lantier el «corazón alegre» y el viejo señor de Plassants al cual es confiado cuanto tiene nueve años), el pintor, llegado a la adultez, los trasladará sobre otros personajes, afirmando así una transferencia en la cual la instancia maternal amenazante (al contrario que la generosidad «sin tacha» de su madre) irá tomando una acrecentada importancia.
-
-<br>
-
-<br>
-
-.
 
 _L’Œuvre_, mientras crea seres de ficción, libra aquí con una excepcional transparencia ciertas partes de la existencia de Zola. Con el trío Dubuche, Claude, Sandoz, es el mundo del colegio el que es reconstruido en el segundo capítulo, donde la infancia meridional del escritor informa el relato. Hicieron falta trece volúmenes para llegar aquí.  Porque _L’Œuvre_ piensa la obra. Señal, a la vez, del fin imaginable. El texto comienza a volver sobre sí mismo, hace su biografía. Más tarde (_Le Docteur Pascal_), se contemplará, deduciendo una teoría de su trazado irrefutable y fatalizado.
 
@@ -149,12 +149,6 @@ Gilles Deleuze ha puesto en valor la grieta de la _La Bête humaine_. Esta _Spal
 
 El corpus zoliano, cerrado con precisión, reposa sin embargo sobre una máquina compleja en la cual los vacíos, las separaciones son _shifters_ energéticos. Al continuo supuesto de la vida transmitiendo sus semillas se agrega — igualmente transmisible — la disyunción. El continuo transmite la disyunción. La continuidad hila la grieta — y es la grieta misma la que señala que hay continuum. La informática de los genes supone también una letra equivocada, la errata, la falta de ortografía. El trabajo de una _différance_ — la de la letra pervertida — se posiciona en el grafo genético. No es más el signo cargado de sentido que pasa de un individuo a otro, de una consciencia a otra, sino la a-simbolia (siempre reterritorializada por lo demás por una interpretación posible: alcohol, eretismo, etc.) que tacha la lógica, le da de qué hablar al logos, le otorga motilidad al inconsciente.
 
-<br>
-
-<br>
-
-.
-
 Zola formula una concepción del genio (en acto) que se encuentra con o adelanta a la teoría freudiana. Hay en Freud una concepción clásica de la obra de arte-representación y del artista soberano. Freud es, no lo olvidemos, gran lector de los naturalistas que cita un poco por todos lados en sus textos (Daudet, Maupassant, Mirbeau). La concordancia en este punto de Zola y de Freud no tiene nada de sorprendente. Por lo demás, Freud avanza una concepción de lectura del texto o del cuadro según lo _Unheimliche_, igualmente presente en Zola.
 
 ¿Qué pasa en _L’Œuvre_? Vemos una representación del propio Zola en el personaje de Sandoz, reutilización intensa de elementos autobiográficos. Pero podemos discernir por lo demás un personaje que deja entrever a Zola liberado de su censura. Según la fórmula de _L’Ébauche_, Sandoz es «un eco práctico y resignado de Claude».[\[8\]](#08) Lo que quiere decir que el Zola del deseo se percibe en Claude. Ahora bien, ¿cuál es este deseo? Reproducir, reencontrar la escena primitiva, escenificarla, aunque sea al precio de una fetichización — manifiesta en el cuadro inacabado de _L’Œuvre_, que deja de todos modos que se filtre el llamado al vacío de la castración.
@@ -166,12 +160,6 @@ Todo hace creer que Sandoz — como Zola — tiene una experiencia larvada de la
 Insisto en pensar que en _L’Œuvre_ (y eso a pesar de la neurosis obsesional de Claude que, por lo demás, termina por transformarse en una verdadera psicosis), Zola produce, en su propia ficción, algo que adelanta a Freud cuando habla del productor artístico, cierta cosa que permite reconocer (pero siempre según una incontrolable distancia) a aquellos que, en su transformación de la materia significante, superando la neurosis, siempre vuelta a vencer y siempre victoriosa, asumieron la locura del signo, atravesaron los estructuras del discurso para designar el «en más» de éste, lo ferozmente excesivo, el teatro de la crueldad.
 
 El discurso naturalista, archivístico, documental, desglose del fichero, implica por lo demás su ruptura. Si nosotros lo estudiamos hoy, es menos para abrazar su continuidad reproductiva que para determinar sus lugares de falta, las separaciones de su verbosa plenitud donde actúa lo no dicho que se aplica a callar bajo la efusión de las palabras. Rebasando a lo real, se agujerea de vacíos donde el inconsciente formula un potente horror. La normalidad de sus palabras, sin neutralizar nunca el excentramiento del cual saca sus límites, se combina perversamente con las anamorfosis de la locura (Zola, Daudet, Maupassant, Mirbeau). La «Naturaleza», que este arte quiere volver a decir, termina por fascinar la mirada descubriendo su sexo de Medusa. Tal riesgo, reconocido, se aparta por lo menos mediante el estilo que le permite al sujeto recuperar su primera persona. Todavía se percibe en los instantes del más fuerte de los discursos (cuestión de escucha) ese encuentro con la muerte sobre el cual resbala la palabra ignorante de su más querida inquietud. Si el discurso naturalista se redime en la modelización de los términos de sus palabras, se consume en su puesta en falta, activo agrietamiento siempre presente.
-
-<br>
-
-<br>
-
-.
 
 Referirse ahora al trabajo de Claude, tal como Zola lo formula — esa fantasmatización que proyecta. Gran cuadro del inicio: _Al aire libre_, que obtiene un escandaloso triunfo. Y _L’Œuvre_, por el contrario inacabada, llamando a la muerte.
 
@@ -253,6 +241,10 @@ Escribir, pintar: en ambas empresas se arriesga el cuerpo del sujeto hasta que s
 
 [21] Claude hace pensar en un pintor posterior — y éste es (más que Cézanne) Willem de Kooning (y sus _Women_). «Más que Cézanne», dijimos. Por lo demás es necesario recordar que el Cézanne del cual habla Zola es el pintor ultrarromántico de los inicios (ver «Una Olympia moderna» \[_Une moderne Olympie_] y no aquél que recibió, luego, el consenso social.
 
+<br>
+
+<br>
+
 Traducción: Mariano Sverdloff
 
 * * *
@@ -267,8 +259,6 @@ Agradecemos al autor su autorización para hacer posible esta traducción y publ
 
 Steinmetz, Jean-Luc. «La prueba por medio de la mujer (Sobre _L’Œuvre_ de Zola).» _Hyperborea. Revista de ensayo y creación_, no. 6, 2023, pp. 38-51. [https://www.hyperborea-labtis.org/es/paper/la-preuve-par-la-femme-sur-loeuvre-de-zola-304](/es/paper/la-preuve-par-la-femme-sur-loeuvre-de-zola-304)  
 DOI: [https://doi.org/10.5281/zenodo.8400986](https://doi.org/10.5281/zenodo.8400986)
-
-<br>
 
 <br>
 
