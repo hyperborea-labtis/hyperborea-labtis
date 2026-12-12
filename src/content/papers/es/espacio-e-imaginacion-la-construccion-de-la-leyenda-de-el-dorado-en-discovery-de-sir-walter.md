@@ -8,7 +8,7 @@ issue: 4
 issueOrder: 15
 author: Agostina Rusiani
 email: ''
-affiliation: Universidad Nacional de La Plata, Instituto de Investigaciones, en Humanidades y Ciencias Sociales [IdIHCS]
+affiliation: Universidad Nacional de La Plata – Instituto de Investigaciones, en Humanidades y Ciencias Sociales [IdIHCS]
 abstract: ''
 abstractSource: ''
 keywords:
