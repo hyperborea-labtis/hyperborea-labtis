@@ -1,5 +1,5 @@
 ---
-title: AMELINA en el 65° Internationale Kurzfilmtage Oberhausen
+title: AMELINA ┃FILME PREMIADO EN EL Internationale Kurzfilmtage Oberhausen
 slug: film-amelina-en-el-65deg-internationale-kurzfilmtage-oberhausen
 translationKey: '121'
 created: 2019-05-06T20:57:37.000Z
