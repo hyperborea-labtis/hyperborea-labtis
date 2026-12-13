@@ -38,7 +38,11 @@ lang: es
 
 * * *
 
+<br>
+
 ENTREDICHO
+
+<br>
 
 Sobra,  
               palabra  
@@ -111,6 +115,8 @@ el mayor silencio.
 · ✣ ·
 
 </div>
+
+<br>
 
 INHERENCIA
 
@@ -202,6 +208,8 @@ pero presente.
 
 <br>
 
+<br>
+
 DESPROPÓSITO
 
 <br>
@@ -243,6 +251,8 @@ de _Pasajes_ (1984)
 ⟣ ✣ ⟢
 
 </div>
+
+<br>
 
 <br>
 
@@ -307,6 +317,8 @@ trivialmente del paso, del abismo.
 
 <br>
 
+<br>
+
 LA DESAZÓN, el agotamiento, la razón  
 que da el silencio y la presencia  
 inevitable del corazón que late  
@@ -331,6 +343,8 @@ se ha posado, al fin, sobre esta rama.
 · ✣ ·
 
 </div>
+
+<br>
 
 <br>
 
@@ -363,6 +377,8 @@ y sin embargo con vida!
 · ✣ ·
 
 </div>
+
+<br>
 
 <br>
 
@@ -413,6 +429,8 @@ me requiera.
 · ✣ ·
 
 </div>
+
+<br>
 
 <br>
 
@@ -502,6 +520,14 @@ de _Teoría sentimental_ (1994)
 ⟣✣⟢
 
 </div>
+
+<br>
+
+<br>
+
+<br>
+
+<br>
 
 MUJERES A LA PÁGINA
 
@@ -601,6 +627,8 @@ A la página, mujer.
 
 <br>
 
+<br>
+
 DOMINGO 21
 
 <br>
@@ -657,6 +685,8 @@ Lengua, es tu alimento.
 · ✣ ·
 
 </div>
+
+<br>
 
 <br>
 
@@ -857,6 +887,8 @@ de _El arte de perder_ (1998)
 
 <br>
 
+<br>
+
 ¿SERÁ LA AUTOBIOGRAFÍA
 
 <br>
@@ -916,6 +948,8 @@ enrarecida y mentirosa, y yo lamentaría tener que llegar a los
 
 <br>
 
+<br>
+
 MADRUGADA y viento  
 bajo el cielo lento  
 y esta luz también  
@@ -972,6 +1006,8 @@ Terminar.
 
 <br>
 
+<br>
+
 MI OFICIO
 
 <br>
@@ -1005,6 +1041,8 @@ La poesía constante a lo largo de una vida convierte la apariencia en realidad,
 ・ ✣ ・
 
 </div>
+
+<br>
 
 <br>
 
@@ -1050,7 +1088,7 @@ de _Cuaderno de oficio_ (2016)
 
 </div>
 
-![Rosenberg](/sites/default/files/inline-images/rosenberg.bio_.png)
+![Rosenberg](/sites/default/files/rosenberg_new.webp)
 
 <div class="text-align-center">
 
@@ -1071,7 +1109,7 @@ Los poemas reproducidos forman parte de
 
 * * *
 
-_Gabby De Cicco (Rosario, Santa Fe, Argentina, 1965). Poeta y artivistx lesbofeminista no binarie. Tiene siete libros de poesía publicados. El último es_ Transgénica - Obra reunida*, de 2019. Desde 1990 coordina talleres / clínicas de escritura y lectura de poesía, y dicta cursos sobre literatura desde perspectivas feministas y queer. Su tarea como difusorx de poesía la realiza en diferentes redes y plataformas. Sus artículos han aparecido en diversos medios y revistas nacionales e internacionales, y sus poemas han sido incluidos en antologías y libros colectivos como* Proyecto NUM _(Madreselva, 2017),_ Atlas de la poesía argentina II _(EUDLP, 2017),_ Poliamor _(Anfibia papel, 2018) entre otros._
+**Gabby De Cicco** (Rosario, Santa Fe, Argentina, 1965). Poeta y artivistx lesbofeminista no binarie. Tiene siete libros de poesía publicados. El último es _Transgénica - Obra reunida_, de 2019. Desde 1990 coordina talleres / clínicas de escritura y lectura de poesía, y dicta cursos sobre literatura desde perspectivas feministas y _queer_. Su tarea como difusorx de poesía la realiza en diferentes redes y plataformas. Sus artículos han aparecido en diversos medios y revistas nacionales e internacionales, y sus poemas han sido incluidos en antologías y libros colectivos como _Proyecto NUM_ (Madreselva, 2017), _Atlas de la poesía argentina II_ (EUDLP, 2017), _Poliamor_ (Anfibia papel, 2018) entre otros.
 
 <br>
 
