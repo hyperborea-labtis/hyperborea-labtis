@@ -21,7 +21,7 @@ Título original: _Wabik_ (2012)
 
 Duración: 93'
 
-Guion y dirección:  MML Collective (Maciej y Michal Madracki y Giles Lepore)
+Guion y dirección: MML Collective (Maciej y Michal Madracki y Giles Lepore)
 
 Diseño sonoro: Stéphane Montavon 
 
