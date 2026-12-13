@@ -1,5 +1,5 @@
 ---
-title: EL PATAGONIA ┃Presentación de novela
+title: EL PATAGONIA ┃Presentación de cine – novela
 slug: presentacion-del-libro-el-patagonia
 translationKey: '366'
 created: 2025-10-20T16:33:56.000Z
