@@ -1,5 +1,5 @@
 ---
-title: IV Seminario Interno del LabTIS
+title: IV Seminario Interno┃LabTIS
 slug: seminario-interno-del-labtis-pensar-las-imagenes
 translationKey: '365'
 created: 2025-08-23T14:37:03.000Z
