@@ -79,8 +79,6 @@ Reseña publicada originalmente con el título «Cortazar’s "Hopscotch" and o
 
 Traducción: Elvio Bracco.
 
-## 
-
 ***
 
 ## Referencia electrónica
