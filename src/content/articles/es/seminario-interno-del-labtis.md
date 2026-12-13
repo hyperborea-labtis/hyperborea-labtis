@@ -19,7 +19,7 @@ El seminario es un espacio de intercambios a partir de los avances y resultados 
 
 <br>
 
-El seminario, abierto a la comunidad académica y público interesado en estudios a través de la literatura, el cine y las artes, es libre y gratuito. Paula Zori coordina la presente edición.
+El seminario, abierto a la comunidad académica y público interesado en estudios a través de la literatura, el cine y las artes, es libre y gratuito. 
 
 <br>
 
@@ -37,9 +37,17 @@ El programa completo está disponible [aquí](https://drive.google.com/file/d/1q
 
 Consultas: [seminariointerno.labtis@gmail.com](mailto:seminariointerno.labtis@gmail.com)
 
+<br>
+
+Coordina: Paula Zori
+
+<br>
+
+<br>
+
 <div class="text-align-center">
 
-_Fechas, horario y lugar:_
+FECHAS, HORARIOS & LUGAR
 
 Lunes 3 de agosto
 
