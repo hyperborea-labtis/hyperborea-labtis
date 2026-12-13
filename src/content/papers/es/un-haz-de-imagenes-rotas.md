@@ -8,7 +8,7 @@ issue: 8
 issueOrder: 13
 author: Natalia A. Accossano Pérez
 email: ''
-affiliation: Universidad Nacional de Río Negro, Laboratorio Texto, Imagen y Sociedad, S. C. de Bariloche
+affiliation: Universidad Nacional de Río Negro – Laboratorio Texto, Imagen y Sociedad (LabTIS)
 abstract: ''
 abstractSource: ''
 keywords:
