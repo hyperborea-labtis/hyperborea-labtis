@@ -1,5 +1,5 @@
 ---
-title: IX SIMPOSIO "TEXTO, IMAGEN & SOCIEDAD [ARTES EN RELACIÓN]"
+title: IX SIMPOSIO LABTIS ┃Texto, imagen & sociedad [artes en relación]
 slug: ix-simposio-texto-imagen-sociedad-artes-en-relacion
 translationKey: '367'
 created: 2025-11-06T16:47:41.000Z
