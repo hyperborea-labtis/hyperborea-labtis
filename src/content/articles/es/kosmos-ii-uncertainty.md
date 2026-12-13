@@ -1,26 +1,40 @@
 ---
-lang: "es"
-translationKey: "167"
-created: "2020-06-12T23:08:25.000Z"
-slug: "kosmos-ii-uncertainty"
-title: "Kosmos II, the Uncertainty "
-publishedDate: "2020-06-12"
-heroImage: "/sites/default/files/ct-articles/kosmos1_0.jpg"
+title: KOSMOS II, THE UNCERTAINTY ┃ de Cahen, Guzmán & Hirsch
+slug: kosmos-ii-uncertainty
+translationKey: '167'
+created: 2020-06-12T23:08:25.000Z
+publishedDate: 2020-06-12
+heroImage: /sites/default/files/ct-articles/kosmos1_0.jpg
+heroAlt: ''
+pdf: ''
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/actividad/kosmos-ii-uncertainty
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/actividad/kosmos-ii-uncertainty"
+lang: es
 ---
-Un film dirigido por:   
-Robert Cahen, Rubén Guzmán, Narcisa Hirsch
 
-Edición: Clara Frias, Helmut Corcoba.  
+<br>
+
+Un filme dirigido por:   
+**Robert Cahen, Rubén Guzmán, Narcisa Hirsch**
+
+<br>
+
+Edición: Clara Frias, Helmut Corcoba  
 Música: André Bon, Franck Yeznikin, Tomomi Nozawa  
 Banda sonora: Robert Cahen, Rubén Guzmán, Narcisa Hirsch
 
+<br>
+
 Duración: 9' 25
+
+<br>
 
  © (2018)
 
 ![KosmosIIb](/sites/default/files/inline-images/kosmos2_1.jpg)
+
+<br>
 
 Selección y mención en los siguientes festivales:
 
@@ -41,5 +55,7 @@ Selección y mención en los siguientes festivales:
 [Festival Internacional de Mar del Plata](https://www.mardelplatafilmfest.com/35/en/edicion/33) (Mar del Plata, Argentina)
 
 Ondavideo (Pisa, Italia)
+
+<br>
 
 ![KosmosIIc](/sites/default/files/inline-images/kosmos2b.jpg)
