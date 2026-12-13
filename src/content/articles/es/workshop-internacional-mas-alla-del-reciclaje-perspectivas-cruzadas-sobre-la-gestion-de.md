@@ -71,7 +71,7 @@ Ginebra, Suiza
 
 <br>
 
-Mayor información: [simposio.excedentes@gmail.com](simposio.excedentes@gmail.com)
+Mayor información: [simposio.excedentes@gmail.com](mailto:simposio.excedentes@gmail.com)
 
 <br>
 
