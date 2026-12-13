@@ -1,37 +1,44 @@
 ---
-lang: "es"
-translationKey: "158"
-created: "2019-10-18T05:30:45.000Z"
-slug: "el-pensamiento-ecfrastico-y-la-potencia-liberadora-de-la-imaginacion-interrelaciones-entre"
-title: "El pensamiento ecfrástico y la potencia liberadora de la imaginación. Interrelaciones entre literatura y artes. América y Europa en las épocas Moderna y Contemporánea (II)"
-section: "Afinidades electivas"
+title: El pensamiento ecfrástico y la potencia liberadora de la imaginación. Interrelaciones entre literatura y artes. América y Europa en las épocas Moderna y Contemporánea (II)
+slug: el-pensamiento-ecfrastico-y-la-potencia-liberadora-de-la-imaginacion-interrelaciones-entre
+translationKey: '158'
+created: 2019-10-18T05:30:45.000Z
+section: Afinidades electivas
 issue: 2
 issueOrder: 22
-author: "Fernando Navarro"
-affiliation: "Universidad Nacional de Rosario, Investigaciones Socio-históricas Regionales - ISHIR, CONICET"
-abstract: "La reseña presenta el volumen Interrelaciones entre literatura y artes. América y Europa en las épocas Moderna y Contemporánea, compilado por Ana Lía Gabrieloni, que indaga los cruces entre palabra e imagen desde la écfrasis y el ut pictura poesis. Recorre sus capítulos: la Nueva corónica y buen gobierno de Guamán Poma de Ayala (Laura Catelli), la écfrasis sagrada de la Virgen de Guadalupe (Tadeo Stein), el modernismo de Darío, Casal y Martí (Daniela Chazarreta), el color en la crítica de arte argentina (Silvia Tomas), la ficción modernista anglófona (Lucrecia Radyk), el museo imaginario de la écfrasis (Gabrieloni) y el epílogo de James A. W. Heffernan sobre la autorrepresentación. En su cierre, con referencia a Adorno, sugiere que la reflexión sobre la écfrasis podría abrir un espacio de redención y señala como legado del libro la tarea de un pensamiento ecfrástico confiado en la potencia liberadora de la imaginación."
-abstractSource: editorial
+author: Fernando Navarro
+email: ''
+affiliation: Universidad Nacional de Rosario, Investigaciones Socio-históricas Regionales - ISHIR, CONICET
+abstract: ''
+abstractSource: ''
 keywords:
-  - "écfrasis"
-  - "ut pictura poesis"
-  - "Barroco"
-  - "Modernsmo"
-  - "musée imaginaire"
-  - "América y Europa"
-  - "Nueva corónica y buen gobierno"
-  - "Hans Belting"
-  - "Atalaya"
-  - "Crítica de arte"
-  - "Djuna Barnes"
-  - "John Hollander"
-  - "Th. Adorno"
-  - "James A. W. Heffernan"
-  - "estudios guadalupanos"
-heroImage: "/sites/default/files/ct-paper/resenia_navarro.2.jpg"
-pdf: "/sites/default/files/ct-paper/hyperborea_02-navarro-el_pensamiento_ecfrastico-.pdf"
+  - écfrasis
+  - ut pictura poesis
+  - Barroco
+  - Modernsmo
+  - musée imaginaire
+  - América y Europa
+  - Nueva corónica y buen gobierno
+  - Hans Belting
+  - Atalaya
+  - Crítica de arte
+  - Djuna Barnes
+  - John Hollander
+  - Th. Adorno
+  - James A. W. Heffernan
+  - estudios guadalupanos
+receivedDate: ''
+evaluatedDate: ''
+publishedDate: ''
+heroImage: /sites/default/files/ct-paper/resenia_navarro.2.jpg
+heroAlt: ''
+pdf: /sites/default/files/ct-paper/hyperborea_02-navarro-el_pensamiento_ecfrastico-.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/paper/el-pensamiento-ecfrastico-y-la-potencia-liberadora-de-la-imaginacion-interrelaciones-entre
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/paper/el-pensamiento-ecfrastico-y-la-potencia-liberadora-de-la-imaginacion-interrelaciones-entre"
+lang: es
 ---
+
 * * *
 
 Un acontecimiento, un pliegue en el horizonte de los saberes, el entrecruzamiento y el intercambio entre palabras e imágenes indicado de modos diversos es el inspirador motivo que ha reunido en este libro a sus autoras y autores. *Interrelaciones entre literatura y arte. América y Europa en las épocas Moderna y Contemporánea*, compilado por Ana Lía Gabrieloni,[\[1\]](#01) constituye, así, una invitación a reconstruir singulares constelaciones conceptuales, y a seguir las huellas, a veces esquivas, de esa relación que se ha establecido, desde los tiempos homéricos, entre imagen, palabra y literatura. Por tanto, no resulta extraño que las cuestiones relativas a la écfrasis se entronquen y articulen con la extensa tradición del *ut pictura poesis* como el potente *tópos* que cruza ese camino de encuentros e intercambios. Para transitarlo, entonces, han elegido recorrer la historia, moverse entre los dominios del lenguaje y de las artes plásticas; entre las prácticas de la poesía y de la pintura; entre los textos y las imágenes; y entre la escritura y la representación. En tal sentido, la obra de tapa, una fotografía de la escultura *Cubo de hielo y charco de agua*, de Juan Pablo Renzi, perteneciente a la serie *De representaciones sólidas del agua y otros fluidos* (1966), se ofrece como privilegiado punto de partida.
