@@ -8,7 +8,7 @@ issue: 8
 issueOrder: 12
 author: Guadalupe Garione
 email: guadalupegarione@mi.unc.edu.ar
-affiliation: Facultad de Filosofía y Humanidades, Universidad Nacional de Córdoba
+affiliation: Facultad de Filosofía y Humanidades – Universidad Nacional de Córdoba
 abstract: ''
 abstractSource: ''
 keywords:
