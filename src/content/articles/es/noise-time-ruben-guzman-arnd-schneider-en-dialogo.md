@@ -1,5 +1,5 @@
 ---
-title: El ruido del tiempo | Rubén Guzmán & Arnd Schneider en el Kunstnernes Hus
+title: EL RUIDO DEL TIEMPO | Rubén Guzmán & Arnd Schneider en el Kunstnernes Hus
 slug: noise-time-ruben-guzman-arnd-schneider-en-dialogo
 translationKey: '328'
 created: 2024-04-24T16:52:37.000Z
