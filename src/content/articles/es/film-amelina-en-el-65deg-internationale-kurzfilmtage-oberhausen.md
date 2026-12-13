@@ -17,8 +17,6 @@ lang: es
 
 Desde hace más de cindo décadas, el _Festival Internacional de Cortometrajes de Oberhausen_ (Alemania) se ha consolidado como una reconocida plataforma del cine de autor a nivel mundial. Marco del «Manifiesto de Oberhausen» (1962), quizá uno de los documentos más importantes de la historia del cine alemán, el festival también es célebre por haberse adelantado a proyectar las obras de realizadores como W. Herzog, A. Kluge, R. Polanski y contar con la presencia de directores como Alexandre Sokurov, en el caso de esta última edición 2019.  En la actualidad, el Festival recibe anualmente un promedio de 7000 producciones audiovisuales provenientes de un centenar de países en el mundo, entre las cuales selecciona un promedio de 500 para su proyección. Una decena de ellas son distinguidas con premios y menciones.
 
-<br>
-
 El film **_amelina_** de **Rubén Guzmán** fue distinguido con la _Mención Especial_ del _Ökumenischen Jury_ en dicho Festival, que tuvo lugar entre el 1 y el 6 de mayo últimos. El Jurado se refirió al film con estos términos:
 
 <br>
