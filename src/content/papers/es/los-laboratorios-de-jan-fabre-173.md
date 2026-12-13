@@ -61,11 +61,11 @@ _Theater_ — _laboratory_ — _interdiscipline_
 _Nunca tapes la herida que rezuma belleza._  
 Jan Fabre
 
-<figure><img src="/sites/default/files/inline-images/vanmuylem-1_0.jpg" alt="plaza ladeuze"><figcaption>Plaza Ladeuze, Lovaina, Bélgica</figcaption></figure>
+<figure><img src="/sites/default/files/inline-images/vanmuylem-1_0.jpg" alt="plaza ladeuze" title="Plaza Ladeuze, Lovaina, Bélgica"><figcaption>Plaza Ladeuze, Lovaina, Bélgica</figcaption></figure>
 
 En la plaza Ladeuze, en Lovaina, Bélgica, se encuentra una escultura peculiar: un alfiler inmenso, de unos 23 metros de alto, en cuya punta observamos un escarabajo gigante de caparazón tornasolado. La obra es del teatrista y artista plástico belga Jan Fabre (Amberes, 1958). Tanto en su producción teatral como en las obras plásticas abundan los insectos. El expuesto en la plaza es un escarabajo tailandés coprófago, es decir, un elemento activo en los procesos biológicos de descomposición de la materia al alimentarse de cadáveres y excrementos para convertirlos en nueva vida. La metamorfosis y el ciclo de la vida y la muerte son elementos recurrentes en su obra, plasmados en figuras como la oruga, crisálida, mariposa, la mantis religiosa (que, a lo largo de su vida cambia siete veces el exoesqueleto). Propone anular la concepción de linealidad de la historia, ofreciendo como alternativa una circularidad de la _bios_ que interrumpe, e intercepta los discursos. La inversión y el trabajo de los opuestos, a la manera del barroco, es otro elemento frecuente en su producción plástica y teatral. En el caso de los insectos, los expone como imagen invertida del cuerpo humano: si el esqueleto del ser humano está dentro del cuerpo, el insecto posee un exoesqueleto que protege sus órganos blandos, como una armadura medieval, otra figura que retoma en sus obras y que ha encarnado él mismo en puestas y performances, como _Virgin Warrior_, con Marina Abramovic (2003).[\[1\]](#01)
 
-<figure><img src="/sites/default/files/inline-images/vanmuylem-2_0.jpg" alt="Virgin/Warrior"><figcaption>_Virgin/Warrior_</figcaption></figure>
+<figure><img src="/sites/default/files/inline-images/vanmuylem-2_0.jpg" alt="Virgin/Warrior" title="_Virgin/Warrior_"><figcaption>_Virgin/Warrior_</figcaption></figure>
 
 Fabre expone su propio cuerpo en escena, y también lo recrea en mármol, bronce, yeso, papel maché, como marionetas de sí mismo. Es parte de su hacer artístico el (re)crear y ficcionalizar su propia vida, y lo hace mediante varios relatos mitologizantes. Comienza su genealogía con el parentesco que dice tener con Jan-Henry Fabre (1823-1915), un francés cuasi homónimo, el padre de la entomología quien, como dice el investigador (y su amigo) Stefan Hertmans, «según el mito tenazmente mantenido por el artista, pertenecía a su familia» (2014), del cual «habría heredado libros y cientos de cajas con miles de escarabajos» (Van den Dries 208) lo cual le habría abierto la puerta al universo de los insectos. Fabre sostiene también, por ejemplo, haber tenido un hermano gemelo que ha muerto y que, entonces, cuando se representa a sí mismo representa también al hermano y _alter ego_ (Bousset 15), generando una tensión entre vida y muerte, ser y apariencia, presencia y ausencia. Tematiza la transición con el escarabajo y la mariposa, las figuras representadas son él y el hermano, vida y muerte, el cuerpo del _performer_ y la obra de arte, coexisten el demiurgo y la marioneta y así, Fabre está siempre adentro y fuera de la escena. También afirma que «vive de prestado»: «Como estuve muchas veces en coma, siento que estoy viviendo en una suerte de estado _post-mortem_ de mi vida, en una suerte de tiempo congelado. Para mí la muerte es algo muy cercano» (Soto 10).
 
@@ -97,6 +97,8 @@ De las numerosas producciones de Fabre, que incluyen obras multidisciplinarias t
 
 La primera de las obras de la trilogía está inspirada en el trabajo del cómico británico Tommy Cooper (1921-1984), en cuyos espectáculos se conjugaban los trucos de magia «fracasados» e ilusiones en momentos inesperados. Este cómico muere de un infarto, «en vivo», en un programa de televisión. Dado que el público creyó que estaba fingiendo, nadie lo socorrió a tiempo. Fabre compone un monólogo para un _clown_ que reflexiona en voz alta sobre el arte. Otro elemento de la tradición, literaria en este caso, que se recupera en esta obra es el emperador desnudo, una figura que aparece en muchas de sus obras, en referencia explícita al conocido cuento de Andersen _El traje nuevo del emperador_. Allí, un gobernante, por vanidad y orgullo, nunca admite que no ve el traje que supuestamente le están cosiendo y termina desfilando sin ropa delante de todo el pueblo, hasta que un niño, en su inocencia, devela el engaño. Fabre utiliza a menudo este cuento como «metáfora de la “suspensión del descreimiento” que gobierna el mundo del teatro» (Van den Dries 36). Es decir, con esta figura-relato se expone el mecanismo del teatro, pues se presenta la mentira y, se subraya, a su vez, el mecanismo de construcción de la cual todos los participantes del convivio son conscientes, «sin que por ello se pierda la ilusión teatral» (Van den Dries 37). Mostrar el truco sin que la «revelación de la mentira» (37) rompa el pacto del teatro. El juego que vincula ficción/realidad, mentira/verdad tiene su correlato en escena con el de ausencia/presencia. El cuerpo del actor está presente, y presenta un personaje-figura. En _El emperador de la pérdida_ el emperador/_clown_ es, a la vez, un actor que se dirige a un tribunal, el público, ante quien desea demostrar sus dotes de actor. Esta duplicación es una _mise en abyme_ del mecanismo teatral: expone el truco de la actuación sin romper la ilusión. El clown reflexiona acerca del mecanismo, acerca de la carencia (ausencia) del actor en escena, del cuerpo que representa a otro. Es máscara, y, a la vez, es su propio cuerpo. En la obra, al igual que en las otras dos que componen la trilogía, se llevan a cabo sucesivas metamorfosis. En esta primera parte del tríptico teatral, el _clown_/emperador realiza un proceso de despojamiento y abandono. Deja la materialidad de la carne –materializada, en un comienzo, por su corazón– para convertirse en un ángel. Deja su ropa para quedar desnudo, y desencajado. Es consciente de su carencia e imperfección, y la lleva al extremo, en la búsqueda de «su propio punto de subdesarrollo, su propia jerga, su propio tercer mundo, su propio desierto» (Deleuze y Guattari, _Kafka. Por una literatura menor_ 31). Su deseo es sustraerse de todo, porque en la imperfección, dice el emperador, o en la tensión entre la búsqueda de la perfección de la obra de arte y el deseo por conservar lo incompleto, radica la belleza. En escena vemos un espejo y un búho, dos elementos que aparecen en varias obras de Fabre, y que remiten al popular personaje medieval alemán y flamenco, respectivamente: _Till Eulenspiegel/Tijl Uilenspiegel_: el (sabio) bufón que sostiene un espejo delante del público, y expone con la risa aquello que el ciudadano no quiere ver. La reflexión que se produce se centra en ese juego entre engaño y mentira, e incorpora tanto la problemática de la representación y del arte, como la de la locura y la cordura. El espejo en _El emperador de la pérdida_ permite un movimiento de entrada y salida a la ilusión teatral y es ruptura –entre el espectáculo que dice que quiere ofrecerle al público y la reflexión sobre el mismo– el actor se dirige al espectador, porque quiere «entretenerlo» y, al decírselo, se sale de su rol como el Hamlet de Shakespeare y más radicalmente, el de Heiner Müller:
 
+<br>
+
           Shakespeare jugó conmigo  
           (..)  
           Era yo un mago poeta.  
@@ -105,7 +107,11 @@ La primera de las obras de la trilogía está inspirada en el trabajo del cómic
           Que tiene que trabajar en el campo  
           el _campo de lo real._ (Fabre, _El emperador de la pérdida_ 36-37)
 
+<br>
+
 El «campo de lo real» instala otra coexistencia de opuestos y redimensiona lo teatral. El actor se sale de su rol y reflexiona acerca de la tradición que «jugó con él»: el actor es peón, y en este caso, el actor sale del damero (campo) del ajedrez y pasa a otro campo, así el campo/plano de lo real ingresa en la obra. Más adelante, el texto remite a otro elemento del universo de Shakespeare: Shylock, el mercader de Venecia que quiere cobrarle una deuda a Antonio con una libra de su propia carne, cortada «lo más cerca posible del corazón» (los mercaderes de la moral, dirá Erving Goffmann). El emperador se extrae su propio corazón y lo pesa:
+
+<br>
 
           pongo esta bolsita en la que lleva su corazón en una balanza  
           y a modo de contrapeso  
@@ -121,6 +127,8 @@ En ese movimiento consistente en entrar y salir de la ilusión teatral el actor 
 > No solamente el cuadro es una realidad aislada (un hecho), no solamente el tríptico tiene tres paneles aislados que, ante todo, no deben reunirse en un mismo cuadro, sino que la Figura misma está aislada en el cuadro (…) ¿Por qué? Bacon lo dice a menudo: para conjurar el carácter _figurativo, ilustrativo, narrativo_ (…) Aislar es entonces el medio más simple, necesario, pero no suficiente, para romper con la representación, quebrar la narración, impedir la ilustración, liberar la Figura: mantenerse en el hecho. (Deleuze 4-5)
 
 El corazón ha sido extraído del cuerpo, está fuera de sí, y el entomólogo intenta reubicarlo en otra parte del cuerpo que deja de ser organismo, «harto de sus órganos y quiere deshacerse de ellos, o bien los pierde» (Deleuze y Guattari 156). El corazón termina su recorrido en la espalda, convirtiéndose en ala: es _la pluma en la balanza_, completando el primer ciclo de metamorfosis. La crisálida se convierte en mariposa, el payaso en ángel.
+
+<br>
 
           Es como si cierta cosa entre mis hombros  
           Quisiera saludarnos, a ustedes y a mí  
@@ -150,35 +158,41 @@ El corazón ha sido extraído del cuerpo, está fuera de sí, y el entomólogo i
 
 La segunda obra de la trilogía, _El rey del plagio_, presenta el laboratorio de un científico: una gran mesa en el centro sosteniendo enormes recipientes de vidrio con cerebros conservados en formol, y un espejo con aumento. Vemos en lo alto un artefacto redondo que emite una luz roja semejante a una cámara de seguridad enorme, o tal vez sea un ojo gigante del Gran Hermano de Orwell. «¡Ah! Un ojo mecánico» (Fabre 62). La obra comienza con una voz en _off_. No hay nadie en escena.
 
-Es tan típico de los simios habladores
+<br>
 
-organizar un encuentro en un teatro.
+          Es tan típico de los simios habladores
 
-Perfecto
+    organizar un encuentro en un teatro.
 
-es la casa
+    Perfecto
 
-donde los simios habladores
+    es la casa
 
-celebran su calidad de simios
+    donde los simios habladores
 
-y es aquí, donde el arte dramático se siente como en casa,
+    celebran su calidad de simios
 
-que debo probar
+    y es aquí, donde el arte dramático se siente como en casa,
 
-que estoy listo para la escena
+    que debo probar
 
-(…)
+    que estoy listo para la escena
 
-Sube al escenario y aparece,
+    (…)
 
-pero ten cuidado de no desaparecer.
+    Sube al escenario y aparece,
 
-(Fabre, El rey del plagio 61–63)
+    pero ten cuidado de no desaparecer.
+
+    (Fabre, El rey del plagio 61–63)
+
+<br>
 
 Luego se hace presente el actor, vestido de cirujano. Más tarde dirá que es un ángel –¿el de la obra anterior?– que aquí se someterá a una nueva transformación, y se metamorfoseará haciendo realidad «su deseo más grande»: convertirse en el «simio hablador» que somos el público y, a su vez, quienes él observa hace siglos desde su estado inmortal de ángel. En ese proceso también encarnará numerosas voces, antes de perder finalmente las alas y hacerse (de) un cerebro: él mismo se fabrica un cerebro, conseguirá las habilidades del ser humano «del mismo modo en que las ganó el _homo sapiens_, gradualmente, _con el esfuerzo propio_» (plagiando al otro).
 
-          Vuestro cerebro es el fruto  
+<br>
+
+         Vuestro cerebro es el fruto  
           de millones y millones de años  
           de ensayos  
           de querer  
@@ -188,7 +202,11 @@ Luego se hace presente el actor, vestido de cirujano. Más tarde dirá que es un
           en sí  
           yo también quiero un cerebro como ese (68)
 
+<br>
+
 El teatro es aquí nuevamente un juego barroco de espejos, entre observador y observado, gracias a las diferentes interpelaciones que hace el ángel al público y a sí mismo. Habrá una transición entre el ángel-cirujano con alas, ingrávido –que, con un recurso muy prosaico logra mantenerse en el suelo: cargando piedras en los bolsillos– y el ser humano-actor en el que se quiere convertir y que carecerá de alas e inmortalidad. En esta obra se actualizan diferentes aspectos. Por un lado, la experiencia de vivir en una era en que se pone en duda la posibilidad de decir algo nuevo, «todo está dicho ya». Asimismo, se trae a escena el mercado de imitaciones: en este tiempo en que reina la apariencia, importa el como sí. El reloj de imitación vendido en la calle, la imitación barata del producto caro, que hace presente así también la precarización (laboral) del vendedor ambulante (a menudo, en Europa, un inmigrante indocumentado), la mentira y la ilusión capitalista: los muchos relojes falsos en la muñeca del actor. Hay un aspecto más que se expone, el del arte como imitación («a través de la ejercitación se llega a ser un buen artista», Fabre, _El rey del plagio_ 77). Benjamin define así las imitaciones: «Los alumnos han hecho copias como ejercicio artístico, los maestros las hacen para difundir las obras, y finalmente copian también terceros ansiosos de ganancias» (63) y la reproducción de la obra de arte «Un reloj en marcha no es en escena más que una perturbación. No puede haber en el teatro lugar para su papel, que es el de medir el tiempo. Incluso en una obra naturalista chocaría el tiempo astronómico con el escénico» (64). Fabre expone entonces el mecanismo del teatro, sin romper la ilusión, generando un _continuum_ entre arte y vida, ya que es «él mismo» quien se expone ante el público. Es un objeto manipulado por el creador. Porque ésa es la otra característica que ha observado el ángel en nosotros: el uso de las palabras del otro parece ser el requisito para nuestra existencia,
+
+<br>
 
           Por el plagio ustedes se confirman mutuamente  
           vuestra existencia  
@@ -200,6 +218,8 @@ El teatro es aquí nuevamente un juego barroco de espejos, entre observador y ob
           en las cuales ustedes coronan  
           la grandiosidad de vuestra mortalidad. (Fabre, _El rey del plagio_ 79)
 
+<br>
+
 A lo largo del monólogo el ángel intentará demostrarle a un tribunal que está preparado para convertirse en ser humano, imperfecto, irracional, impredecible, lleno de contradicciones. Y que es capaz de dejar el carácter asexuado y la levedad para abrazar la belleza que radica en la fragilidad del hombre. El ángel quiere «embellecer la vida con la mentira», para lo cual debe ser capaz de mentir de manera creíble.
 
 En esta obra el teatro también es laboratorio, espacio de experimentación donde, por un lado, tanto el actor como los espectadores alternan entre observadores y observados. Y, por el otro lado, sucede el proceso de metamorfosis y materialización. Si en _El emperador de la pérdida_ el eje estaba puesto en el abandono del cuerpo, en la disolución de la materia, el ángel etéreo en _El rey del plagio_ se materializa en el cuerpo del simio charlatán/ser humano. La palabra se materializa en las piedras y en el cuerpo del actor en escena y le permiten al protagonista la reflexión acerca de la actividad del artista y de la convivencia en una comunidad (artística, social, política). Una de esas materializaciones expuestas en la escena es la creación de un cerebro, órgano del cual aparentemente (también) carecen los ángeles, como el sexo. El emperador se obsesiona con el corazón, el rey centra toda su energía creadora en el plagio para hacerse un cerebro tomando para ello partes de otros cerebros, de ancestros electivos citando y plagiando circunvoluciones ajenas.
@@ -210,6 +230,8 @@ El juego se materializa, además, en las piedras que carga en los bolsillos y ti
 
 Fabre hace entonces juegos del lenguaje a través de lo sonoro, musical; expande los sentidos por asociaciones similares a las dadaístas y surrealistas pero también retoma aquello que observa Benjamin en el _Trauerspiel_: una «tensión fonética del lenguaje» que «conduce directamente a la música en cuanto oponente del discurso cargado de sentido» (46). Fabre asocia estas figuras históricas sólo por la forma, por el «eco de la rima», diría Benjamin (72). En un intento –a primera vista _naïf_ y que despierta gran hilaridad entre el público– de (re)crearse a sí mismo, copiando o robando de los otros, se diseña su propio cerebro, con la característica _soberbia_ con la que juega siempre Fabre, al decir que su volumen craneal «es un poco más importante» que el del resto de los seres humanos:
 
+<br>
+
           Tengo 200 centilitros de espacio extra en mi cráneo  
           pura suerte  
           un pequeño defecto de construcción  
@@ -219,7 +241,10 @@ Fabre hace entonces juegos del lenguaje a través de lo sonoro, musical; expande
           Pero ustedes saben, las mejores invenciones  
           Han sido hechas por error. (Fabre, _El rey del plagio_ 83)
 
+<br>
 El personaje se presenta aquí como un monstruo: un hidrocéfalo, un retardado, el producto de un experimento similar al de la novela de Mary Shelley (que despierta a la vez el horror y la compasión), pero que es a la vez un (incomprendido) ser superior irritando con este gesto al espectador que se siente aleccionado. Para compensar esta _hybris_, el científico reparte piedras entre el público como herramienta de evaluación:
+
+<br>
 
           Traje muchas piedras  
           distribuiré una parte  
@@ -237,6 +262,8 @@ El personaje se presenta aquí como un monstruo: un hidrocéfalo, un retardado, 
           si no me consideran bueno  
           ¡lapídenme! (74-76)
 
+<br>
+
 La obra concluye con una lluvia de piedras que caen desde el cielo, en analogía quizá con ese imaginario medieval de piedras arrojadas a los pecadores por Dios, o por el tribunal del Juicio Final, o de los dioses a Lucifer. Fabre se castiga a sí mismo.
 
 Podemos decir entonces que se «materializan» la tradición y el mundo de las ideas en las piedras imperfectas que representan a nuestros cerebros, que la ejercitación del ángel-actor intenta hacer cuajar la ilusión en la escena, que la mirada del otro se materializa en el ojo mecánico y en las piedras arrojadas desde el cielo, pero también en el discurso del protagonista, cuando hace visible al público en sus apelaciones. El lenguaje –también algo propio de los «simios charlatanes»– es la primera materialización del ángel, que en un habla incorpórea se hace presente al comienzo de la obra, invisible a los ojos del espectador durante los primeros minutos. Es tan sólo después de definir su espacio de enunciación que se hace presente la figura física del actor ante nuestros ojos. Utiliza el lenguaje, el vehículo del plagio, la herramienta «magnífica que hemos inventado», dice el ángel-científico, «con el fin de esconder mejor nuestros pensamientos» porque el lenguaje, como sabemos, es una mentira. O un juego que, como cualquier otro, debe ser aprendido, diría Wittgenstein,[\[8\]](#08) y eso se logra con la ejercitación. Hay además numerosas referencias a Einstein, en las reflexiones acerca de la temporalidad humana, tan diferente de la que percibe un ángel eterno, con los relojes pulsera falsos que lleva en la muñeca. Relativizar lo relativo, casi una recursión, y con ello llegamos a la cuarta _Stein_, Gertrude y la _mise en abyme_ de la repetición en variación. Ya en la obra anterior se cita a la escritora indirectamente. Dice el clown al hablar de sus posibilidades de ser (o imitar) un insecto: «un gusano es un gusano es un gusano» (Fabre, _El rey del plagio_ 50), en referencia opositiva a la famosa frase de Stein «una rosa es una rosa es una rosa». Frankenstein, el científico loco que quiere crear vida artificial, implica el acto del rey del plagio con su propio cuerpo, reflexionado acerca de la posibilidad de la convivencia con el otro y los otros, de las consecuencias que tienen los actos propios y de la inscripción en una tradición y un contexto social y político muy actual.
@@ -252,6 +279,8 @@ Los muñecos en esta obra son recreaciones de las clásicas figuras del teatro d
 ## _Un siervo visible y una invasión de pulgas_
 
 Si el emperador de la pérdida se transforma diseccionando su corazón y el rey del plagio se ensambla su propio cerebro, el servidor de la belleza manipula sus ojos para hacerse invisible y desaparecer «detrás de las marionetas» y quedar «entre el público». Solo tras desaparecer, dice, se puede convertir en un buen servidor y demiurgo. Sin embargo, la invisibilidad le significa un conflicto científico al que el marionetista encuentra una solución creativa:
+
+<br>
 
           según la ciencia  
           una persona invisible  
@@ -269,7 +298,11 @@ Si el emperador de la pérdida se transforma diseccionando su corazón y el rey 
           mis ojos volverán a ser visibles  
           y podré volver a ver. (Fabre, _De dienaar van de schoonheid_ 25-26)[\[10\]](#10)
 
+<br>
+
 El servidor se somete a una ceguera temporal y a un proceso de mutación de su propio cuerpo. Para ser el creador perfecto recrea y renuncia a su propio cuerpo. Sólo queda lo esencial, lo que necesita para ver al público, para que pueda existir la comunicación. En otro intento por ser invisible borra sus propias huellas. Primero ve que en el escenario quedan marcadas sus pisadas, que se dedica a barrer. Al ver que continúa dejando huellas se quita los zapatos, después las medias, queda descalzo, despojándose de toda materialidad que lo recubre hasta que, finalmente, logra no dejar ya huellas «porque lavé los pies con mis lágrimas» (24). Sin embargo, no logra desaparecer para el público, al que interpela constantemente con otro elemento perturbador: el servidor se rasca todo el tiempo, poco al comienzo, y cada vez más, debiendo interrumpir su monólogo por la molestia física. A medida que avanza la obra dice que «ve» gente en el público que también se rasca, y que «cada vez son más los que se contagiaron». Concluye diciendo que son las pulgas de los teatros miserables en los que trabaja lo que le molesta tanto, y que, si no puede transmitir otra cosa, si el público no puede entender sus «actos de marionetas», al menos les habrá pasado las pulgas:
+
+<br>
 
           _(se rasca todo el cuerpo)_  
           Para mí que tengo pulgas  
@@ -281,7 +314,11 @@ El servidor se somete a una ceguera temporal y a un proceso de mutación de su p
           ¡Me voy a volver loco  
           de tanto rascarme! (37)
 
+<br>
+
 Más adelante, el servidor, anunciado ya en la primera parte de la trilogía como insecto: _soy un servidor de la belleza, soy una hormiga_, llega a la conclusión de que su trabajo de actor –ya que es también una marioneta– es equivalente al de un insecto en un _circo de pulgas_. De padecerlas, en un teatro miserable, pasa a ser la pulga y la plaga (o peste) que transmite, la afección que provoca el teatro:
+
+<br>
 
           Mi nombre es Jan Soep  
           soy el servidor de la belleza  
@@ -306,18 +343,28 @@ Más adelante, el servidor, anunciado ya en la primera parte de la trilogía com
           Es imposible amaestrar las pulgas,  
           pero es posible pasárselas a ustedes (37-39)
 
+<br>
+
 Aquí es clara la referencia a Antonin Artaud citando a San Agustín, quien advierte sobre la acción destructora del teatro, semejante a la peste, que «provoca en el espíritu –lo mismo de los individuos que de los pueblos– misteriosas y peligrosas alteraciones» (Artaud 28). Agrega Artaud que «Ante todo importa admitir que, al igual que la peste, el teatro es un delirio, y es contagioso» (30), así es como quieren ser contagiosas las pulgas de Fabre: producir molestias físicas, sensaciones irritantes, hacer enloquecer y que se vivencie corporalmente el _Poder de la locura teatral_ título de una obra de 1984). La finalidad del teatro, o del arte, parece reestablecer los vínculos, al menos, a través del contagio, porque
+
+<br>
 
           Mi _patron_, la belleza  
           Es una suerte de benefactor  
           Reestablece las relaciones alteradas (40)
 
+<br>
+
 Quizá el puente con el público no se pueda llegar tender con sus actos de marionetas, su metier –el actor teme que pueda no gustar su obra, que el público no la comprenda y le tiren tomates podridos, y que a sus actores los encarcelen y quemen en público– sino sólo a través de algo material y biológico, a la vez, irritante: la plaga, la invasión de pulgas. Ésta interrumpe la ilusión y la irrupción, por su parte, reestablece una relación por el _bios_, inquieta al espectador no mediante lo representado, sino con la materialidad de la picadura de un ser invisible, sensible por su picadura. Dirá el marionetista, una vez alcanzada la invisibilidad:
+
+<br>
 
           Puedo flotar entre ustedes  
           el público  
           y darles más pulgas  
           y podrán irse todos a casa, rascándose (41)
+
+<br>
 
 El marionetista devino marioneta y, luego, pulga para mezclarse entre el público y desparecer con toda su materialidad, de muñeco de papel maché a insecto, en descomposición que da lugar a la vida, como el «cadáver cuyo espíritu se traslada y perpetúa en el cuerpo de los espectadores» (Van den Dries 222).
 
