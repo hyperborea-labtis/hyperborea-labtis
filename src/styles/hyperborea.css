@@ -205,6 +205,11 @@
   color: var(--hb-yellow);
 }
 
+/* The button's own copy of the item's label: shown on phones only (see the mobile rules). */
+.hb-caret-label {
+  display: none;
+}
+
 .hb-caret {
   width: 11px;
   height: 11px;
@@ -227,9 +232,16 @@
   z-index: 60;
 }
 
-.hb-nav-item:hover > .hb-submenu,
 .hb-submenu.is-open {
   display: block;
+}
+
+/* Opening on hover only where there is a real pointer: a tap leaves the item in :hover, which would
+   keep the menu open after the second tap (and, on phones, fight the .is-open state). */
+@media (hover: hover) and (min-width: 768px) {
+  .hb-nav-item:hover > .hb-submenu {
+    display: block;
+  }
 }
 
 .hb-submenu a {
@@ -912,6 +924,40 @@
     padding: 8px 10px;
   }
 
+  /* The item with a submenu takes its own row, and the row is one button: the link is hidden (its
+     page, «Presentación», is the second entry of the list). */
+  .has-submenu {
+    flex-basis: 100%;
+    text-align: center;
+  }
+
+  .has-submenu .hb-nav-link {
+    display: none;
+  }
+
+  .hb-caret-button {
+    gap: 8px;
+    min-height: 44px;
+    margin-left: 0;
+    padding: 10px 16px;
+    font-family: inherit;
+    font-size: 0.9em;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+
+  .hb-caret-button.is-active {
+    color: var(--hb-yellow);
+  }
+
+  .hb-caret-label {
+    display: inline;
+  }
+
+  .hb-caret-button[aria-expanded="true"] .hb-caret {
+    transform: rotate(180deg);
+  }
+
   /* dropdown becomes an inline, tappable accordion */
   .hb-submenu {
     position: static;
@@ -924,17 +970,13 @@
     text-align: center;
   }
 
-  .hb-nav-item:hover > .hb-submenu {
-    display: none;
-  }
-
-  .hb-submenu.is-open {
-    display: block;
+  .hb-submenu li + li {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
   }
 
   .hb-submenu a {
     white-space: normal;
-    padding: 7px 10px;
+    padding: 10px;
     font-size: 0.72em;
     color: #adadad;
   }
