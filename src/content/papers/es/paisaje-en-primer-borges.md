@@ -200,4 +200,4 @@ DOI: [https://doi.org/10.5281/zenodo.23889702](https://doi.org/10.5281/zenodo.23
 
 <br>
 
-_Imagen superior: Detalle de Xul Solar,_ Proyecto fachada para ciudad, _1954._
+_Imagen superior: Detalle de Xul Solar,_ Proyecto de fachada para ciudad, _1954._
