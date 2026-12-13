@@ -1,5 +1,5 @@
 ---
-title: PANEL LABTIS
+title: PANEL LABTIS┃II Jornadas de Investigación y Extensión de la Sede Andina, UNRN
 slug: panel-sobre-literatura-cine-y-artes-en-las-ii-jornadas-de-investigacion-y-extension-de-la
 translationKey: '329'
 created: 2024-05-13T06:42:57.000Z
@@ -26,12 +26,12 @@ PANEL de integrantes del Laboratorio Texto, Imagen & Sociedad (LabTIS) en las I
 
 <div class="text-align-center">
 
-**Lunes 13 de mayo I 15:00 hs.**
+Lunes 13 de mayo I 15:00 hs.
 
-**Anasagasti 1463 - Aula B 103** 
+Anasagasti 1463 - Aula B 103 
 
-**Sede Andina de la UNRN**
+Sede Andina de la UNRN
 
-**S. C. de Bariloche**
+S. C. de Bariloche
 
 </div>
