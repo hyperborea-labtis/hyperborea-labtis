@@ -56,7 +56,7 @@ _Octavio Paz — eye — modernity_
 
 Nos proponemos, entonces, considerar cómo el motivo del ojo —en línea con la estética de la analogía paciana— religa dos instancias antitéticas: primero el sentimiento de lo ominoso representado por el ojo muerto o arrancado que aliena al individuo y, segundo, el sentimiento amoroso que liga al sujeto con el otro y la otredad a partir de la experiencia del deleite.
 
-### II.- Lo ominoso
+### _II.- Lo ominoso_
 
 Hace algunos años, me relataron una anécdota que cautivó mi atención por mucho tiempo: se trataba de un joven Octavio Paz a quien —a modo de cierto reproche burlón— le decían que no parecía verdadero mexicano por el color de sus ojos. La lectura de «El ramo azul» de _Libertad bajo palabra_ me recordó esta anécdota que tanto me había impactado. La historia del poema encarna en uno de los tópicos de lo ominoso: arrancar/se los ojos, evocado desde las primeras líneas a partir de la mención del dueño de la pensión («sujeto tuerto») que fumaba «con el ojo entrecerrado». El espacio también se recobra en su plenitud y goce, pues «la noche era un jardín de ojos» hasta llegar al punto de tensión cuando al protagonista lo importuna un individuo:
 
@@ -138,7 +138,7 @@ La presencia de lo ominoso se traduce también en el tópico del doble que repre
 
 Retomando, podemos afirmar que el poemario está plagado por el vocablo «ojos» y sus geminaciones pues en más de un tercio de sus composiciones se menciona este tópico: «ojos abiertos», «ojos cerrados», «ojos extraviados», «agua de ojos», «otros ojos», «ojos translúcidos», «ojos tan repletos de insignificancias terribles», «intraojos», «agua de ojos», «un ojo que es un pozo», «ojos futuros». Queden estos pocos ejemplos como testimonio de los cientos que existen en el texto.
 
-### III.- La epistemología del ojo: marco teórico
+### _III.- La epistemología del ojo: marco teórico_
 
 Podemos realizar, por cierto, una primera afirmación de modo de avanzar con nuestro análisis: la constante presencia del motivo del ojo implica hacerse eco de una realidad coetánea: la decidida reflexión proveniente de la fenomenología y la óptica sobre la mirada, la perspectiva y las características del ojo humano y de la visión, tal como lo señala el propio Paz en _El arco y la lira_, ensayo coetáneo de _Libertad bajo palabra_:
 
@@ -215,7 +215,7 @@ Desde este contexto, y volviendo a _Libertad bajo palabra_, los modos de ver, en
 >
 > (Paz, _Libertad bajo palabra_ 117)
 
-### IV.- Epistemología de la mirada en la poética paciana y deleite
+### _IV.- Epistemología de la mirada en la poética paciana y deleite_
 
 Inserta, entonces, en el contexto de la modernidad, la estética de Paz tiende a reencauzar el lugar del ojo: en su poética será el visaje amoroso que —al comunicar sujeto poético y otredad— construya una nueva manera de ver el mundo. Es cierto que toda representación de la mirada implica una ideología (Descola 106; Crary 12); la estética de Paz está, además, atravesada por una ética: la del amor (Giraud). Es el amor el que encarna el tránsito hacia la otredad cuyo puente predilecto es la mirada. En _El arco y la lira_, Paz refiere de manera insistente esta cuestión:
 
@@ -281,7 +281,7 @@ Estos tópicos no solo están presentes en esta etapa, sino que atraviesan la ob
 >
 > (Paz, _Libertad bajo palabra_ 221; 227)
 
-### A modo de conclusión
+### _A modo de conclusión_
 
 Hemos considerado pues, algunas de las significaciones que asumen el ojo y la mirada en _Libertad bajo palabra_ (1935-1957) de Octavio Paz. En línea con un pensamiento analógico, la vertiente considerada se construye a partir de la antítesis: por una parte, lo ominoso se manifiesta a partir del ojo fijo o del motivo de arrancar/se los ojos; hallamos que la motivación de esta presencia se encuentra en la intención de enfatizar en lo siniestro, en el horror que provoca el contexto de posguerra, en especial a partir del hallazgo de los campos de concentración nazis tal como lo señala Octavio Paz en _Itinerario_ y que hemos citado. Estos tópicos, además, dan cuenta del legado del que provienen (la modernidad) a partir de la configuración en tensión del ojo como metonimia del sujeto regido desde la autonomía del consumismo, así como el ojo vector de la experiencia desde la que se diseña el mundo.
 
