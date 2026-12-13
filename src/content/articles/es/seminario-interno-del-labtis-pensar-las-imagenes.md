@@ -37,7 +37,7 @@ Lugar: Sede Andina de la UNRN, Anasagasti 1463, Bariloche
 
 <br>
 
-Para participar mediante _Meet_ y mayor información, solicitar enlace y escribir a la siguiente dirección electrónica: [seminariointerno.labtis@gmail.com](seminariointerno.labtis@gmail.com)
+Para participar mediante _Meet_ y mayor información, solicitar enlace y escribir a la siguiente dirección electrónica: [seminariointerno.labtis@gmail.com](mailto:seminariointerno.labtis@gmail.com)
 
 <br>
 
