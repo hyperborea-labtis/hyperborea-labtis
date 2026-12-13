@@ -23,7 +23,7 @@ Organizado por la _Alianza Francesa_ de Bariloche con el auspicio del LabTIS UNR
 
 ## **PROGRAMA**
 
-#### **§ VIERNES 11 DE NOVIEMBRE ::** «**El tiempo, el vértigo y las ruinas (I)»**                                             
+### **§ VIERNES 11 DE NOVIEMBRE ::** «**El tiempo, el vértigo y las ruinas (I)»**                                             
 
 <div class="text-align-right">
 
