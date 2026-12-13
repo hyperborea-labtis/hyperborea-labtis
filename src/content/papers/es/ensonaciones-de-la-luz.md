@@ -3,7 +3,7 @@ title: 'Ensoñaciones de la luz: Pharus II. Paisajes y ficciones fotográficas'
 slug: ensonaciones-de-la-luz
 translationKey: ''
 created: ''
-section: ''
+section: Afinidades electivas
 issue: 9
 issueOrder: 14
 author: Virginia Cagnolo
