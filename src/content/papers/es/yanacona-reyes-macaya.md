@@ -76,7 +76,11 @@ moneda fundida sobre párpados
 
 <br>
 
+<div class="text-align-center">
+
 ⧽⧼⧽⧼
+
+</div>
 
 <br>
 
@@ -104,7 +108,11 @@ inconsolable
 
 <br>
 
+<div class="text-align-center">
+
 ⧽⧼⧽⧼
+
+</div>
 
 <br>
 
@@ -134,7 +142,11 @@ el mismo río
 
 <br>
 
+<div class="text-align-center">
+
 ⧽⧼⧽⧼
+
+</div>
 
 <br>
 
@@ -161,7 +173,11 @@ crecieron ojos y helechos en las palmas de sus manos
 
 <br>
 
+<div class="text-align-center">
+
 ⧽⧼⧽⧼
+
+</div>
 
 <br>
 
@@ -185,7 +201,11 @@ donde nace una ciudad muere un río
 
 <br>
 
+<div class="text-align-center">
+
 ⧽⧼⧽⧼
+
+</div>
 
 <br>
 
@@ -213,7 +233,11 @@ y la noche retrocede lentamente
 
 <br>
 
+<div class="text-align-center">
+
 ⧽⧼⧽⧼
+
+</div>
 
 <br>
 
@@ -235,7 +259,11 @@ otra lengua por tu piel
 
 <br>
 
+<div class="text-align-center">
+
 ⧽⧼⧽⧼
+
+</div>
 
 <br>
 
@@ -263,7 +291,11 @@ olvidamos rápidamente toda esa miseria
 
 <br>
 
+<div class="text-align-center">
+
 ⧽⧼⧽⧼
+
+</div>
 
 <br>
 
@@ -283,6 +315,12 @@ esto es una nalca, en su hoja gigantesca
 puedes envolver un muerto
 aunque la tierra sea amarga
 no puedes hundir los dedos en el papel
+
+<div class="text-align-center">
+
+⧽⧼⧽⧼
+
+</div>
 
 <br>
 
