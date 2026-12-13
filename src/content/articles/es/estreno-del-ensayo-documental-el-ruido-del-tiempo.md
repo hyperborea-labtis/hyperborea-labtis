@@ -1,5 +1,5 @@
 ---
-title: EL RUIDO DEL TIEMPO┃Film-essai, estreno
+title: EL RUIDO DEL TIEMPO┃AVANT-PREMIÈRE
 slug: estreno-del-ensayo-documental-el-ruido-del-tiempo
 translationKey: '265'
 created: 2022-09-08T21:00:00.000Z
