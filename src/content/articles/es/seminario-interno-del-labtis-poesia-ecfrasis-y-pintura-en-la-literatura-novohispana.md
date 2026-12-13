@@ -45,7 +45,7 @@ S. C. de Bariloche
 
 Para mayor información e inscripción:
 
-[seminariointerno.labtis@gmail.com](seminariointerno.labtis@gmail.com)
+[seminariointerno.labtis@gmail.com](mailto:seminariointerno.labtis@gmail.com)
 
 ***
 
