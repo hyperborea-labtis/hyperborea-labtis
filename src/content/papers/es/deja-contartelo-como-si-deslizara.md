@@ -1,5 +1,5 @@
 ---
-title: «Deja contártelo como si deslizara  / otra lengua por tu piel.» Sobre Yanacona de Rodolfo Reyes Macaya
+title: «Deja contártelo como si deslizara  / otra lengua por tu piel». Sobre Yanacona de Rodolfo Reyes Macaya
 slug: deja-contartelo-como-si-deslizara
 translationKey: ''
 created: ''
