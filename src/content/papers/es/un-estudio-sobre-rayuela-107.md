@@ -158,8 +158,6 @@ Aún después de finalizado el _Boom_, el interés del lectorado norteamericano
 -   [http://semiotics.nured.uowm.gr/pdfs/TRANSLATION_TOROP.pdf](http://semiotics.nured.uowm.gr/pdfs/TRANSLATION_TOROP.pdf) (20/07/2017).
 -   Venuti, Lawrence. _Translator’s Invisibility._ Londres, Nueva York: Rutledge, 1995.
 
-## 
-
 ***
 
 ## Referencia electrónica
