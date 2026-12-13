@@ -15,7 +15,7 @@ lang: es
 
 * * *
 
-Charla en el marco de la _Semana de la lengua francesa y la francofonía_
+Charla en el marco de la _Semana de la lengua francesa y la francofonía:_
 
 <br>
 
@@ -43,4 +43,4 @@ S. C. de Bariloche
 
 ***
 
-_Imagen:_ Ulysse*, Dir. Agnès Varda, 22min., 1982. Francia: Ciné-Tamaris*
+_Imagen:_ Ulysse, _Dir. Agnès Varda, 22min., 1982. Francia: Ciné-Tamaris_
