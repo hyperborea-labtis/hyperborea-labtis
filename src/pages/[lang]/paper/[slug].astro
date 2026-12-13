@@ -21,6 +21,7 @@ import { absoluteUrl } from "../../../lib/seo";
 import { plainText } from "../../../lib/meta-text";
 import { relatedPapers } from "../../../lib/related";
 import { bodyHasAbstract } from "../../../lib/abstract";
+import { issueStart } from "../../../data/issues";
 
 export const getStaticPaths = (async () => {
   const paths = [];
@@ -97,7 +98,7 @@ const toRelated = (p: Paper) => ({
   keywords: p.data.keywords,
   issue: p.data.issue,
   section: p.data.section,
-  date: (p.data.created ?? p.data.publishedDate)?.getTime() ?? 0,
+  date: (p.data.created ?? p.data.publishedDate)?.getTime() ?? issueStart(p.data.issue),
   entry: p,
 });
 const related = relatedPapers(toRelated(paper), (await papersForLocale(lang)).map(toRelated));

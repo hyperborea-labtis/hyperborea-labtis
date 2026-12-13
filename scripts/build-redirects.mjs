@@ -18,6 +18,7 @@
  */
 import fs from "node:fs/promises";
 import path from "node:path";
+import { isSafePath } from "../src/lib/url-rules.ts";
 import { fileURLToPath } from "node:url";
 import YAML from "yaml";
 
@@ -52,7 +53,8 @@ async function readEntries(kind) {
         kind,
         file: `${kind}/${dir}/${file}`,
         lang: fm.lang ?? dir,
-        slug: fm.slug,
+        // Same fallback as the content loader: a blank slug means "the file name".
+        slug: String(fm.slug ?? "").trim() || file.replace(/\.md$/, ""),
         nid: fm.translationKey && /^\d+$/.test(String(fm.translationKey)) ? String(fm.translationKey) : undefined,
         aliases: Array.isArray(fm.aliases) ? fm.aliases : [],
       });
@@ -80,6 +82,10 @@ const targetFor = (e, lang) => {
 const redirects = new Map();
 const add = (from, to, why) => {
   from = from.length > 1 ? from.replace(/\/$/, "") : from;
+  // Never write an unchecked path: a newline in one would add rules of its own to _redirects.
+  if (!isSafePath(from) || !isSafePath(to)) {
+    throw new Error(`unsafe redirect path (${why}): ${JSON.stringify(from)} → ${JSON.stringify(to)}`);
+  }
   if (from === to) return;
   const prev = redirects.get(from);
   if (prev && prev.to !== to) {
@@ -149,6 +155,10 @@ for (const [from, { to, why }] of [...redirects].sort(([a], [b]) => a.localeComp
     problems.push(`${from} (${why}) → ${to}: target does not exist in dist/`);
     continue;
   }
+  if (from !== "/" && (await isFile(path.join(DIST, from)))) {
+    problems.push(`${from} (${why}) would shadow a real file`);
+    continue;
+  }
   const file = from === "/" ? path.join(DIST, "index.html") : path.join(DIST, `${from}.html`);
   if (await exists(file)) {
     const html = await fs.readFile(file, "utf8");
@@ -171,8 +181,7 @@ if (lines.length > MAX_REDIRECTS) {
 if (problems.length) {
   console.error(`build-redirects: ${problems.length} problem(s):`);
   for (const p of problems.slice(0, 30)) console.error("  - " + p);
-   //   process.exit(1); | No salir con error; solo advertir
-
+  process.exit(1);
 }
 
 await fs.writeFile(path.join(DIST, "_redirects"), lines.join("\n") + "\n");

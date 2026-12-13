@@ -17,6 +17,7 @@ import YAML from "yaml";
 import { findOwnLinks } from "../src/lib/own-links.ts";
 import { structureProblems } from "../src/lib/page-structure.ts";
 import { colorProblems } from "../src/lib/contrast.ts";
+import { disallowedUploads } from "../src/lib/url-rules.ts";
 import { manifestKey } from "../src/lib/images.ts";
 import { mergeCsps, cspProblems, parseHeadersFile, parseCsp, LANGUAGE_PATHS } from "../src/lib/csp.ts";
 
@@ -1039,6 +1040,13 @@ if (OFFLINE) {
     bad.length ? `${bad.length} absolute link(s) to this site: run \`npm run fix:links\`` : "no link to hyperborea-labtis.org written as an absolute URL",
     bad,
   );
+}
+
+// ---------- 26. Uploaded files ----------
+{
+  const uploads = walk(path.join(ROOT, "public", "sites")).map(relf);
+  const bad = disallowedUploads(uploads);
+  record("26. Uploads are images or PDF", bad.length ? "fail" : "pass", `${uploads.length} files, ${bad.length} of another type`, bad.slice(0, 10));
 }
 
 // ---------- summary ----------

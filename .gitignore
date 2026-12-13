@@ -45,3 +45,6 @@ worker/worker-configuration.d.ts
 # Local editor state (Obsidian, Claudian): per machine, never versioned.
 .obsidian/
 .claudian/
+
+# Agent skill registry: generated per machine, holds local paths (the repository is public).
+.atl/

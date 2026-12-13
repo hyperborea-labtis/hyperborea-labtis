@@ -7,7 +7,7 @@
 // This plugin rebuilds the targets at render time, so the Markdown stays as an
 // editor would naturally write it (`[1] text`) and no content file has to change:
 //   1. find the paragraphs that start with `[label]` (digits or asterisks, with or
-//      without a space after the bracket);
+//      without a space after the bracket), or with a link reading `[label]`;
 //   2. for each in-page link `#x` whose target does not exist, give the note with
 //      the same label the id `x`, so old URLs such as `/es/paper/slug#01` keep working;
 //   3. give every numbered note still without an id the Drupal-style id `01`, `02`…
@@ -39,6 +39,21 @@ const walk = (node, fn) => {
   if (node.children) for (const c of node.children) walk(c, fn);
 };
 
+/**
+ * The label of a note written as `[\\[1\\]](#01) text`: its first child is an in-page link reading `[1]`.
+ * @param {any} paragraph
+ */
+const linkLabel = (paragraph) => {
+  const first = paragraph.children?.[0];
+  if (first?.type !== "element" || first.tagName !== "a" || fragmentOf(first.properties?.href) === null) return null;
+  let text = "";
+  walk(first, (n) => {
+    if (n.type === "text") text += n.value;
+  });
+  const m = /^\[(\d+|\*+)\]$/.exec(text.trim());
+  return m && canonical(m[1]);
+};
+
 /** @type {import("satteri").HastPluginDefinition} */
 export const footnotes = {
   name: "footnotes",
@@ -49,6 +64,8 @@ export const footnotes = {
     const notes = new Map();
     /** @type {any[]} */
     const links = [];
+    /** @type {Map<string, any>} note label -> last paragraph that opens with a link reading that label */
+    const linkNotes = new Map();
 
     walk(root, (n) => {
       if (n.type !== "element") return;
@@ -60,8 +77,12 @@ export const footnotes = {
         const m = first?.type === "text" ? NOTE_LABEL.exec(first.value) : null;
         const key = m && canonical(m[1]);
         if (key && !notes.has(key)) notes.set(key, n);
+        // The same link also opens the reference in the body; the notes come last.
+        const linked = linkLabel(n);
+        if (linked) linkNotes.set(linked, n);
       }
     });
+    for (const [key, note] of linkNotes) if (!notes.has(key)) notes.set(key, note);
     if (!notes.size) return;
     const pad2 = (/** @type {string} */ k) => k.padStart(2, "0");
 

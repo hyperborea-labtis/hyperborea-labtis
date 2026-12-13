@@ -1,4 +1,5 @@
 import { norm } from "./content";
+import { repeatedIds } from "./url-rules";
 
 export type KeywordTerm = { id: string; name: string };
 
@@ -30,6 +31,11 @@ export const keywordPages: KeywordTerm[] = terms.flatMap((t) => [
   { id: termId(t), name: t.name.trim() },
   ...(t.alsoTids ?? []).map((tid) => ({ id: String(tid), name: t.name.trim() })),
 ]);
+
+const repeated = repeatedIds(keywordPages);
+if (repeated.length) {
+  throw new Error(`keyword terms that would share one page (rename or merge them): ${repeated.join("; ")}`);
+}
 
 /** Normalized name → term id (the primary one, which is what papers link to). */
 export const termIdByName: Map<string, string> = new Map(terms.map((t) => [norm(t.name), termId(t)]));

@@ -18,6 +18,13 @@ export const ISSUE_NUMBERS = Object.keys(ISSUE_YEARS)
   .map(Number)
   .sort((a, b) => a - b);
 
+/** Sort key for an entry with no date of its own: the start of its issue's year. Ordering only,
+ * never shown or published as a date. 0 when the issue is unknown. */
+export function issueStart(issue: number | undefined): number {
+  const year = issue === undefined ? undefined : ISSUE_YEARS[issue];
+  return year === undefined ? 0 : Date.UTC(year, 0, 1);
+}
+
 export function issueTitle(n: number): string {
   return `Hyperborea ${n} (${ISSUE_YEARS[n]})`;
 }

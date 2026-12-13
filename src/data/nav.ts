@@ -1,5 +1,5 @@
 import type { Locale } from "../i18n/config";
-import { ISSUE_NUMBERS, ISSUE_YEARS } from "./issues";
+import { ISSUE_NUMBERS, ISSUE_YEARS } from "./issues.ts";
 
 export type NavLink = { label: string; href: string; external?: boolean };
 export type NavItem = NavLink & { children?: NavLink[] };

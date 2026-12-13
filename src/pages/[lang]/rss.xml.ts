@@ -6,6 +6,7 @@ import { papersForLocale, articlesForLocale, contentLangOf } from "../../lib/con
 import { paperDescription, textDescription, siteTitle, siteDescription } from "../../lib/descriptions";
 import { parseAuthors } from "../../lib/scholar";
 import { buildFeed, type FeedItem } from "../../lib/rss";
+import { issueStart } from "../../data/issues";
 
 export const getStaticPaths = (() => locales.map((lang) => ({ params: { lang } }))) satisfies GetStaticPaths;
 
@@ -17,11 +18,13 @@ export const GET: APIRoute = async ({ params, site }) => {
   const [papers, articles] = await Promise.all([papersForLocale(lang), articlesForLocale(lang)]);
   const url = (kind: "paper" | "actividad", slug: string, textLang: Locale) => `${origin}/${textLang}/${kind}/${slug}`;
 
-  const items: FeedItem[] = [
+  // `order` only sorts the feed: an undated paper has no pubDate but stays with its issue.
+  const items: (FeedItem & { order: number })[] = [
     ...papers.map((p) => ({
       title: p.data.title,
       url: url("paper", p.data.slug, contentLangOf(p)),
       date: p.data.publishedDate ?? p.data.created,
+      order: (p.data.publishedDate ?? p.data.created)?.getTime() ?? issueStart(p.data.issue),
       creators: p.data.author ? parseAuthors(p.data.author) : [],
       summary: paperDescription(contentLangOf(p), { abstract: p.data.abstract, body: p.body ?? "", author: p.data.author, issue: p.data.issue }),
     })),
@@ -29,10 +32,11 @@ export const GET: APIRoute = async ({ params, site }) => {
       title: a.data.title,
       url: url("actividad", a.data.slug, contentLangOf(a)),
       date: a.data.publishedDate ?? a.data.created,
+      order: (a.data.publishedDate ?? a.data.created)?.getTime() ?? 0,
       summary: textDescription(contentLangOf(a), { body: a.body ?? "", title: a.data.title }),
     })),
   ]
-    .sort((a, b) => (b.date?.getTime() ?? 0) - (a.date?.getTime() ?? 0))
+    .sort((a, b) => b.order - a.order)
     .slice(0, FEED_ITEMS);
 
   const feed = buildFeed({ lang, origin, title: siteTitle(lang), description: siteDescription(lang), items });
