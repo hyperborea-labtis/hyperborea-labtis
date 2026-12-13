@@ -1,5 +1,5 @@
 ---
-title: COLOQUIO INTERNACIONAL "UT PICTURA POESIS. LAS PALABRAS Y LAS IMÁGENES EN LA LITERATURA Y EL ARTE"
+title: COLOQUIO INTERNACIONAL ┃Ut pictura poesis. Las palabras y las imágenes en la literatura y el arte
 slug: coloquio-internacional-ut-pictura-poesis-las-palabras-y-las-imagenes-en-la-literatura-y
 translationKey: '42'
 created: 2008-11-05T14:00:00.000Z
