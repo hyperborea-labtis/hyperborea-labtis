@@ -1,5 +1,5 @@
 ---
-title: LOS (SÁTIROS) RASTREADORES ┃en Espacio La Bayer experimental
+title: LOS (SÁTIROS) RASTREADORES ┃en Espacio La Bayer Experimental
 slug: proyeccion-de-los-satiros-rastreadores-en-espacio-la-bayer-experimental
 translationKey: '263'
 created: 2022-08-26T20:53:48.000Z
