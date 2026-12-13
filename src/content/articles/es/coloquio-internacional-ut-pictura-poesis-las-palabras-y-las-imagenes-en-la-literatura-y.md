@@ -17,7 +17,9 @@ lang: es
 
 El coloquio se realizó —en el marco del Centro Interdisciplinario de Estudios Europeos en Humanidades [CIEHUM]— en el Museo Municipal de Arte Decorativo «Firma y Odilo Estévez» (Rosario), con la colaboración del mismo Museo, la Facultad de Humanidades y Artes de la Universidad Nacional de Rosario, el Centro Cultural «Parque de España» / AECID, la Alianza Francesa de Rosario y la Embajada de Estados Unidos en Argentina.
 
-Conferencistas invitados:
+<br>
+
+Conferencias invitados:
 
 Miguel Dalmaroni (CONICET - UNLP, Argentina)
 
@@ -25,8 +27,16 @@ James A. W. Heffernan (Dartmouth College, EEUU)
 
 Jean-Luc Steinmetz (Université de Nantes, Francia)
 
+<br>
+
 Asimismo, se presentó la antología de poesía y artes visuales publicada en _Saltana. Revista digital de literatura y traducción_: [http://www.saltana.org/](http://www.saltana.org/)
+
+<div class="text-align-right">
 
 Rosario, 4–5 de noviembre de 2008
 
+</div>
+
 <br>
+
+Acceder al programa a través de este enlace:
