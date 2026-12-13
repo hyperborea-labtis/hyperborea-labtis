@@ -1,5 +1,5 @@
 ---
-title: IMÁGENES DE NINGÚN LUGAR – Film-essai de Rubén Guzmán
+title: IMÁGENES DE NINGÚN LUGAR ┃Cine ensayo de Rubén Guzmán
 slug: imagenes-de-ningun-lugar-film-ensayo
 translationKey: '114'
 created: 2016-11-12T22:35:13.000Z
@@ -17,7 +17,11 @@ lang: es
 
 Ensayo experimental realizado por Rubén Guzmán sobre el fotógrafo ambulante Ernst Standhardt, las piedras espirituales chinas (_Gongshi_) y las miniaturas.
 
+<br>
+
 Disponibe [aquí](https://vimeo.com/171661898).
+
+<br>
 
 © [Raymond Beluga Studio](https://vimeo.com/user10836118), 2016
 
