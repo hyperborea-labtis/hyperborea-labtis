@@ -30,9 +30,7 @@ lang: es
 
 ***
 
-## _I.-_ Para una historia del viento
-
-<br>
+## I.- Para una historia del viento
 
 Ella hizo una manda hace veinte inviernos
 
@@ -276,12 +274,6 @@ En ella dos niños corren frente al mar
 
 <br>
 
-<div class="text-align-center">
-
-⧼⧽
-
-</div>
-
 <br>
 
 17\. Quise detenerme en el momento en que uno toma aliento para contar algo y no cuenta nada. Finalmente no pude resistir a la tentación y terminé contándolo todo. Da lo mismo. Más tarde cavaré un agujero en el jardín. Aunque esté pálido y me duela la garganta, enterraré a Nerón. Luego, por si las moscas, adoptaré a otro perro. Tal vez un gato. Nadie notará la diferencia.
@@ -419,12 +411,6 @@ como semillas de cardo, el viento nos esparce
 </div>
 
 <figure><img src="/sites/default/files/inline-images/reyes_macaya-libro_0.png" alt="Libro_Manchas"><figcaption>Portada del libro _Manchas de humedad_ de Rodolfo Reyes Macaya (Santiago de Chile, 2019)</figcaption></figure>
-
-<div class="text-align-center">
-
-⧽⧼⧽⧼
-
-</div>
 
 ***
 
