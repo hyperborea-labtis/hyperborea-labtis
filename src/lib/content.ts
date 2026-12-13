@@ -1,6 +1,7 @@
 import { getCollection, type CollectionEntry } from "astro:content";
 import { defaultLocale, type Locale } from "../i18n/config";
 import { SECTIONS } from "../data/nav";
+import { issueStart } from "../data/issues";
 
 export type Paper = CollectionEntry<"papers">;
 export type Article = CollectionEntry<"articles">;
@@ -15,10 +16,14 @@ function langOf(entry: Paper | Article | Page): Locale {
 
 // Newest-first key for listings: the Drupal creation timestamp when known (exact to
 // the minute, so order matches the old site), else the publication date.
-type Dated = { data: { created?: Date; publishedDate?: Date; translationKey?: string } };
-const newestKey = (e: Dated): number => (e.data.created ?? e.data.publishedDate)?.getTime() ?? 0;
+// Without either date the entry sorts with its issue (issueStart), in issue order.
+type Dated = { data: { created?: Date; publishedDate?: Date; translationKey?: string; issue?: number; issueOrder?: number; title: string } };
+const newestKey = (e: Dated): number => (e.data.created ?? e.data.publishedDate)?.getTime() ?? issueStart(e.data.issue);
 const newestFirst = (a: Dated, b: Dated): number =>
-  newestKey(b) - newestKey(a) || (Number(b.data.translationKey) || 0) - (Number(a.data.translationKey) || 0);
+  newestKey(b) - newestKey(a) ||
+  (Number(b.data.translationKey) || 0) - (Number(a.data.translationKey) || 0) ||
+  (a.data.issueOrder ?? Number.MAX_SAFE_INTEGER) - (b.data.issueOrder ?? Number.MAX_SAFE_INTEGER) ||
+  a.data.title.localeCompare(b.data.title);
 
 /**
  * One entry per slug for a locale: prefer the locale's own version, then the
