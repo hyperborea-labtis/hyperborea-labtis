@@ -23,7 +23,7 @@ El seminario es gratuito y abierto al público académico en particular y tambi�
 
 <br>
 
-Información e inscripción: [seminariointerno.labtis@gmail.com](seminariointerno.labtis@gmail.com)
+Información e inscripción: [seminariointerno.labtis@gmail.com](mailto:seminariointerno.labtis@gmail.com)
 
 ***
 
