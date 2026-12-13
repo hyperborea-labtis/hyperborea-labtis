@@ -21,7 +21,7 @@ Organizado por la _Alianza Francesa_ de Bariloche con el auspicio del LabTIS UNR
 
 <br>
 
-# **PROGRAMA**
+## **PROGRAMA**
 
 #### **§ VIERNES 11 DE NOVIEMBRE ::** «**El tiempo, el vértigo y las ruinas (I)»**                                             
 
@@ -37,7 +37,7 @@ Un siglo antes de nuestra era, el gran poeta romano Tito Lucrecio Caro tradujo a
 
 <br>
 
-**§ VIERNES 25 DE NOVIEMBRE ::** «**El tiempo, el vértigo y las ruinas (II)»**
+#### **§ VIERNES 25 DE NOVIEMBRE ::** «**El tiempo, el vértigo y las ruinas (II)»**
 
 <div class="text-align-right">
 
@@ -51,7 +51,7 @@ En la **segunda jornada del ciclo**, las ideas sobre el progreso y la humanidad
 
 * * *
 
-**Sobre los invitados:**
+#### **Sobre los invitados:**
 
 <br>
 
@@ -59,7 +59,7 @@ En la **segunda jornada del ciclo**, las ideas sobre el progreso y la humanidad
 
 **Alejandro Manfred** es psicoanalista y doctor en Psicología con la tesis «La tradición melancólica isabelina y el _Hamlet_ de Freud». Asimismo es profesor en las Facultades de Psicología y Medicina de la Universidad Nacional de Rosario, y de la Residencia Interdisciplinaria en Salud Mental del Hospital Escuela Eva Perón de Granadero Baigorria (Rosario, Argentina). Recientemente editó junto con A. Palavecino, _Melancholia. El malestar del individuo_ de Jackie Pigeaud (Rosario, 2021). 
 
-**Ana Lía Gabrieloni** es investigadora del CONICET, profesora de Literaturas Europeas (ss. XIX-XXI) e Historia del Arte en la Universidad Nacional de Río Negro (Bariloche) y de posgrado en la Universidad de Buenos Aires (Argentina). Ha sido becaria Fulbright y del CONICET. Co-fundó y en la actualidad dirige el _Laboratorio Texto, imagen y sociedad_(LabTIS/UNRN). Edita y co-dirige _[Hyperborea. Revista de ensayo y creación](/es/presentacion)_
+**Ana Lía Gabrieloni** es investigadora del CONICET, profesora de Literaturas Europeas (ss. XIX-XXI) e Historia del Arte en la Universidad Nacional de Río Negro (Bariloche) y de posgrado en la Universidad de Buenos Aires (Argentina). Ha sido becaria Fulbright y del CONICET. Co-fundó y en la actualidad dirige el _Laboratorio Texto, imagen y sociedad_(LabTIS/UNRN). Edita y co-dirige _Hyperborea. Revista de ensayo y creación_.
 
 * * *
 
