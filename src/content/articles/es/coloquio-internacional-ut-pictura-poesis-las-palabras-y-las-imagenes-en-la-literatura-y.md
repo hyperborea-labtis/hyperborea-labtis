@@ -19,7 +19,7 @@ El coloquio se realizó —en el marco del Centro Interdisciplinario de Estudios
 
 <br>
 
-Conferencias invitados:
+Conferencistas invitados:
 
 Miguel Dalmaroni (CONICET - UNLP, Argentina)
 
