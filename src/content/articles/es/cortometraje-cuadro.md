@@ -1,5 +1,5 @@
 ---
-title: CORTOMETRAJE – CUADRO
+title: Cortometraje CUADRO
 slug: cortometraje-cuadro
 translationKey: '166'
 created: 2020-05-27T14:04:14.000Z
