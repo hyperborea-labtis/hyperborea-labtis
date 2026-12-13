@@ -29,7 +29,7 @@ Se entregarán certificados a quienes participen de la totalidad del Simposio, c
 
 Para mayor información e inscripción, escribir a la siguiente dirección electrónica:
 
-[organizacion.simposio.labtis@gmail.com](organizacion.simposio.labtis@gmail.com)
+[organizacion.simposio.labtis@gmail.com](mailto:organizacion.simposio.labtis@gmail.com)
 
 <br>
 
