@@ -1,26 +1,39 @@
 ---
-lang: "es"
-translationKey: "118"
-created: "2019-02-04T16:54:37.000Z"
-slug: "workshop-internacional-mas-alla-del-reciclaje-perspectivas-cruzadas-sobre-la-gestion-de"
-title: "Workshop internacional «Más allá del reciclaje: Perspectivas cruzadas sobre la gestión de basura, restos y excedentes»"
-publishedDate: "2019-02-04"
-heroImage: "/sites/default/files/ct-articles/hyperbore_cultura_restos_2.jpg"
-pdf: "/sites/default/files/2019-02/hyperborea_cultura_simposio_excedentes_19.pdf"
+title: 'MÁS ALLÁ DEL RECICLAJE: PERSPECTIVAS CRUZADAS SOBRE LA BASURA, RESTOS Y EXCEDENTES┃Workshop Internacional'
+slug: workshop-internacional-mas-alla-del-reciclaje-perspectivas-cruzadas-sobre-la-gestion-de
+translationKey: '118'
+created: 2019-02-04T16:54:37.000Z
+publishedDate: 2019-02-04
+heroImage: /sites/default/files/ct-articles/hyperbore_cultura_restos_2.jpg
+heroAlt: ''
+pdf: /sites/default/files/2019-02/hyperborea_cultura_simposio_excedentes_19.pdf
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/actividad/workshop-internacional-mas-alla-del-reciclaje-perspectivas-cruzadas-sobre-la-gestion-de
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/actividad/workshop-internacional-mas-alla-del-reciclaje-perspectivas-cruzadas-sobre-la-gestion-de"
+lang: es
 ---
-Workshop organizado en el marco del proyecto de investigación «Restos, excedentes, basura: gestiones literarias y estéticas de lo residual» (Dirs. Adriana López Labourdette e Isabel Quintana), financiado por el Programa de Cooperación Suizo-Latinoamericano *Seed Money Grant* de *Leading House for the Latin American Region*, en colaboración con:
 
-Universidad de Ginebra y Universidad de Berna (Suiza)
+***
 
-Laboratorio Texto, Imagen y Sociedad (LabTIS, UNRN) e Instituto de Literatura Hispanoamericana (UBA)
+_Workshop_ organizado en el marco del proyecto de investigación «Restos, excedentes, basura: gestiones literarias y estéticas de lo residual» (Dirs. Adriana López Labourdette e Isabel Quintana), financiado por el Programa de Cooperación Suizo-Latinoamericano _Seed Money Grant_ de _Leading House for the Latin American Region_, en colaboración con:
 
-Consejo Nacional de Investigaciones Científico Técnicas (CONICET) (Argentina)
+<br>
 
-**Workshop internacional "Más allá del reciclaje: Perspectivas cruzadas sobre la gestión de basura, restos y excedentes"**
+— Universidad de Ginebra y Universidad de Berna, Suiza
 
-**Comité académico**
+<br>
+
+— Laboratorio Texto, Imagen y Sociedad (LabTIS, UNRN) e Instituto de Literatura Hispanoamericana (UBA), Argentina
+
+<br>
+
+— Consejo Nacional de Investigaciones Científico Técnicas (CONICET), Argentina
+
+<br>
+
+<br>
+
+Comité académico:
 
 Ana Lía Gabrieloni (LabTIS, UNRN, CONICET)
 
@@ -30,14 +43,46 @@ Isabel Quintana (ILH, UBA, CONICET)
 
 Valeria Wagner (UNIGE)
 
-**Coordinación**
+<br>
+
+Coordinación:
 
 Adriana López Labourdette
 
 Valeria Wagner
 
-4 y 5 de febrero de 2019 Université de Genève, Uni Bastions, Sala B108.
+<br>
 
-Mayor información: simposio.excedentes@gmail.com
+<br>
 
-En la fotografía, el vertedero Nant des Grands Communes (Ginebra, Suiza).
+<div class="text-align-center">
+
+Fechas y lugar:
+
+4 y 5 de febrero de 2019 
+
+Université de Genève, Uni Bastions, Sala B108
+
+Ginebra, Suiza
+
+</div>
+
+<br>
+
+<br>
+
+Mayor información: [simposio.excedentes@gmail.com](simposio.excedentes@gmail.com)
+
+<br>
+
+<div class="text-align-right">
+
+_Fotografía superior: el vertedero Nant des Grands Communes (Ginebra, Suiza)_
+
+</div>
+
+<br>
+
+Acceder al programa a través de este enlace:
+
+<br>
