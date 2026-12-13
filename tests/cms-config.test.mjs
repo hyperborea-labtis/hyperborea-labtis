@@ -100,8 +100,9 @@ test("the CMS preview loads the site's reading styles from /admin (the /admin CS
 // Loads admin/cms.js against a fake CMS and returns what it registers.
 const loadCmsJs = async () => {
   const vm = await import("node:vm");
-  const registered = { components: [], styles: [] };
+  const registered = { components: [], styles: [], events: [] };
   const CMS = {
+    registerEventListener: (e) => registered.events.push(e),
     registerPreviewStyle: (s) => registered.styles.push(s),
     registerEditorComponent: (c) => registered.components.push(c),
   };
@@ -188,4 +189,79 @@ test("the paragraph after a leading horizontal line is indented, on the site and
     assert.ok(indented.includes(selector), `${file}: no indent after a leading line`);
     assert.ok(!indented.some((s) => /(^|[\s>])hr \+ p$/.test(s)), `${file}: a line inside the text must not indent`);
   }
+});
+
+// The part of an Immutable Map the save hook uses: every change returns a new Map, and setting the value a
+// key already holds returns the same one.
+class FakeMap {
+  #items;
+  constructor(object) {
+    this.#items = new Map(Object.entries(object).map(([k, v]) => [k, v && typeof v === "object" && !(v instanceof FakeMap) ? new FakeMap(v) : v]));
+  }
+  get(key) {
+    return this.#items.get(key);
+  }
+  set(key, value) {
+    if (this.#items.get(key) === value) return this;
+    const next = new FakeMap({});
+    next.#items = new Map(this.#items).set(key, value);
+    return next;
+  }
+  setIn([head, ...rest], value) {
+    return this.set(head, rest.length ? this.get(head).setIn(rest, value) : value);
+  }
+  forEach(fn) {
+    this.#items.forEach((v, k) => fn(v, k));
+  }
+}
+
+// Runs the preSave hook of cms.js on an entry with these field values; undefined means "save as typed".
+const saveEntry = async (data, translations = {}) => {
+  const { events } = await loadCmsJs();
+  const hook = events.find((e) => e.name === "preSave");
+  assert.ok(hook, "cms.js must register a preSave hook");
+  const i18n = Object.fromEntries(Object.entries(translations).map(([code, d]) => [code, { data: d }]));
+  return hook.handler({ entry: new FakeMap({ data, i18n }) });
+};
+
+test("saving adds mailto: to a link whose address is a bare email, in every language", async () => {
+  const saved = await saveEntry(
+    { title: "Seminario", body: "Escribir a [a.b@gmail.com](a.b@gmail.com) o a [la organización](org.labtis@uns.edu.ar)." },
+    { en: { body: "Write to [us](a.b@gmail.com)." }, fr: { body: "Sans courriel." } },
+  );
+  assert.equal(saved.get("data").get("body"), "Escribir a [a.b@gmail.com](mailto:a.b@gmail.com) o a [la organización](mailto:org.labtis@uns.edu.ar).");
+  assert.equal(saved.get("data").get("title"), "Seminario");
+  assert.equal(saved.get("i18n").get("en").get("data").get("body"), "Write to [us](mailto:a.b@gmail.com).");
+  assert.equal(saved.get("i18n").get("fr").get("data").get("body"), "Sans courriel.");
+});
+
+test("a bare email address is also fixed when the link has a title or angle brackets", async () => {
+  const saved = await saveEntry({ body: '[a](x@y.com "Correo") y [b](<x@y.com>)' });
+  assert.equal(saved.get("data").get("body"), '[a](mailto:x@y.com "Correo") y [b](<mailto:x@y.com>)');
+});
+
+test("saving leaves everything else as typed", async () => {
+  for (const body of [
+    "[a@b.com](mailto:a@b.com)",
+    "Correo en texto: a@b.com (a@b.com)",
+    "[web](https://user@example.com/x)",
+    "![foto](/sites/default/files/foto@2x.png)",
+    "![foto](foto@2x.png)",
+    "[sección](#nota@1)",
+  ]) {
+    assert.equal(await saveEntry({ body, draft: false }, { en: { body } }), undefined, body);
+  }
+});
+
+test("a translation without field values never blocks the save", async () => {
+  const { events } = await loadCmsJs();
+  const hook = events.find((e) => e.name === "preSave");
+  const entry = new FakeMap({ data: { body: "[a](x@y.com)" }, i18n: { en: {} } });
+  assert.equal(hook.handler({ entry }).get("data").get("body"), "[a](mailto:x@y.com)");
+});
+
+test("an unexpected entry shape never blocks the save: the entry is kept as typed", async () => {
+  const { events } = await loadCmsJs();
+  const hook = events.find((e) => e.name === "preSave");
+  assert.equal(hook.handler({ entry: new FakeMap({}) }), undefined);
 });
