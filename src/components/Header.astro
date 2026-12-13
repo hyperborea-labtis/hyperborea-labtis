@@ -41,7 +41,7 @@ const isActive = (item: (typeof nav)[number]) =>
             <ul class="hb-nav-list">
               {
                 nav.map((item, i) => (
-                  <li class="hb-nav-item">
+                  <li class:list={["hb-nav-item", { "has-submenu": item.children }]}>
                     <div class="hb-nav-row">
                       <a
                         class:list={["hb-nav-link", { "is-active": isActive(item) }]}
@@ -54,11 +54,13 @@ const isActive = (item: (typeof nav)[number]) =>
                       {item.children && (
                         <button
                           type="button"
-                          class="hb-caret-button"
+                          class:list={["hb-caret-button", { "is-active": isActive(item) }]}
                           aria-label={`${t("nav.submenu")}: ${item.label}`}
                           aria-expanded="false"
                           aria-controls={`submenu-${i}`}
                         >
+                          {/* Phones: the whole row is this button, so it carries the word too. */}
+                          <span class="hb-caret-label">{item.label}</span>
                           <svg class="hb-caret" viewBox="0 0 1792 1792" aria-hidden="true">
                             <g transform="translate(0,1536) scale(1,-1)" fill="currentColor">
                               <path d="M1075 800q0 -13 -10 -23l-466 -466q-10 -10 -23 -10t-23 10l-466 466q-10 10 -10 23t10 23l50 50q10 10 23 10t23 -10l393 -393l393 393q10 10 23 10t23 -10l50 -50q10 -10 10 -23z" />

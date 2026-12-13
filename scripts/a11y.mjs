@@ -173,6 +173,29 @@ try {
     await b.page.close();
   }
 
+  // The dropdown on a touch phone: a tap on the "Hyperborea" row opens it and a second tap closes it.
+  // A tap leaves the item in :hover, so this needs a real touch context (not a resized desktop one).
+  section("Touch (375 px): the dropdown opens and closes with a tap");
+  {
+    const where = "/es (touch)";
+    const phone = await context({ viewport: { width: 375, height: 740 }, hasTouch: true, isMobile: true, bypassCSP: true });
+    const b = await open(phone, "/es");
+    const button = b.page.locator(".hb-caret-button").first();
+    const menu = b.page.locator(".hb-submenu").first();
+    const box = await button.boundingBox();
+    if (!box || box.height < 44) fail(where, `the menu row is ${Math.round(box?.height ?? 0)}px tall (44 expected)`);
+    if (!(await button.innerText()).trim()) fail(where, "the menu button shows no label: tapping the word does not open the menu");
+    await button.tap();
+    const opened = await menu.isVisible();
+    if (!opened || (await button.getAttribute("aria-expanded")) !== "true") fail(where, `a tap does not open the submenu (visible=${opened})`);
+    const result = await new AxeBuilder({ page: b.page }).withTags(AXE_TAGS).analyze();
+    for (const v of result.violations) fail(`${where} (menu open)`, `axe ${v.id} (${v.impact}) ×${v.nodes.length}: ${v.help}`);
+    await button.tap();
+    if (await menu.isVisible()) fail(where, "a second tap does not close the submenu");
+    await b.page.close();
+    await phone.close();
+  }
+
   // 4: keyboard
   section("Keyboard: skip link, focus indicator, focus not hidden, submenu");
   async function walk(url, { forced = false, max = 60 } = {}) {
