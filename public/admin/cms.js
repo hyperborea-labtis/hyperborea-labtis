@@ -63,6 +63,37 @@ const alignmentComponent = (id, label, icon, side) => {
 CMS.registerEditorComponent(alignmentComponent("align-right", "Alinear a la derecha", "format_align_right", "right"));
 CMS.registerEditorComponent(alignmentComponent("align-center", "Centrar", "format_align_center", "center"));
 
+// The link button stores what the editor types: an email address on its own is saved as [x](name@site.org),
+// which the site serves as a broken page-relative link and the checks reject, so the entry cannot be
+// published. The editor's screen adds mailto: only for display, so it looks right there. This adds it to the
+// file on save. Returning undefined keeps the entry as typed; a preSave hook that throws blocks the save, hence the catch.
+const BARE_EMAIL_LINK = /(\]\(\s*<?)([\w.%+-]+@[a-z\d-]+(?:\.[a-z\d-]+)+)(?<!\.(?:png|jpe?g|gif|webp|svg|avif|pdf))(?=>?(?:\s+"[^"\n]*")?\s*\))/gi;
+const addMailto = (data) => {
+  let fixed = data;
+  data.forEach((value, key) => {
+    if (typeof value !== "string") return;
+    const next = value.replace(BARE_EMAIL_LINK, "$1mailto:$2");
+    if (next !== value) fixed = fixed.set(key, next);
+  });
+  return fixed;
+};
+CMS.registerEventListener({
+  name: "preSave",
+  handler: ({ entry }) => {
+    try {
+      let fixed = entry.set("data", addMailto(entry.get("data")));
+      entry.get("i18n")?.forEach((translation, locale) => {
+        const data = translation.get("data");
+        if (data) fixed = fixed.setIn(["i18n", locale, "data"], addMailto(data));
+      });
+      return fixed === entry ? undefined : fixed;
+    } catch (error) {
+      console.error("Email links were left as typed", error);
+      return undefined;
+    }
+  },
+});
+
 // Image captions («Leyenda» of the image): the site shows `_text_` / `*text*` in a caption as the name of a
 // work, in italics (src/plugins/figures.mjs). Sveltia's preview draws the caption as plain text, so the marks
 // show up. This rewrites them as <cite> in the preview frame, with the same rule as the site: no space just
