@@ -2,6 +2,7 @@ import { defineCollection } from "astro:content";
 import { z } from "astro/zod";
 import { glob } from "astro/loaders";
 import type { Loader } from "astro/loaders";
+import { isSafePath } from "./lib/url-rules";
 
 const localeEnum = z.enum(["es", "en", "fr"]);
 
@@ -17,7 +18,9 @@ const optionalUrl = z.preprocess(blankToUndefined, z.url().optional());
 // starting with "/". They become redirects to this entry at build time
 // (scripts/build-redirects.mjs). Not needed for the canonical URL or for
 // /{lang}/node/{translationKey}, which are generated automatically.
-const aliases = z.array(z.string().startsWith("/")).default([]);
+const aliases = z
+  .array(z.string().refine(isSafePath, "an alias is a path such as /es/paper/old-slug: it starts with / and has no spaces, line breaks, *, : or ?"))
+  .default([]);
 
 // Keep the language directory in the entry id; otherwise es/en/fr files that
 // share a basename (e.g. presentacion.md) collide and only one survives.

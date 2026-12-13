@@ -14,11 +14,15 @@ import { pagesForLocale, pageBySlug, contentLangOf, langIfDifferent, realLocales
 import { textDescription } from "../../lib/descriptions";
 import { organizationNode, pageNode, websiteNode } from "../../lib/jsonld";
 import { absoluteUrl } from "../../lib/seo";
+import { isReservedPageSlug } from "../../lib/url-rules";
 
 export const getStaticPaths = (async () => {
   const paths = [];
   for (const lang of locales) {
     for (const page of await pagesForLocale(lang)) {
+      if (isReservedPageSlug(page.data.slug)) {
+        throw new Error(`page "${page.id}": the address /${lang}/${page.data.slug} is taken by the site itself; change its slug`);
+      }
       paths.push({ params: { lang, page: page.data.slug } });
     }
     for (const section of ALL_SECTIONS) {
