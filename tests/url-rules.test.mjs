@@ -14,7 +14,7 @@ test("a path cannot smuggle a second _redirects rule or leave the site root", ()
 });
 
 test("page slugs taken by a fixed route or a section are reserved", () => {
-  for (const s of ["index", "actividades", "buscar", "contact", "posts-3-col", "numero-9", "Mare_Sugenum", "Afinidades_electivas"]) {
+  for (const s of ["index", "actividades", "buscar", "contact", "posts-3-col", "numero", "numero-9", "Mare_Sugenum", "Afinidades_electivas"]) {
     assert.equal(isReservedPageSlug(s), true, s);
   }
   for (const s of ["presentacion", "convocatorias", "sobre_hyperborea", "accesibilidad", "numeros"]) {

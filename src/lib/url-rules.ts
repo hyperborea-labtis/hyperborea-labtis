@@ -18,7 +18,7 @@ export function isSafePath(p: string): boolean {
 }
 
 /** Fixed routes under /{lang}/ that a page with the same slug would collide with. */
-const FIXED_ROUTES = new Set(["index", "actividades", "buscar", "contact", "posts-3-col", ...ALL_SECTIONS.map((s) => s.path)]);
+const FIXED_ROUTES = new Set(["index", "actividades", "buscar", "contact", "posts-3-col", "numero", ...ALL_SECTIONS.map((s) => s.path)]);
 
 export function isReservedPageSlug(slug: string): boolean {
   return FIXED_ROUTES.has(slug) || /^numero-\d+$/.test(slug);

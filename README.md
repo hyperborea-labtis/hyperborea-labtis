@@ -25,7 +25,7 @@ Requiere Node ≥ 22.23.4.
 Las URLs son idénticas a las del sitio Drupal original (sin barra final: `/es/paper/slug`, `/es/Mare_Sugenum`, `/es/numero-8`, `/sites/default/files/...`).
 
 - La URL de cada contenido sale de su `slug` (frontmatter). **No lo cambies en contenido publicado.** Si debes hacerlo, agrega la dirección anterior en `aliases`.
-- `aliases` (frontmatter, lista de rutas que empiezan con `/`) crea una redirección 301 hacia ese contenido. No hay configuración central de redirecciones. Una ruta no puede llevar espacios, saltos de línea, `*`, `:`, `?`, `#` ni segmentos `.` o `..` (`src/lib/url-rules.ts`): el build la rechaza.
+- `aliases` (frontmatter, lista de rutas que empiezan con `/`) crea una redirección 301 hacia ese contenido. No hay configuración central de redirecciones. Una ruta solo admite letras, números, `/` y `_ . ~ % ' ’ ( ) + , -` (sin espacios ni segmentos `.` o `..`; reglas en `src/lib/url-rules.ts`): cualquier otra cosa rompe el build.
 - `/{idioma}/node/{translationKey}` (URL de sistema de Drupal) se redirige solo desde `translationKey`.
 - Los archivos subidos viven en `public/sites/default/files/` (misma ruta que en Drupal). Solo se admiten **imágenes (`jpg`, `jpeg`, `png`, `webp`, `gif`) y PDF** (check 26): se sirven desde el mismo dominio que `/admin`, y un SVG o un HTML podrían leer el token de quien edita.
 - `scripts/build-redirects.mjs` (parte de `npm run build`) genera las páginas de redirección y `dist/_redirects` (301 reales en Cloudflare) y **falla el build** si un destino no existe, una ruta no es segura o un alias taparía una página o un archivo real.
@@ -38,7 +38,7 @@ Las URLs son idénticas a las del sitio Drupal original (sin barra final: `/es/p
 - `src/content/{papers,articles,pages}/{es,en,fr}/<slug>.md`
 - Orden dentro de un número: `issueOrder`. Portada y listados: ver «Portada, secciones y paginado».
 - Número nuevo: agregar su año en `src/data/issues.ts`. Las secciones muestran el número más alto que tenga algún paper publicado, así que **el primer paper publicado de un número nuevo cambia todas las secciones a ese número**: conviene publicar el número completo junto.
-- Una página institucional no puede usar la dirección de una sección ni de `buscar`, `contact`, `actividades`, `posts-3-col` o `numero-N`: el build falla.
+- Una página institucional no puede usar la dirección de una sección ni de `buscar`, `contact`, `actividades`, `posts-3-col`, `numero` o `numero-N`: el build falla.
 - Secciones válidas: ver `src/data/nav.ts` (el campo `section` es una lista cerrada en el CMS).
 - Notas al pie: se escriben como párrafos que empiezan por `[1] texto` (o `[*]`, `[**]`), bajo un título «Notas», y se enlazan desde el texto con `[[1]](#01)` (la nota también puede empezar con ese mismo enlace). No hace falta escribir ningún `id`: `src/plugins/footnotes.mjs` se lo agrega a la nota al generar la página (la migración desde Drupal había perdido esos destinos). Si un link `#NN` no tiene nota con ese número, `npm run verify` lo lista en el check 6b.
   - Cada nota numerada recibe el id `01`, `02`… (aunque nada la enlace). Por eso el campo `author` puede terminar en `[1]` (p. ej. `Anthony Stanton[1]`): la página del paper lo muestra como link a la nota 1 y los listados de número muestran solo el nombre (`src/lib/author.ts`).

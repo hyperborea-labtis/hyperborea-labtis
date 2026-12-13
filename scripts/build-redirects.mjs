@@ -53,7 +53,8 @@ async function readEntries(kind) {
         kind,
         file: `${kind}/${dir}/${file}`,
         lang: fm.lang ?? dir,
-        slug: fm.slug,
+        // Same fallback as the content loader: a blank slug means "the file name".
+        slug: String(fm.slug ?? "").trim() || file.replace(/\.md$/, ""),
         nid: fm.translationKey && /^\d+$/.test(String(fm.translationKey)) ? String(fm.translationKey) : undefined,
         aliases: Array.isArray(fm.aliases) ? fm.aliases : [],
       });
