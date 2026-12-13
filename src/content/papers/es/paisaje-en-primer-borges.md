@@ -3,7 +3,7 @@ title: '«La anchura de su visión será el universo»: el paisaje en la obra de
 slug: paisaje-en-primer-borges
 translationKey: ''
 created: ''
-section: ''
+section: 41º 9’ S 71º 8’ W
 issue: 9
 issueOrder: 13
 author: Jean-Philippe Barnabé
