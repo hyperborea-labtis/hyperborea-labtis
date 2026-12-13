@@ -53,7 +53,7 @@ En la **segunda jornada del ciclo**, las ideas sobre el progreso y la humanidad
 
 **Sobre los invitados:**
 
-***
+<br>
 
 **Jorge Fernando Navarro** es profesor y licenciado en Filosofía, con una maestría en Ciencias Sociales y Humanas con mención en Filosofía Política y Social de la Universidad Nacional de Quilmes. Se desempeña como Profesional de Apoyo a la Investigación Adjunto en el ISHIR/CONICET-UNR y es profesor titular en la Escuela Superior de Museología y el I.S.P.I. No 9232 (Rosario, Argentina). Recientemente, publicó el libro _El concepto de justicia en la filosofía de Epicuro. Naturaleza y convención_ (Buenos Aires, 2022). 
 
