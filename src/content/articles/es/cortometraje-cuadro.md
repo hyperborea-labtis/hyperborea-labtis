@@ -1,36 +1,48 @@
 ---
-lang: "es"
-translationKey: "166"
-created: "2020-05-27T14:04:14.000Z"
-slug: "cortometraje-cuadro"
-title: "CORTOMETRAJE 'CUADRO' "
-publishedDate: "2020-05-27"
-heroImage: "/sites/default/files/ct-articles/photo-2020-05-13-20-35-46.jpg"
+title: CUADRO┃Cortometraje premiado
+slug: cortometraje-cuadro
+translationKey: '166'
+created: 2020-05-27T14:04:14.000Z
+publishedDate: 2020-05-27
+heroImage: /sites/default/files/ct-articles/photo-2020-05-13-20-35-46.jpg
+heroAlt: ''
+pdf: ''
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/actividad/cortometraje-cuadro
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/actividad/cortometraje-cuadro"
+lang: es
 ---
+
+<br>
+
 Pre-estreno del cortometraje
 
-## ***CUADRO***
+## **_CUADRO_**
 
-Performer: Fedra Roberto
+_Performer:_ Fedra Roberto
 
-Voz: Sonia Esquivel Mattos
+_Voz:_ Sonia Esquivel Mattos
 
-Música: Pablo Rassetto
+_Música:_ Pablo Rassetto
 
-Montaje: Rubén Guzmán 
+_Montaje:_ Rubén Guzmán 
 
-**Disponible durante 48 hs. a partir del sábado 30 de mayo de 2020 en:**
+_Disponible durante 48 hs. a partir del sábado 30 de mayo de 2020 en:_
 
 [https://vimeo.com/416052621](https://vimeo.com/416052621)
 
-La obra, de 1' de duración, fue invitada a participar en el *Festival Internacional de Danza Emergente / FIDE 2020* que, este año, contó con una edición especial en las redes debido al COVID-19.
+<br>
 
-**Premio obtenido**
+<br>
 
-*Primer Premio* en la categoría Videominuto
+La obra, de 1' de duración, fue invitada a participar en el _Festival Internacional de Danza Emergente / FIDE 2020_ que, este año, contó con una edición especial en las redes debido al COVID-19 y obtuvo el _Primer Premio_ en la categoría Videominuto en el Festival Audiovisual Bariloche (2020), Argentina.
 
-Festival Audiovisual Bariloche (2020), Argentina
+<br>
 
-*CUADRO* es una coproducción de Arketip Cía. Transdisciplinar y los Laboratorios de Producción de Materialidad Escénica &  Experimental de Medios Audiovisuales del *Laboratorio Texto, imagen y sociedad \[LabTIS\].*
+<br>
+
+***
+
+<br>
+
+**_CUADRO_** es una coproducción de Arketip Cía. Transdisciplinar y los Laboratorios de Producción de Materialidad Escénica &  Experimental de Medios Audiovisuales del _Laboratorio Texto, imagen y sociedad [LabTIS]._
