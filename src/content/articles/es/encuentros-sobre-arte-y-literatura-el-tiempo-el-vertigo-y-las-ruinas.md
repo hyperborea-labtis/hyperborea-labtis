@@ -1,5 +1,5 @@
 ---
-title: Encuentros sobre arte y literatura "EL TIEMPO, EL VÉRTIGO Y LAS RUINAS"
+title: EL TIEMPO, EL VÉRTIGO Y LAS RUINAS – Encuentros sobre arte y literatura
 slug: encuentros-sobre-arte-y-literatura-el-tiempo-el-vertigo-y-las-ruinas
 translationKey: '266'
 created: 2022-11-11T23:10:21.000Z
