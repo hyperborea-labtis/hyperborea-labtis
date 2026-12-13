@@ -13,7 +13,6 @@ draft: false
 lang: es
 ---
 
-
 ***
 
 Rodada en el NOA (Noroeste argentino) y con actores-vecinos de la ciudad de Tilcara, _El ruido del tiempo_ es una historia de espíritus errantes y un mundo que se ha ido. 
@@ -28,11 +27,11 @@ El fantasma del arqueólogo sueco Eric Boman regresa a la tierra que más quiso,
 
 <div class="text-align-center">
 
-Guion y dirección: Rubén Guzmán
+Guión y dirección: Rubén Guzmán
 
 Diseño sonoro: Sergey Moshkov
 
-Con Itamar Hartavi, Walter Ávalos, Carlos Ávalos y Ariel Mosca
+Con Itamar Hartavi, Walter Ábalos, Carlos Ábalos y Ariel Mosca
 
 Una producción de [MARAVILLACINE](https://maravillacine.com.ar/el-ruido-del-tiempo/) con apoyo del INCAA
 
