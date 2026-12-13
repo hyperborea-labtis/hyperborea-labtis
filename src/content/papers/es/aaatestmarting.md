@@ -23,6 +23,10 @@ sourceUrl: ''
 draft: true
 ---
 
+[mama@papa.com](mama@papa.com)
+
+Para mayor información, escribir a: [organizacionsimposio@gmail.com](mailto:organizacionsimposio@gmail.com)
+
 aaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test martingaaa test 
 
 <br>
