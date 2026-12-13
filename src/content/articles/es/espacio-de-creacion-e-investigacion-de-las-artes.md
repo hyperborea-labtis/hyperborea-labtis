@@ -1,5 +1,5 @@
 ---
-title: POLICLÍNICA DE LAS ARTES – Espacio de creación e investigación de las artes
+title: POLICLÍNICA DE LAS ARTES ┃ Espacio de creación e investigación de las artes
 slug: espacio-de-creacion-e-investigacion-de-las-artes
 translationKey: '75'
 created: 2018-03-10T21:00:00.000Z
@@ -40,5 +40,9 @@ Director _Policlínica de las Artes_:  Aurelio García
 Coordinadora _Policlínica de las Artes_: Débora Alegret
 
 Directora de _Farrarons Fenoglio Arte Contemporáneo_: Emilia Farrarons Fenoglio
+
+<br>
+
+<br>
 
 Véase para mayor información: [https://www.facebook.com/FarraronsFenoglioArteContemporaneo/](https://www.facebook.com/FarraronsFenoglioArteContemporaneo/)
