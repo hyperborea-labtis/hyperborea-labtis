@@ -1,10 +1,11 @@
 ---
-translationKey: '265'
-title: Estreno del ensayo documental 'El ruido del tiempo'
+title: Estreno del ensayo documental EL RUIDO DEL TIEMPO
 slug: estreno-del-ensayo-documental-el-ruido-del-tiempo
+translationKey: '265'
 created: 2022-09-08T21:00:00.000Z
 publishedDate: 2022-09-08
 heroImage: /sites/default/files/ct-articles/7e476976-cebd-4e37-97d5-b23b86bd4a7e.jpeg
+heroAlt: ''
 pdf: ''
 aliases: []
 sourceUrl: https://hyperborea-labtis.org/es/actividad/estreno-del-ensayo-documental-el-ruido-del-tiempo
