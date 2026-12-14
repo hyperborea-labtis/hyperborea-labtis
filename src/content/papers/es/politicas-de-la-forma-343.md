@@ -8,7 +8,7 @@ issue: 7
 issueOrder: 5
 author: Guadalupe Silva
 email: guada.silva.guenaga@gmail.com
-affiliation: CONICET, Universidad de Buenos Aires
+affiliation: CONICET – Universidad de Buenos Aires
 abstract: ''
 abstractSource: ''
 keywords:
@@ -87,9 +87,7 @@ Repasemos este relato. La historia se inicia cuando, a principios de 1961, Fidel
 
 En ese imponente escenario Fidel decide situar las Escuelas que fomentarían la creatividad de la nueva juventud socialista. Para ello convoca a Selma Díaz, funcionaria de planificación, quien a su vez propone a Ricardo Porro como director del proyecto. Porro era entonces un joven entusiasta al día con las corrientes de vanguardia: había estudiado arquitectura en La Habana y París, conocía a Pablo Picasso, era amigo de Wifredo Lam y había asistido a seminarios de la CIAM.[\[3\]](#03) Como Alejo Carpentier, se había exiliado a Venezuela durante el gobierno de Batista y regresado a Cuba con el triunfo de la Revolución. Para construir las Escuelas en el breve plazo que le daba el gobierno, convocó a dos arquitectos italianos que conocía de Venezuela, Vittorio Garatti y Roberto Gottardi. Juntos dirigieron el proyecto, manteniendo unidad de criterio, pero independencia creativa. Porro se ocupó de las Escuelas de Artes Plásticas y Danza Moderna, Garatti de las Escuelas de Música y Ballet y Gottardi de la Escuela de Arte Dramático. Las cinco construcciones se emplazaban a cierta distancia dentro del parque del antiguo club, siguiendo las formas ondulantes del terreno e integrándose al paisaje de manera armónica e inusitada.
 
-![Escuela de Artes Plásticas diseñada por Ricardo Porro. Foto de Vittorio Garatti (1964)](/sites/default/files/inline-images/silvafig2.jpg)
-
-Escuela de Artes Plásticas diseñada por Ricardo Porro. Foto de Vittorio Garatti (1964)
+<figure><img src="/sites/default/files/inline-images/silvafig2.jpg" alt="Escuela de Artes Plásticas diseñada por Ricardo Porro. Foto de Vittorio Garatti (1964)"><figcaption>Escuela de Artes Plásticas diseñada por Ricardo Porro. Foto de Vittorio Garatti (1964)</figcaption></figure>
 
 El análisis de Loomis deja en claro que la originalidad de este proyecto fue para todos sorprendente. «Nuestra libertad de diseño», dijo Garatti, «fue total, incluso en la elección del sitio» (97). [\[4\]](#04) En su diseño de la Escuela de Ballet, Garatti optó por un emplazamiento sinuoso que parecía dibujar las siluetas de un cuerpo danzante:
 
