@@ -1,6 +1,6 @@
 ---
 title: Yama, una danza de ángeles
-slug: yama-danza-de-angeles
+slug: yama-una-danza-de-angeles
 translationKey: ''
 created: ''
 section: Kino LabTIS
