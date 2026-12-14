@@ -1,21 +1,32 @@
 ---
-lang: "es"
-translationKey: "264"
-created: "2022-08-31T21:14:06.000Z"
-slug: "presentacion-del-libro-el-siglo-de-la-revolucion-teatralidad-secularizacion-lenguaje"
-title: "PRESENTACIÓN DEL LIBRO EL SIGLO DE LA REVOLUCIÓN. TEATRALIDAD, SECULARIZACIÓN, LENGUAJE NUEVO"
-publishedDate: "2022-08-31"
-heroImage: "/sites/default/files/ct-articles/det.-hubert.jpg"
+title: EL SIGLO DE LA REVOLUCIÓN┃Presentación de libro
+slug: presentacion-del-libro-el-siglo-de-la-revolucion-teatralidad-secularizacion-lenguaje
+translationKey: '264'
+created: 2022-08-31T21:14:06.000Z
+publishedDate: 2022-08-31
+heroImage: /sites/default/files/ct-articles/det.-hubert.jpg
+heroAlt: ''
+pdf: ''
+aliases: []
+sourceUrl: https://hyperborea-labtis.org/es/actividad/presentacion-del-libro-el-siglo-de-la-revolucion-teatralidad-secularizacion-lenguaje
 draft: false
-sourceUrl: "https://hyperborea-labtis.org/es/actividad/presentacion-del-libro-el-siglo-de-la-revolucion-teatralidad-secularizacion-lenguaje"
+lang: es
 ---
-Presentación del nuevo libro
 
-**El siglo de la Revolución. Teatralidad, secularización, lenguaje nuevo**
 
-de Américo Cristófalo y Emilio Bernini (eds.)
+***
 
-con textos de los mismos editores y de: Magdalena Cámpora, Jorge Luis Caputo, Valeria Castello Joubert, Luciana del Gizzo, Laura Gavilán, Jerónimo Ledesma, Agustina Lojoya Fracchia, Violeta Percia, Carolina Ramallo, Martín Rodriguez Baigorria, Mariano Sverdloff.
+<div class="text-align-center">
+
+Presentación del libro
+
+**EL SIGLO DE LA REVOLUCIÓN. TEATRALIDAD, SECULARIZACIÓN, LENGUAJE NUEVO** 
+
+editado por Américo Cristófalo y Emilio Bernini
+
+con textos de los mismos editores y de: Magdalena Cámpora, Jorge Luis Caputo, Valeria Castello Joubert, Luciana del Gizzo, Laura Gavilán, Jerónimo Ledesma, Agustina Lojoya Fracchia, Violeta Percia, Carolina Ramallo, Martín Rodriguez Baigorria, Mariano Sverdloff
+
+</div>
 
 * * *
 
@@ -25,20 +36,20 @@ Se estudian aquí esas relaciones en los planos de la historia política, la s
 
 Esa articulación responde a motivos que son tanto metodológicos como epistemológicos. Metodológicamente, los tres conceptos fueron concebidos como una variante posible entre las aproximaciones de los estudios comparatísticos. Los recorridos de lectura sobre los cuales se reconoce la presencia de la Revolución, explícita o fantasmática, en los textos del siglo XIX remiten fuertemente a estos campos.
 
-\* Para descargar una versión digital del libro, hacer click [aquí](http://repositorio.filo.uba.ar/handle/filodigital/15134).  
+<br>
+
+<br>
+
+Para descargar una versión digital del libro, hacer click [aquí](http://repositorio.filo.uba.ar/handle/filodigital/15134).  
 
 * * *
 
-El miércoles 31 de agosto a las 19:00 hs. presentan:
-
-Ana Lía Gabrieloni, Ximena Speche, Mariano Sverdloff e Inés de Mendonça
-
-Coordina: Laura Gavilán
-
-El encuentro será con modalidad virtual. Para participar, por favor, solicitar el enlace por correo electrónico a: eber@filo.uba.ar
+<br>
 
 ![Detalle de una pintura: figuras en una caverna iluminada por piedras o cristales luminosos](/sites/default/files/inline-images/presentacion-del-libro-el-siglo-de-la-re-1.jpg)
 
-* * *
+<br>
 
-*Imágenes: detalles de* La Bastille, dans les permiers jours de sa démolition *de Robert Hubert (1789)*
+<br>
+
+_Imágenes: detalles de_ La Bastille, dans les permiers jours de sa démolition _de Robert Hubert (1789)_
