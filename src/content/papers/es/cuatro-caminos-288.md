@@ -27,6 +27,10 @@ draft: false
 lang: es
 ---
 
+***
+
+<br>
+
 <div class="text-align-right">
 
 _There is a road, no simple highway,_
@@ -47,11 +51,7 @@ Miguel Abuelo
 
 </div>
 
-<br>
-
-<br>
-
-## 1
+#### _1_
 
 Árbol del pájaro perdido:  
 ¿por qué nutre el amanecer  
@@ -503,8 +503,8 @@ buscando el cuerno mustio del amanecer.
 ¿No volveremos al nogal de Carolina,  
 a la ribera de brazos imprecisos?  
 
-                          *(Hoy nuestras hijas juegan con el viento,  
-                          pero otras son violadas y enterradas.)*  
+                          \*(Hoy nuestras hijas juegan con el viento,  
+                          pero otras son violadas y enterradas.)\*  
 
 Visiones van, visiones vienen.  
 
