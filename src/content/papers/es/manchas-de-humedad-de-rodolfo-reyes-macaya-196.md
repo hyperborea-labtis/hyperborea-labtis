@@ -31,6 +31,7 @@ lang: es
 ***
 
 ## I.- Para una historia del viento
+.
 
 Ella hizo una manda hace veinte inviernos
 
@@ -101,6 +102,7 @@ dejar que el viento lo borre
 </div>
 
 ## _II.- Manchas de humedad_
+.
 
 Los matorrales rasguñan el envoltorio del paisaje
 
@@ -299,6 +301,7 @@ En ella dos niños corren frente al mar
 </div>
 
 ## _III.-_ Semillas de cardo
+. 
 
 Sombras recortadas por la bruma
 
