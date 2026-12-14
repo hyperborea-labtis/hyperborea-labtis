@@ -31,20 +31,15 @@ lang: es
 ***
 
 ## I.- Para una historia del viento
-.
+
+<br>
 
 Ella hizo una manda hace veinte inviernos
-
 aunque perdió tres cáscaras bajo la piel
-
 nunca quiso tocar el tema
-
 Recorrían estancias hasta detenerse
-
 frente a manchas en las paredes de la pieza
-
 Compraban huevos trizados
-
 guardaban carne en la nieve
 
 <div class="text-align-center">
@@ -53,16 +48,13 @@ guardaban carne en la nieve
 
 </div>
 
+<br>
+
 Un día se echó una manta sobre los hombros
-
 y les dio la espalda a los mallines
-
 A él lo componía un uniforme azul para desfiles
-
 y otro verde para las guardias
-
 aviones, las hélices del Twin Otter
-
 que ves pasar desde la tierra y entrar a los hangares
 
 <br>
@@ -73,24 +65,17 @@ que ves pasar desde la tierra y entrar a los hangares
 
 </div>
 
+<br>
+
 Antes de empañarse
-
 la última imagen que vio
-
 montaña escarpada y liquen
-
 se abren chales de cardos en otras laderas
-
 sueños sin imágenes, jaibas en la orilla
-
 él inauguró un centro de belleza
-
 conocía perfectamente la fealdad
-
 y perdió casi todo, lo que más quería
-
 Serenidad, escribir en la arena
-
 dejar que el viento lo borre
 
 <br>
@@ -102,30 +87,20 @@ dejar que el viento lo borre
 </div>
 
 ## _II.- Manchas de humedad_
-.
+
+<br>
 
 Los matorrales rasguñan el envoltorio del paisaje
-
 caras sin nombre, anotaciones sin leer
-
 dormir conejo, despertar tortuga
-
 algo perdurable, no roca que se vuelve arena
-
 una ola rompería rostros recortados por el sol
-
 decisiones incorrectas, caminos difíciles
-
 al lado de la funeraria habría un local de lotería
-
 le gustaría antes irse lejos donde la tierra no se moviera
-
 Tres clases de personas había para ella
-
 las que vuelven al comienzo, las que corren al final
-
 y aquellas que desaparecen entremedio
-
 como si recién hubieran nacido
 
 <br>
@@ -136,46 +111,28 @@ como si recién hubieran nacido
 
 </div>
 
+<br>
+
 Metes tus manos en el abrigo
-
 acaricias una foto
-
 en su reverso dice Valdivia 1960
-
 Alguien podría pensar
-
 en olas que no fueron hechas por el viento
-
 cartas mojadas
-
 amantes arrasados en acción
-
 hombres que buscan a sus hijos entre cochayuyos
-
 lobos de mar que andan por las calles
-
 una anciana con su gato a cuestas
-
 Estamos muy solos
-
 para darnos el lujo de permanecer quietos
-
 Una imagen ya no es un soporte de memoria
-
 sino una resignación
-
 La naturaleza no es amable, decía Lao Tsé
-
 trata a las personas como perros de paja
-
 En realidad, tu foto nada tiene que ver con eso
-
 Como toda plenitud es ambigua
-
 dice Valdivia 1960
-
 pero fue tomada en Pichilemu 1994
-
 En ella dos niños corren frente al mar
 
 <br>
@@ -301,38 +258,24 @@ En ella dos niños corren frente al mar
 </div>
 
 ## _III.-_ Semillas de cardo
-. 
+
+<br>
 
 Sombras recortadas por la bruma
-
 hicieron dedo a la playa
-
 ella frotaba las manos
-
 los párpados susurraban
-
 encendía una colilla contra el viento
-
 la había conocido adicta al sol
-
 al borde de una acequia
-
 manos gruesas y morenas entraban al saco
-
 el grano caía al pie del espantapájaros
-
 lo recuerdo ahora insomne entre zancudos
-
 un misionero estriado de venillas
-
 nos dejó al bajar la cuesta frente a dos yeguas
-
 hocicos en morrales repletos de avena
-
 miles de alternativas dejábamos atrás
-
 un puñado de ramas en el fuego
-
 humo, poca lumbre y animales muertos
 
 <br>
@@ -343,22 +286,16 @@ humo, poca lumbre y animales muertos
 
 </div>
 
+<br>
+
 La garúa moja las ramas torcidas
-
 no me sé los nombres de los árboles
-
 hace días que no veo a nadie
-
 leer sobre una mesa de madera sin calefacción
-
 mirar el vuelo de una polilla frente a la pared
-
 tomar aire para contar algo, no contar nada
-
 quien esperabas está aquí, quiere hablar contigo
-
 no habrá días grises, eso no pasa en esta historia
-
 mi vecino perdió la voluntad de seguir adelante
 
 <br>
@@ -369,14 +306,12 @@ mi vecino perdió la voluntad de seguir adelante
 
 </div>
 
+<br>
+
 Medio cubierta por una sábana
-
 me hablabas sobre la forma 
-
 que tiene el yacaré de cazar
-
 inmóvil, abierto el hocico
-
 hasta que pase algo
 
 <br>
@@ -387,22 +322,16 @@ hasta que pase algo
 
 </div>
 
+<br>
+
 El crepitar de mi aliento
-
 dos paquetes de fideos
-
 la misma ropa todos los días
-
 un mendigo dirige el tránsito en la lluvia
-
 arroja una piedra en el pasado
-
 quema pastizales apoyado en el rastrillo
-
 el mundo se te escapa cuando quieres entregarlo todo
-
 las heridas se vuelven cicatrices
-
 como semillas de cardo, el viento nos esparce
 
 <br>
