@@ -13,7 +13,7 @@ draft: false
 lang: es
 ---
 
-<br>
+***
 
 El coloquio se realizó —en el marco del Centro Interdisciplinario de Estudios Europeos en Humanidades [CIEHUM]— en el Museo Municipal de Arte Decorativo «Firma y Odilo Estévez» (Rosario), con la colaboración del mismo Museo, la Facultad de Humanidades y Artes de la Universidad Nacional de Rosario, el Centro Cultural «Parque de España» / AECID, la Alianza Francesa de Rosario y la Embajada de Estados Unidos en Argentina.
 
