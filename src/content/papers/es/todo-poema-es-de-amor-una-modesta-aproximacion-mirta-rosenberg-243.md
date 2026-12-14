@@ -42,7 +42,7 @@ _¿Se puede escribir con ella?_
 
 _A la página, mujer.»_
 
-Mirta Rosenberg
+_Mirta Rosenberg_
 
 </div>
 
