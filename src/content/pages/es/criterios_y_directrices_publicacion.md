@@ -162,7 +162,7 @@ v ) Las publicaciones que resultan de la evaluación por pares ciegos quedarán 
 
 _Hyperborea. Revista de ensayo y creación_ procura resguardar los principios universales y éticos que conciernen a la producción y circulación del conocimiento en el ámbito de las humanidades y de la creación artística y literaria. En función de lo anterior, prioriza la originalidad de las contribuciones, la fidelidad a las fuentes, el reconocimiento de la autoría intelectual, y la publicación con modalidad abierta y gratuita.
 
-Por iniciativa del comité editor o a instancias de los evaluadores externos, la revista podrá recurrir a herramientas digitales para detectar casos de plagio, autoplagio, falsificación o manipulación de fuentes documentales, citas, referencias bibliográficas e imágenes, así como de publicación redundante y otras formas de fraude intelectual. Los resultados que arrojen tales procedimientos serán serán objeto de examen crítico de parte de dicho comité y evaluadores para arribar a pruebas concluyentes de tales prácticas.
+Por iniciativa del comité editor o a instancias de los evaluadores externos, la revista podrá recurrir a herramientas digitales para detectar casos de plagio, autoplagio, falsificación o manipulación de fuentes documentales, citas, referencias bibliográficas e imágenes, así como de publicación redundante y otras formas de fraude intelectual. Los resultados que arrojen tales procedimientos serán objeto de examen crítico de parte de dicho comité y evaluadores para arribar a pruebas concluyentes de tales prácticas.
 
 #### Uso de inteligencia artificial
 
