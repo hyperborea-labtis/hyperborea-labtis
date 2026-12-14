@@ -34,7 +34,7 @@ draft: false
 lang: es
 ---
 
-<div class="text-align-center">
+<div class="text-align-right">
 
 _Si on savait quelque chose de ce qu’on va écrire, avant de le faire, avant d’écrire, on n’écrirait jamais. Ce ne serait pas la peine._
 
