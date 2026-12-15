@@ -2,7 +2,7 @@
 title: Hacia una imagen realista. Teresa filósofa y las estampas libertinas
 slug: hacia-una-imagen-realista
 translationKey: ''
-created: ''
+created: 2026-12-08 18:30
 section: Mare Sugenum
 issue: 9
 issueOrder: 1
