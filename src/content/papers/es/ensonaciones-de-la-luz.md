@@ -2,7 +2,7 @@
 title: 'Ensoñaciones de la luz: Pharus II. Paisajes y ficciones fotográficas'
 slug: ensonaciones-de-la-luz
 translationKey: ''
-created: ''
+created: 2026-12-08 17:25
 section: Afinidades electivas
 issue: 9
 issueOrder: 14
