@@ -2,7 +2,7 @@
 title: 'Epistemología del ojo: mirada y modernidad en Octavio Paz (1935–1957)'
 slug: epistemologia-del-ojo
 translationKey: ''
-created: ''
+created: 2026-12-08 18:05
 section: Mare Sugenum
 issue: 9
 issueOrder: 6
