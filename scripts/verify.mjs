@@ -444,8 +444,11 @@ if (OFFLINE) {
   const bad = [];
   let n = 0;
   for (const f of walk(DIST, (x) => /\/(es|en|fr)\/(paper|actividad)\/[^/]+\.html$/.test(x))) {
+    const html = fs.readFileSync(f, "utf8");
+    // Alias redirect stubs (build-redirects.mjs) share the URL space but are not articles.
+    if (html.length < 2000 && /http-equiv="refresh"/i.test(html)) continue;
     n++;
-    const count = (fs.readFileSync(f, "utf8").match(/<h1\b/g) ?? []).length;
+    const count = (html.match(/<h1\b/g) ?? []).length;
     if (count !== 1) bad.push(`${relf(f).replace("dist/", "/").replace(/\.html$/, "")}  has ${count} <h1>`);
   }
   record("9d. One <h1> per paper and activity", bad.length ? "fail" : "pass", `${n} pages, ${bad.length} problems`, bad.slice(0, 20));
