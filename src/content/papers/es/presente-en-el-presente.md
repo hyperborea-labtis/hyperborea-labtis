@@ -2,7 +2,7 @@
 title: Presente en el presente (I)
 slug: presente-en-el-presente
 translationKey: ''
-created: ''
+created: 2026-12-08 18:10
 section: Mare Sugenum
 issue: 9
 issueOrder: 5
