@@ -2,7 +2,7 @@
 title: 'La duración dispersa: silencio, memoria y temporalidad entre la imagen fotográfica y sus derivas audiovisuales'
 slug: la-duracion-dispersa
 translationKey: ''
-created: ''
+created: 2026-12-08 18:00
 section: Mare Sugenum
 issue: 9
 issueOrder: 7
