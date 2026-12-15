@@ -2,7 +2,7 @@
 title: 'La empatía de otro modo: transomatización, fondo corporal, respiración'
 slug: la-empatia-de-otro-modo
 translationKey: ''
-created: ''
+created: 2026-12-08 18:25
 section: Mare Sugenum
 issue: 9
 issueOrder: 2
