@@ -2,7 +2,7 @@
 title: 'Para una poética del color.  Hölderlin, Trakl, Celan, de Paula Poenitz, Rosario: Nube Negra, 2025, 332 p.'
 slug: mattoni-poetica-color
 translationKey: ''
-created: 2026-12-10 17:00
+created: 2026-12-08 17:00
 section: Afinidades electivas
 issue: 9
 issueOrder: 18
