@@ -2,7 +2,7 @@
 title: La metamorfosis de los insectos de Surinam de Maria Sibylla Merian (Revelada Editorial, 2025)
 slug: metamorfosis-insectos-merian
 translationKey: ''
-created: ''
+created: 2026-12-08 17:20
 section: Afinidades electivas
 issue: 9
 issueOrder: 15
