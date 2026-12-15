@@ -2,7 +2,7 @@
 title: Yanacona
 slug: yanacona-reyes-macaya
 translationKey: ''
-created: ''
+created: 2026-12-08 17:40
 section: Manet et manebit
 issue: 9
 issueOrder: 11
@@ -41,7 +41,11 @@ recuerdos zurcen tus párpados
 
 <br>
 
+<div class="text-align-center">
+
 ⧽⧼⧽⧼
+
+</div>
 
 <br>
 
