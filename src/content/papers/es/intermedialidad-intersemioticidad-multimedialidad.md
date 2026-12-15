@@ -2,7 +2,7 @@
 title: 'Intermedialidad, intersemioticidad, multimedialidad, multimodalidad: ¿qué es lo que nombra la intermedialidad?'
 slug: intermedialidad-intersemioticidad-multimedialidad
 translationKey: ''
-created: ''
+created: 2026-12-08 18:15
 section: Mare Sugenum
 issue: 9
 issueOrder: 4
