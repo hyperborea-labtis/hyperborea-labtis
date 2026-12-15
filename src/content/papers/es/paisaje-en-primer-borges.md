@@ -2,7 +2,7 @@
 title: '«La anchura de su visión será el universo»: el paisaje en la obra del primer Borges'
 slug: paisaje-en-primer-borges
 translationKey: ''
-created: ''
+created: 2026-12-08 17:30
 section: 41º 9’ S 71º 8’ W
 issue: 9
 issueOrder: 13
