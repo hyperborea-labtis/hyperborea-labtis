@@ -23,7 +23,8 @@ publishedDate: ''
 heroImage: /sites/default/files/Guzman.webp
 heroAlt: ''
 pdf: /sites/default/files/hyperborea_09_guzman-yama-danza-de-angeles.pdf
-aliases: []
+aliases:
+  - /paper/yama-danza-de-angeles
 sourceUrl: ''
 draft: false
 ---
