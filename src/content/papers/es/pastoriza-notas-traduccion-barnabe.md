@@ -2,7 +2,7 @@
 title: El paisaje en Borges. Notas a la traducción de un ensayo de Jean-Philippe Barnabé
 slug: pastoriza-notas-traduccion-barnabe
 translationKey: ''
-created: ''
+created: 2026-12-08 17:35
 section: 41º 9’ S 71º 8’ W
 issue: 9
 issueOrder: 12
