@@ -2,7 +2,7 @@
 title: Yama, una danza de ángeles
 slug: yama-una-danza-de-angeles
 translationKey: ''
-created: ''
+created: 2026-12-08 17:50
 section: Kino LabTIS
 issue: 9
 issueOrder: 9
