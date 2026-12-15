@@ -2,7 +2,7 @@
 title: 'El bosque ignorado: esculturas. Gabriela López – Bosquemadura'
 slug: villagra-bosque-ignorado
 translationKey: ''
-created: ''
+created: 2026-12-08 17:10
 section: Afinidades electivas
 issue: 9
 issueOrder: 17
