@@ -98,11 +98,11 @@ La página de contacto muestra una dirección de correo, no un formulario: `JOUR
 
 ## Lanzamiento
 
-El dominio `hyperborea-labtis.org` todavía sirve el sitio Drupal; el nuevo está en `workers.dev` con `noindex`. Pasos, en este orden:
+El dominio `hyperborea-labtis.org` todavía sirve el sitio Drupal; el nuevo está en `workers.dev` con `noindex`. Los editores entran con su token de GitHub, que se guarda por dominio: tras el cambio deben volver a ingresarlo en `/admin`. Pasos, en este orden:
 
 1. **DNS en Cloudflare.** Antes de cambiar los nameservers, verificar que se hayan copiado los registros **MX** (Google Workspace), **SPF** y **DMARC**: si faltan, el correo de la revista deja de llegar.
-2. **Dominio del Worker.** Asignar `hyperborea-labtis.org` al Worker, redirigir `www` con 301 al dominio sin `www` y activar «Always Use HTTPS».
-3. **Indexación.** Poner `PUBLIC_INDEXABLE=true` en Workers Builds → Settings → Build → Variables y volver a desplegar.
+2. **Indexación (antes de asignar el dominio).** Poner `PUBLIC_INDEXABLE=true` en Workers Builds → Settings → Build → Variables y volver a desplegar `main`. Si se hace después, el dominio real sale con `noindex` y `Disallow: /`, y los buscadores pueden guardar ese `robots.txt` cerca de un día.
+3. **Dominio del Worker.** Borrar el registro A del dominio raíz y asignar `hyperborea-labtis.org` como Custom Domain del Worker. Redirigir `www` (con proxy) con 301 al dominio sin `www`, conservando ruta y query, y activar «Always Use HTTPS». Volver atrás: quitar el Custom Domain y recrear el registro A del servidor anterior.
 4. **Builds de ramas.** En la misma pantalla, revisar que el comando sea `npm run build` y decidir si las ramas que no son `main` deben compilarse: un build ejecuta el código de la rama.
 5. **Comprobar.** `npm run check:headers -- --base=https://hyperborea-labtis.org`, abrir `/admin` y guardar un borrador de prueba.
 6. **Accesibilidad.** Las pruebas manuales de abajo.
