@@ -2,7 +2,7 @@
 title: Del [auto]retrato valija al paisaje ficcional
 slug: musitano-autorretrato-valija
 translationKey: ''
-created: ''
+created: 2026-12-08 17:15
 section: Afinidades electivas
 issue: 9
 issueOrder: 16
