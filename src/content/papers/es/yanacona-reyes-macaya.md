@@ -41,7 +41,11 @@ recuerdos zurcen tus párpados
 
 <br>
 
+<div class="text-align-center">
+
 ⧽⧼⧽⧼
+
+</div>
 
 <br>
 
