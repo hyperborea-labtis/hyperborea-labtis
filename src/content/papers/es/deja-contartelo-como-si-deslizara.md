@@ -2,7 +2,7 @@
 title: «Deja contártelo como si deslizara  / otra lengua por tu piel». Sobre Yanacona de Rodolfo Reyes Macaya
 slug: deja-contartelo-como-si-deslizara
 translationKey: ''
-created: ''
+created: 2026-12-08 17:45
 section: Manet et manebit
 issue: 9
 issueOrder: 10
