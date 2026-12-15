@@ -6,7 +6,7 @@ created: 2026-07-28T17:11:51.000Z
 publishedDate: 2026-07-28
 heroImage: /sites/default/files/ct-articles/marbled-paper-red-yellow-green.png
 heroAlt: ''
-pdf: /sites/default/files/Seminario-LabTIS_2026_Programa.pdf
+pdf: ''
 aliases: []
 sourceUrl: https://hyperborea-labtis.org/es/actividad/seminario-interno-del-labtis
 draft: false
@@ -66,7 +66,3 @@ Universidad Nacional de Río Negro / Sede Andina
 S. C. de Bariloche – Argentina
 
 </div>
-
-<br>
-
-Acceder al programa a través de este enlace:
