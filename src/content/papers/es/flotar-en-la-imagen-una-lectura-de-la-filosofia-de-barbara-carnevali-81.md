@@ -23,7 +23,7 @@ evaluatedDate: ''
 publishedDate: ''
 heroImage: /sites/default/files/ct-paper/hyperborea_kino_sverdloff_intro2x.jpg
 heroAlt: ''
-pdf: ''
+pdf: /sites/default/files/hyperborea_01_sverdloff-flotar-en-la-imagen.pdf
 aliases: []
 sourceUrl: https://hyperborea-labtis.org/es/paper/flotar-en-la-imagen-una-lectura-de-la-filosofia-de-barbara-carnevali-81
 draft: false
