@@ -2,7 +2,7 @@
 title: 'Reescribir las imágenes: tres intervenciones desde el arte sobre el archivo fotográfico de los pueblos originarios producido por el Estado argentino entre los años 1880-1920'
 slug: reescribir-las-imagenes
 translationKey: ''
-created: ''
+created: 2026-12-08 18:20
 section: Mare Sugenum
 issue: 9
 issueOrder: 3
