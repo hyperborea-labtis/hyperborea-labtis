@@ -1,6 +1,6 @@
 ---
 title: Tres miradas cinematográficas sobre la enseñanza y la niñez. Notas sobre films de Jorge Prelorán, Mario Piazza e Ignacio Agüero
-slug: tres_miradas_cinematograficas
+slug: tres-miradas-cinematograficas
 translationKey: ''
 created: 2026-12-08 17:55
 section: Kino LabTIS
