@@ -142,15 +142,18 @@ export default defineConfig({
         "default-src 'self'",
         "img-src 'self' data:",
         "font-src 'self'",
-        "connect-src 'self'",
+        "connect-src 'self' https://cloudflareinsights.com",
         "frame-src 'none'",
         "object-src 'none'",
         "base-uri 'self'",
         "form-action 'self'",
       ],
-      // Nothing external: the contact page is a plain address. Bringing the contact form back (README) means
-      // allowing https://challenges.cloudflare.com in script-src, connect-src and frame-src again.
-      scriptDirective: { resources: ["'self'", "'wasm-unsafe-eval'"] },
+      // The only external host is Cloudflare Web Analytics (no cookies): Cloudflare injects its beacon into
+      // every HTML response at the edge, after the build, so no hash can cover it. The script comes from
+      // static.cloudflareinsights.com and reports to cloudflareinsights.com (connect-src above). The contact
+      // page is a plain address; bringing the contact form back (README) means allowing
+      // https://challenges.cloudflare.com in script-src, connect-src and frame-src again.
+      scriptDirective: { resources: ["'self'", "'wasm-unsafe-eval'", "https://static.cloudflareinsights.com"] },
     },
   },
   redirects: { "/": "/es" },
