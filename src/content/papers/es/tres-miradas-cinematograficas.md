@@ -26,7 +26,8 @@ publishedDate: ''
 heroImage: /sites/default/files/Pecora_definitivo.webp
 heroAlt: ''
 pdf: /sites/default/files/hyperborea_09_pecora_tres-miradas-cinematograficas.pdf
-aliases: []
+aliases:
+  - /paper/tres_miradas_cinematograficas
 sourceUrl: ''
 draft: false
 ---
