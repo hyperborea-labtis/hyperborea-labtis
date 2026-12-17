@@ -102,3 +102,15 @@ test("languageRules: extra headers go in the SAME rule as the policy (a second r
 test("languageRules: an extra header line is also held to the 2000 character limit", () => {
   assert.throws(() => languageRules("default-src 'self'", { "/es": ["Link: " + "x".repeat(2000)] }), /2000/);
 });
+
+// Cloudflare injects its Web Analytics beacon into every HTML response at the edge, after the build, so no
+// hash can cover it: its two hosts must be named. Anything else external stays out of the page policy.
+test("the page policy lets the Cloudflare Web Analytics beacon load and report, and allows nothing else external", async () => {
+  const fs = await import("node:fs");
+  const config = fs.readFileSync("astro.config.mjs", "utf8").replace(/^\s*\/\/.*$/gm, "");
+  const csp = /csp:\s*\{[\s\S]*?\n    \},\n  \},/.exec(config)?.[0] ?? "";
+  const hosts = [...csp.matchAll(/https:\/\/[a-z.]+/g)].map((m) => m[0]).sort();
+  assert.deepEqual(hosts, ["https://cloudflareinsights.com", "https://static.cloudflareinsights.com"]);
+  assert.match(csp, /scriptDirective:\s*\{\s*resources:\s*\[[^\]]*"https:\/\/static\.cloudflareinsights\.com"/);
+  assert.match(csp, /"connect-src 'self' https:\/\/cloudflareinsights\.com"/);
+});
