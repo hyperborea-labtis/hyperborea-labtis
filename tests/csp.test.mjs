@@ -108,7 +108,7 @@ test("languageRules: an extra header line is also held to the 2000 character lim
 test("the page policy lets the Cloudflare Web Analytics beacon load and report, and allows nothing else external", async () => {
   const fs = await import("node:fs");
   const config = fs.readFileSync("astro.config.mjs", "utf8").replace(/^\s*\/\/.*$/gm, "");
-  const csp = /csp:\s*\{[\s\S]*?\n    \},\n  \},/.exec(config)?.[0] ?? "";
+  const csp = /csp:\s*\{[\s\S]*?\n {4}\},\n {2}\},/.exec(config)?.[0] ?? "";
   const hosts = [...csp.matchAll(/https:\/\/[a-z.]+/g)].map((m) => m[0]).sort();
   assert.deepEqual(hosts, ["https://cloudflareinsights.com", "https://static.cloudflareinsights.com"]);
   assert.match(csp, /scriptDirective:\s*\{\s*resources:\s*\[[^\]]*"https:\/\/static\.cloudflareinsights\.com"/);
