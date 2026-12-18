@@ -9,7 +9,7 @@ issueOrder: 2
 author: Paula Zori
 email: pzori@unrn.edu.ar
 affiliation: Universidad Nacional de Río Negro – Laboratorio Texto, Imagen y Sociedad / CONICET
-abstract: 'Este artículo explora una paradoja que caracteriza a la cultura visual fin-de-siècle: el advenimiento de nuevas tecnologías ópticas prometió mayor claridad y objetividad pero desencadenó una estética del borramiento. A través de una lectura comparada de L’Ève future (1886), de Villiers de l’Isle-Adam, y de la Iconographie photographique de la Salpêtrière (1877–1880), examinaremos los modos en que la literatura y fotografía decimonónica representan —e intervienen— el cuerpo de la mujer. Aquí atenderemos a un escenario moderno que destaca por su hipervisibilidad y por encarnar una hibridez entre arte y ciencia.'
+abstract: ''
 abstractSource: ''
 keywords:
   - literatura francesa
@@ -59,11 +59,11 @@ _Women’s representation —_ fin-de-siècle _— literature and photography_
 
 <div class="text-align-right">
 
-_Maxime apportait aussi les photographies de ces dames.  _
-_Il avait des portraits d’actrices dans toutes ses poches, et jusque dans son portecigares (…)  _
-_Monde singulièrement mêlé, image du tohu-bohu d’idées et de personnages  _
-_qui traversaient la vie de Renée et de Maxime.  _
-_— Émile Zola (433)_
+_Maxime apportait aussi les photographies de ces dames._  
+_Il avait des portraits d’actrices dans toutes ses poches, et jusque dans son portecigares (…)_
+_Monde singulièrement mêlé, image du tohu-bohu d’idées et de personnages_
+_qui traversaient la vie de Renée et de Maxime._  
+_Émile Zola (433)_
 
 </div>
 
@@ -254,4 +254,4 @@ DOI: [https://doi.org/10.5281/zenodo.17664454](https://doi.org/10.5281/zenodo.17
 
 * * *
 
-Fotografía superior: _inauguración de los nuevos edificios de la Pitié-Salpêtrière el 19 de marzo de 1913_, detalle que retrata una parte del personal de la institución.
+_Fotografía superior: Inauguración de los nuevos edificios de la Pitié-Salpêtrière el 19 de marzo de 1913, detalle que retrata una parte del personal de la institución._
