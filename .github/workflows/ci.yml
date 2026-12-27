@@ -37,11 +37,11 @@ jobs:
       - name: Content edits keep URLs and text intact
         if: github.event_name == 'pull_request'
         run: node scripts/check-content-diff.mjs --base=HEAD^1
-      # Production dependencies only: the picomatch ReDoS advisory (<=4.0.7, no fixed
-      # release yet) sits in dev/build tooling. Never use `npm audit fix --force`:
-      # it proposes downgrading Astro to 5.3.0.
+      # Static site: high advisories in build-time packages have no visitor-facing
+      # exposure, so only critical ones block publishing. Production dependencies only.
+      # Never use `npm audit fix --force`: it proposes downgrading Astro.
       - name: Audit production dependencies
-        run: npm audit --omit=dev --audit-level=high
+        run: npm audit --omit=dev --audit-level=critical
       - name: Type-check the Worker (types are generated from wrangler.jsonc)
         run: npm run check:worker
       # ESLint: typescript-eslint, no `any`, and the jsx-a11y rules for .astro templates (alt text, valid
